@@ -1,0 +1,901 @@
+﻿id_sinistre,age_conducteur,anciennete_permis_ans,km_vehicule,type_vehicule,zone_accident,cout_reparation_MAD
+S0001,31.0,6.0,5200.0,Utilitaire,Urbaine,560.0
+S0002,49.0,26.0,127900.0,Berline,Montagne,4560.0
+S0003,45.0,24.0,123600.0,SUV,Urbaine,2890.0
+S0004,37.0,12.0,132300.0,Berline,Route nationale,3980.0
+S0005,41.0,17.0,127500.0,Citadine,Route nationale,130.0
+S0006,48.0,23.0,43500.0,Citadine,Urbaine,2410.0
+S0007,48.0,30.0,114600.0,Citadine,Urbaine,1380.0
+S0008,29.0,10.0,99300.0,Citadine,Urbaine,5670.0
+S0009,36.0,15.0,53200.0,SUV,Urbaine,4140.0
+S0010,37.0,17.0,26400.0,Berline,Route nationale,2900.0
+S0011,29.0,7.0,138100.0,Citadine,Montagne,360.0
+S0012,27.0,2.0,123800.0,SUV,Urbaine,8430.0
+S0013,42.0,17.0,72300.0,Berline,Montagne,890.0
+S0014,45.0,27.0,44000.0,Utilitaire,Urbaine,560.0
+S0015,29.0,11.0,161700.0,SUV,Montagne,6020.0
+S0016,42.0,23.0,168400.0,Citadine,Montagne,720.0
+S0017,48.0,25.0,35900.0,Utilitaire,Route nationale,1690.0
+S0018,70.0,51.0,150100.0,Berline,Montagne,17400.0
+S0019,65.0,42.0,20100.0,Citadine,Urbaine,2010.0
+S0020,46.0,26.0,18400.0,SUV,Urbaine,1220.0
+S0021,38.0,15.0,169600.0,SUV,Urbaine,4560.0
+S0022,47.0,28.0,179100.0,Utilitaire,Urbaine,1700.0
+S0023,54.0,33.0,61200.0,Berline,Montagne,570.0
+S0024,33.0,13.0,,SUV,Urbaine,3460.0
+S0025,36.0,11.0,131400.0,Berline,Urbaine,5630.0
+S0026,31.0,6.0,7500.0,Berline,Urbaine,110.0
+S0027,52.0,34.0,84600.0,Berline,Montagne,2840.0
+S0028,35.0,12.0,118100.0,Citadine,Urbaine,2890.0
+S0029,44.0,23.0,58300.0,Berline,Urbaine,3190.0
+S0030,67.0,48.0,122200.0,Citadine,Urbaine,420.0
+S0031,58.0,39.0,178800.0,SUV,Urbaine,5610.0
+S0032,34.0,14.0,74400.0,Citadine,Route nationale,1510.0
+S0033,38.0,17.0,96600.0,Utilitaire,Montagne,6760.0
+S0034,49.0,26.0,122200.0,Citadine,Urbaine,2520.0
+S0035,24.0,2.0,69100.0,Citadine,Urbaine,1120.0
+S0036,21.0,0.0,134600.0,Berline,Urbaine,2990.0
+S0037,46.0,24.0,94100.0,Berline,Urbaine,2740.0
+S0038,37.0,14.0,135600.0,SUV,Urbaine,5220.0
+S0039,22.0,3.0,18400.0,Citadine,Urbaine,970.0
+S0040,38.0,19.0,178900.0,SUV,Urbaine,4330.0
+S0041,39.0,16.0,125500.0,SUV,Route nationale,3770.0
+S0042,31.0,9.0,157000.0,Berline,Route nationale,3690.0
+S0043,46.0,21.0,125500.0,SUV,Route nationale,7030.0
+S0044,46.0,25.0,85500.0,SUV,Urbaine,3460.0
+S0045,21.0,3.0,45500.0,Berline,Urbaine,1300.0
+S0046,31.0,6.0,9600.0,Berline,Montagne,850.0
+S0047,64.0,46.0,87200.0,Citadine,Urbaine,1830.0
+S0048,41.0,16.0,159600.0,Citadine,Route nationale,1610.0
+S0049,40.0,19.0,102700.0,SUV,Urbaine,6000.0
+S0050,44.0,23.0,119300.0,Berline,Route nationale,590.0
+S0051,70.0,50.0,65200.0,Citadine,Urbaine,2260.0
+S0052,54.0,30.0,118100.0,Citadine,Urbaine,2630.0
+S0053,48.0,30.0,78200.0,Utilitaire,Urbaine,870.0
+S0054,65.0,43.0,167200.0,SUV,Urbaine,4030.0
+S0055,35.0,13.0,118300.0,SUV,Route nationale,4500.0
+S0056,32.0,11.0,7800.0,SUV,Urbaine,840.0
+S0057,49.0,28.0,177500.0,Citadine,Route nationale,2660.0
+S0058,44.0,19.0,102500.0,Citadine,Urbaine,2350.0
+S0059,36.0,13.0,99600.0,Citadine,Montagne,4580.0
+S0060,57.0,32.0,59900.0,Berline,Route nationale,3680.0
+S0061,31.0,8.0,56200.0,Citadine,Urbaine,2410.0
+S0062,47.0,23.0,89100.0,SUV,Montagne,280.0
+S0063,21.0,0.0,86000.0,Berline,Urbaine,5140.0
+S0064,58.0,33.0,16400.0,Citadine,Urbaine,790.0
+S0065,42.0,18.0,70800.0,Citadine,Urbaine,600.0
+S0066,43.0,19.0,176900.0,Citadine,Urbaine,1340.0
+S0067,62.0,40.0,48200.0,SUV,Urbaine,1240.0
+S0068,55.0,35.0,62300.0,Berline,Route nationale,1330.0
+S0069,31.0,12.0,137200.0,Berline,Montagne,9590.0
+S0070,59.0,38.0,27100.0,SUV,Urbaine,450.0
+S0071,58.0,39.0,66400.0,Citadine,Route nationale,1010.0
+S0072,33.0,11.0,119500.0,Citadine,Route nationale,4260.0
+S0073,39.0,17.0,64500.0,Citadine,Route nationale,5910.0
+S0074,30.0,7.0,127600.0,Berline,Urbaine,4150.0
+S0075,56.0,38.0,83800.0,SUV,Route nationale,2990.0
+S0076,36.0,17.0,136700.0,Citadine,Route nationale,1680.0
+S0077,46.0,21.0,103400.0,Citadine,Urbaine,2150.0
+S0078,54.0,35.0,163100.0,SUV,Urbaine,3620.0
+S0079,56.0,31.0,11300.0,SUV,Urbaine,480.0
+S0080,39.0,20.0,25300.0,Berline,Urbaine,1580.0
+S0081,57.0,37.0,47800.0,Citadine,Urbaine,2000.0
+S0082,21.0,2.0,10200.0,Berline,Montagne,4220.0
+S0083,55.0,33.0,8700.0,Berline,Urbaine,220.0
+S0084,39.0,21.0,29700.0,Citadine,Route nationale,2390.0
+S0085,36.0,11.0,159800.0,Citadine,Urbaine,2250.0
+S0086,47.0,26.0,15500.0,Citadine,Urbaine,180.0
+S0087,42.0,22.0,124900.0,Citadine,Urbaine,3560.0
+S0088,59.0,35.0,59300.0,Berline,Urbaine,620.0
+S0089,36.0,14.0,75600.0,Utilitaire,Route nationale,1020.0
+S0090,35.0,15.0,113800.0,Citadine,Route nationale,1260.0
+S0091,54.0,32.0,102000.0,SUV,Urbaine,1020.0
+S0092,33.0,14.0,125600.0,Citadine,Route nationale,3200.0
+S0093,22.0,1.0,60500.0,Citadine,Urbaine,1080.0
+S0094,23.0,0.0,164000.0,SUV,Route nationale,2990.0
+S0095,55.0,31.0,157000.0,Utilitaire,Urbaine,6010.0
+S0096,54.0,33.0,69300.0,Citadine,Route nationale,1420.0
+S0097,46.0,21.0,153200.0,Berline,Route nationale,8430.0
+S0098,52.0,31.0,7200.0,Citadine,Route nationale,2630.0
+S0099,42.0,24.0,118100.0,Berline,Route nationale,1050.0
+S0100,31.0,6.0,143200.0,Citadine,Montagne,2950.0
+S0101,32.0,14.0,90300.0,Citadine,Route nationale,2060.0
+S0102,39.0,14.0,84500.0,Berline,Route nationale,2170.0
+S0103,37.0,17.0,56200.0,Berline,Urbaine,1910.0
+S0104,59.0,40.0,9100.0,Citadine,Urbaine,750.0
+S0105,55.0,35.0,30000.0,Berline,Urbaine,1240.0
+S0106,21.0,0.0,130700.0,Berline,Route nationale,1760.0
+S0107,33.0,12.0,170000.0,Berline,Montagne,3880.0
+S0108,54.0,33.0,131400.0,Berline,Montagne,2880.0
+S0109,32.0,11.0,73100.0,Berline,Urbaine,690.0
+S0110,37.0,14.0,142900.0,Berline,Montagne,3510.0
+S0111,42.0,18.0,89300.0,Berline,Montagne,4020.0
+S0112,21.0,0.0,98000.0,Citadine,Urbaine,2870.0
+S0113,45.0,25.0,49200.0,Berline,Montagne,2860.0
+S0114,70.0,46.0,28400.0,Berline,Urbaine,1920.0
+S0115,70.0,49.0,61800.0,Berline,Urbaine,2500.0
+S0116,42.0,18.0,56300.0,Utilitaire,Urbaine,1690.0
+S0117,21.0,1.0,,Citadine,Urbaine,2400.0
+S0118,46.0,27.0,91700.0,Citadine,Urbaine,1490.0
+S0119,55.0,32.0,81800.0,Citadine,Route nationale,220.0
+S0120,37.0,17.0,97600.0,Citadine,Urbaine,1330.0
+S0121,43.0,24.0,90500.0,Berline,Urbaine,1360.0
+S0122,53.0,30.0,130300.0,Berline,Route nationale,680.0
+S0123,34.0,9.0,160800.0,Citadine,Urbaine,3350.0
+S0124,24.0,3.0,87200.0,Utilitaire,Urbaine,2700.0
+S0125,39.0,17.0,151900.0,SUV,Urbaine,3230.0
+S0126,30.0,8.0,143200.0,Citadine,Urbaine,2350.0
+S0127,32.0,8.0,50700.0,SUV,Urbaine,3590.0
+S0128,29.0,6.0,42300.0,SUV,Urbaine,4740.0
+S0129,32.0,10.0,114100.0,Utilitaire,Montagne,7580.0
+S0130,52.0,31.0,40400.0,SUV,Montagne,1520.0
+S0131,47.0,22.0,168900.0,Citadine,Urbaine,1580.0
+S0132,38.0,14.0,129200.0,Citadine,Route nationale,0
+S0133,35.0,13.0,51600.0,Berline,Route nationale,3500.0
+S0134,32.0,12.0,117500.0,Berline,Urbaine,5110.0
+S0135,60.0,42.0,32600.0,SUV,Route nationale,1440.0
+S0136,31.0,8.0,83300.0,Citadine,Route nationale,2260.0
+S0137,48.0,30.0,77900.0,Utilitaire,Urbaine,1530.0
+S0138,21.0,1.0,150700.0,Berline,Urbaine,1060.0
+S0139,29.0,6.0,109900.0,Citadine,Urbaine,690.0
+S0140,64.0,43.0,27000.0,Citadine,Urbaine,650.0
+S0141,21.0,0.0,176600.0,Citadine,Montagne,12610.0
+S0142,46.0,22.0,73000.0,Berline,Montagne,3630.0
+S0143,60.0,38.0,110600.0,Citadine,Urbaine,1750.0
+S0144,50.0,31.0,65300.0,Citadine,Urbaine,510.0
+S0145,22.0,1.0,70000.0,Citadine,Montagne,2680.0
+S0146,25.0,0.0,51200.0,Citadine,Urbaine,2220.0
+S0147,49.0,25.0,16300.0,Utilitaire,Urbaine,240.0
+S0148,46.0,24.0,111100.0,Berline,Urbaine,2800.0
+S0149,40.0,19.0,60800.0,Citadine,Urbaine,580.0
+S0150,44.0,24.0,132800.0,Utilitaire,Urbaine,5410.0
+S0151,44.0,21.0,172700.0,SUV,Urbaine,5380.0
+S0152,43.0,20.0,134800.0,Berline,Urbaine,3290.0
+S0153,36.0,12.0,48400.0,Berline,Urbaine,3280.0
+S0154,50.0,32.0,71600.0,Berline,Route nationale,7420.0
+S0155,55.0,36.0,53900.0,Berline,Urbaine,4660.0
+S0156,47.0,29.0,97000.0,SUV,Urbaine,2770.0
+S0157,46.0,21.0,87000.0,Berline,Route nationale,5740.0
+S0158,36.0,11.0,18000.0,Citadine,Urbaine,1280.0
+S0159,32.0,10.0,35500.0,Berline,Route nationale,710.0
+S0160,24.0,2.0,128700.0,Berline,Urbaine,5190.0
+S0161,53.0,35.0,57800.0,Berline,Route nationale,1280.0
+S0162,47.0,26.0,65700.0,Berline,Urbaine,2620.0
+S0163,49.0,28.0,27600.0,Citadine,Urbaine,950.0
+S0164,37.0,16.0,55900.0,SUV,Urbaine,1490.0
+S0165,57.0,36.0,105300.0,SUV,Urbaine,1570.0
+S0166,44.0,23.0,14500.0,Utilitaire,Urbaine,1860.0
+S0167,65.0,42.0,177600.0,Citadine,Urbaine,2510.0
+S0168,39.0,15.0,179700.0,Citadine,Route nationale,1070.0
+S0169,22.0,1.0,139400.0,SUV,Route nationale,11870.0
+S0170,39.0,15.0,94400.0,Berline,Montagne,8510.0
+S0171,40.0,17.0,72200.0,Citadine,Urbaine,1390.0
+S0172,27.0,6.0,116800.0,SUV,Route nationale,6840.0
+S0173,55.0,32.0,31100.0,Utilitaire,Route nationale,810.0
+S0174,54.0,34.0,107200.0,Berline,Urbaine,4980.0
+S0175,46.0,23.0,51900.0,SUV,Urbaine,4420.0
+S0176,43.0,23.0,34500.0,SUV,Urbaine,1750.0
+S0177,46.0,26.0,10000.0,Utilitaire,Urbaine,2520.0
+S0178,33.0,9.0,157000.0,SUV,Urbaine,5190.0
+S0179,23.0,1.0,170200.0,SUV,Route nationale,4410.0
+S0180,30.0,12.0,169400.0,Berline,Urbaine,2890.0
+S0181,41.0,18.0,6900.0,Citadine,Montagne,430.0
+S0182,47.0,28.0,11800.0,Citadine,Urbaine,890.0
+S0183,32.0,9.0,108600.0,Berline,Urbaine,780.0
+S0184,54.0,31.0,95200.0,Berline,Montagne,3920.0
+S0185,50.0,27.0,148500.0,Citadine,Urbaine,1010.0
+S0186,38.0,16.0,10100.0,Berline,Urbaine,520.0
+S0187,28.0,5.0,48000.0,Citadine,Urbaine,1150.0
+S0188,37.0,18.0,96700.0,Citadine,Montagne,6860.0
+S0189,23.0,0.0,177700.0,SUV,Route nationale,4300.0
+S0190,47.0,25.0,115900.0,SUV,Route nationale,12220.0
+S0191,28.0,8.0,105600.0,Berline,Urbaine,600.0
+S0192,60.0,42.0,67900.0,Citadine,Route nationale,1590.0
+S0193,48.0,28.0,74400.0,Utilitaire,Urbaine,1690.0
+S0194,59.0,34.0,36900.0,Citadine,Route nationale,1900.0
+S0195,28.0,7.0,157100.0,Berline,Urbaine,3010.0
+S0196,58.0,36.0,143800.0,Citadine,Urbaine,0
+S0197,39.0,21.0,174400.0,Utilitaire,Route nationale,20130.0
+S0198,22.0,0.0,39900.0,Berline,Urbaine,1810.0
+S0199,49.0,28.0,118900.0,SUV,Urbaine,7230.0
+S0200,40.0,20.0,165900.0,Citadine,Urbaine,5190.0
+S0201,29.0,9.0,56500.0,SUV,Montagne,12530.0
+S0202,52.0,30.0,39900.0,SUV,Urbaine,3120.0
+S0203,31.0,8.0,167400.0,Citadine,Route nationale,7070.0
+S0204,21.0,0.0,166000.0,Berline,Urbaine,2620.0
+S0205,29.0,6.0,107600.0,Berline,Urbaine,6300.0
+S0206,47.0,28.0,104400.0,Berline,Urbaine,4100.0
+S0207,33.0,13.0,123200.0,Citadine,Urbaine,3440.0
+S0208,38.0,13.0,68600.0,Berline,Urbaine,3350.0
+S0209,21.0,0.0,58500.0,Berline,Route nationale,500.0
+S0210,45.0,26.0,79500.0,Berline,Route nationale,4880.0
+S0211,51.0,27.0,26300.0,Citadine,Urbaine,1580.0
+S0212,39.0,17.0,129700.0,SUV,Route nationale,520.0
+S0213,42.0,18.0,65400.0,Berline,Urbaine,1100.0
+S0214,59.0,39.0,144800.0,Utilitaire,Montagne,4770.0
+S0215,46.0,23.0,134000.0,Citadine,Urbaine,2290.0
+S0216,33.0,10.0,176500.0,SUV,Route nationale,2210.0
+S0217,21.0,1.0,175200.0,Berline,Route nationale,12280.0
+S0218,43.0,20.0,43900.0,Berline,Montagne,3760.0
+S0219,47.0,22.0,125000.0,Citadine,Montagne,4770.0
+S0220,66.0,48.0,118200.0,Citadine,Urbaine,860.0
+S0221,31.0,7.0,33100.0,SUV,Urbaine,890.0
+S0222,53.0,32.0,102000.0,Citadine,Urbaine,950.0
+S0223,51.0,29.0,132200.0,Berline,Urbaine,1550.0
+S0224,47.0,27.0,90100.0,Berline,Urbaine,800.0
+S0225,47.0,29.0,20200.0,Berline,Route nationale,1740.0
+S0226,36.0,14.0,74600.0,Citadine,Urbaine,1960.0
+S0227,48.0,30.0,54100.0,Berline,Urbaine,1030.0
+S0228,70.0,46.0,87600.0,Citadine,Urbaine,2210.0
+S0229,23.0,2.0,100500.0,SUV,Urbaine,7250.0
+S0230,49.0,29.0,112900.0,Utilitaire,Urbaine,2210.0
+S0231,52.0,29.0,70700.0,Citadine,Montagne,0
+S0232,63.0,38.0,55400.0,SUV,Urbaine,2600.0
+S0233,29.0,5.0,19500.0,Citadine,Montagne,N/D
+S0234,32.0,10.0,122600.0,Berline,Route nationale,3620.0
+S0235,24.0,2.0,164300.0,SUV,Urbaine,14730.0
+S0236,38.0,17.0,133900.0,Citadine,Urbaine,2300.0
+S0237,34.0,15.0,7200.0,Berline,Urbaine,2090.0
+S0238,30.0,11.0,92700.0,SUV,Route nationale,5020.0
+S0239,43.0,22.0,45200.0,Berline,Route nationale,2370.0
+S0240,44.0,22.0,109600.0,Citadine,Urbaine,1330.0
+S0241,41.0,16.0,123000.0,SUV,Urbaine,3830.0
+S0242,60.0,40.0,58100.0,Berline,Urbaine,600.0
+S0243,41.0,18.0,160300.0,Berline,Urbaine,3490.0
+S0244,57.0,32.0,80700.0,Citadine,Urbaine,1010.0
+S0245,61.0,37.0,96000.0,Citadine,Urbaine,390.0
+S0246,49.0,31.0,63800.0,Berline,Urbaine,260.0
+S0247,46.0,25.0,27700.0,Citadine,Route nationale,730.0
+S0248,63.0,43.0,123100.0,Berline,Urbaine,920.0
+S0249,57.0,37.0,32800.0,Berline,Route nationale,340.0
+S0250,45.0,23.0,163100.0,SUV,Urbaine,2760.0
+S0251,45.0,25.0,108800.0,SUV,Montagne,1290.0
+S0252,27.0,9.0,138000.0,Citadine,Route nationale,7200.0
+S0253,31.0,11.0,105400.0,Citadine,Urbaine,1820.0
+S0254,36.0,14.0,85200.0,Utilitaire,Route nationale,20200.0
+S0255,52.0,31.0,138200.0,Citadine,Urbaine,1690.0
+S0256,38.0,16.0,39000.0,Citadine,Urbaine,1730.0
+S0257,45.0,21.0,121500.0,Citadine,Montagne,6210.0
+S0258,30.0,9.0,165200.0,Citadine,Urbaine,2130.0
+S0259,40.0,21.0,82100.0,Berline,Urbaine,3690.0
+S0260,28.0,7.0,59100.0,Citadine,Route nationale,2720.0
+S0261,42.0,20.0,55400.0,Citadine,Urbaine,1930.0
+S0262,45.0,25.0,32900.0,Berline,Urbaine,1560.0
+S0263,44.0,20.0,46100.0,Berline,Urbaine,1800.0
+S0264,50.0,29.0,162500.0,Citadine,Urbaine,510.0
+S0265,23.0,2.0,37700.0,Citadine,Montagne,1000.0
+S0266,37.0,17.0,30300.0,Citadine,Urbaine,370.0
+S0267,50.0,25.0,141100.0,Citadine,Route nationale,3090.0
+S0268,53.0,28.0,138800.0,SUV,Urbaine,3190.0
+S0269,24.0,2.0,167400.0,Citadine,Urbaine,400.0
+S0270,42.0,18.0,16500.0,Citadine,Route nationale,390.0
+S0271,40.0,22.0,30100.0,Citadine,Montagne,1870.0
+S0272,23.0,0.0,21800.0,Citadine,Urbaine,1380.0
+S0273,21.0,0.0,171300.0,SUV,Montagne,6150.0
+S0274,41.0,22.0,144500.0,Utilitaire,Urbaine,1680.0
+S0275,51.0,28.0,15200.0,Berline,Route nationale,1350.0
+S0276,37.0,18.0,45000.0,SUV,Urbaine,1730.0
+S0277,39.0,21.0,100900.0,Berline,Route nationale,6360.0
+S0278,65.0,43.0,40400.0,Berline,Montagne,980.0
+S0279,29.0,5.0,126600.0,Citadine,Urbaine,5560.0
+S0280,60.0,38.0,75100.0,Citadine,Route nationale,1940.0
+S0281,34.0,9.0,52000.0,Utilitaire,Urbaine,1080.0
+S0282,23.0,1.0,113600.0,SUV,Urbaine,6040.0
+S0283,24.0,1.0,102100.0,Utilitaire,Urbaine,2770.0
+S0284,62.0,42.0,130900.0,Citadine,Urbaine,3250.0
+S0285,38.0,16.0,17800.0,Citadine,Urbaine,10.0
+S0286,48.0,23.0,45000.0,Citadine,Route nationale,1880.0
+S0287,40.0,18.0,154000.0,Berline,Route nationale,1670.0
+S0288,44.0,23.0,63500.0,Citadine,Urbaine,90.0
+S0289,42.0,24.0,15400.0,Berline,Montagne,1190.0
+S0290,33.0,10.0,149200.0,SUV,Urbaine,2700.0
+S0291,55.0,30.0,6400.0,Citadine,Urbaine,3100.0
+S0292,35.0,14.0,26200.0,Berline,Urbaine,2450.0
+S0293,42.0,21.0,46100.0,Citadine,Urbaine,330.0
+S0294,37.0,15.0,162000.0,SUV,Urbaine,6790.0
+S0295,64.0,43.0,70600.0,Berline,Montagne,2200.0
+S0296,48.0,24.0,34100.0,Citadine,Urbaine,1760.0
+S0297,61.0,43.0,169500.0,Utilitaire,Montagne,3440.0
+S0298,45.0,20.0,12800.0,Citadine,Urbaine,470.0
+S0299,33.0,11.0,123500.0,Citadine,Route nationale,2500.0
+S0300,31.0,12.0,158800.0,Utilitaire,Urbaine,5170.0
+S0301,42.0,20.0,128000.0,Citadine,Urbaine,4360.0
+S0302,27.0,8.0,138000.0,Citadine,Montagne,13390.0
+S0303,58.0,36.0,153900.0,SUV,Route nationale,7420.0
+S0304,67.0,49.0,116400.0,Berline,Urbaine,1600.0
+S0305,32.0,7.0,120900.0,Citadine,Montagne,8960.0
+S0306,58.0,38.0,171400.0,Citadine,Montagne,2430.0
+S0307,28.0,8.0,132800.0,Berline,Montagne,2090.0
+S0308,25.0,4.0,7600.0,Citadine,Montagne,1600.0
+S0309,37.0,12.0,74900.0,Berline,Urbaine,2270.0
+S0310,51.0,27.0,168100.0,Berline,Urbaine,2610.0
+S0311,23.0,1.0,173600.0,Berline,Urbaine,5720.0
+S0312,23.0,0.0,168800.0,Citadine,Urbaine,3250.0
+S0313,70.0,48.0,11300.0,SUV,Urbaine,4330.0
+S0314,29.0,11.0,95900.0,Berline,Route nationale,1830.0
+S0315,44.0,19.0,57300.0,Citadine,Urbaine,310.0
+S0316,21.0,0.0,124100.0,Citadine,Route nationale,2980.0
+S0317,22.0,0.0,104800.0,Citadine,Urbaine,2220.0
+S0318,47.0,26.0,156200.0,SUV,Route nationale,10730.0
+S0319,44.0,24.0,76700.0,SUV,Urbaine,6720.0
+S0320,51.0,30.0,20700.0,SUV,Urbaine,1100.0
+S0321,50.0,31.0,170500.0,Citadine,Urbaine,11530.0
+S0322,39.0,15.0,105500.0,Berline,Route nationale,3140.0
+S0323,47.0,26.0,111900.0,Berline,Urbaine,3540.0
+S0324,31.0,7.0,152400.0,SUV,Urbaine,13040.0
+S0325,43.0,21.0,18100.0,Citadine,Urbaine,720.0
+S0326,36.0,14.0,104800.0,Citadine,Urbaine,300.0
+S0327,21.0,0.0,132000.0,Berline,Urbaine,2170.0
+S0328,31.0,8.0,169600.0,Citadine,Montagne,7750.0
+S0329,51.0,30.0,175900.0,SUV,Route nationale,16170.0
+S0330,51.0,33.0,75200.0,Citadine,Route nationale,1420.0
+S0331,43.0,24.0,114300.0,Berline,Route nationale,2330.0
+S0332,46.0,22.0,137000.0,Citadine,Urbaine,1580.0
+S0333,34.0,13.0,11800.0,Citadine,Montagne,1770.0
+S0334,37.0,17.0,121100.0,Berline,Route nationale,6250.0
+S0335,45.0,26.0,14800.0,Citadine,Route nationale,1390.0
+S0336,41.0,22.0,97700.0,Citadine,Urbaine,2610.0
+S0337,49.0,24.0,138800.0,SUV,Route nationale,5890.0
+S0338,42.0,17.0,110900.0,SUV,Route nationale,7490.0
+S0339,64.0,41.0,100600.0,SUV,Route nationale,3270.0
+S0340,55.0,37.0,132600.0,Utilitaire,Urbaine,2060.0
+S0341,34.0,14.0,89100.0,Berline,Urbaine,950.0
+S0342,46.0,23.0,172100.0,Citadine,Route nationale,2760.0
+S0343,56.0,35.0,71400.0,SUV,Route nationale,600.0
+S0344,30.0,9.0,67200.0,SUV,Urbaine,3030.0
+S0345,21.0,2.0,23100.0,Citadine,Route nationale,2180.0
+S0346,39.0,19.0,153500.0,SUV,Route nationale,3630.0
+S0347,30.0,11.0,121200.0,Citadine,Montagne,5620.0
+S0348,37.0,13.0,25700.0,Berline,Urbaine,940.0
+S0349,62.0,43.0,177000.0,Berline,Urbaine,3160.0
+S0350,40.0,18.0,159000.0,SUV,Urbaine,N/D
+S0351,56.0,34.0,138500.0,Citadine,Route nationale,2930.0
+S0352,54.0,36.0,6700.0,Berline,Urbaine,1000.0
+S0353,39.0,18.0,151100.0,Berline,Urbaine,5840.0
+S0354,52.0,30.0,144400.0,Berline,Route nationale,4530.0
+S0355,66.0,46.0,11300.0,SUV,Urbaine,330.0
+S0356,59.0,35.0,119400.0,Berline,Urbaine,1180.0
+S0357,39.0,15.0,112100.0,Citadine,Route nationale,3280.0
+S0358,44.0,26.0,48100.0,Citadine,Route nationale,6380.0
+S0359,53.0,31.0,50600.0,Citadine,Montagne,2900.0
+S0360,46.0,26.0,39700.0,Utilitaire,Route nationale,520.0
+S0361,36.0,18.0,137100.0,Berline,Urbaine,2710.0
+S0362,56.0,35.0,54000.0,Utilitaire,Route nationale,4970.0
+S0363,53.0,28.0,99300.0,Citadine,Urbaine,2660.0
+S0364,35.0,11.0,129200.0,Citadine,Urbaine,5700.0
+S0365,49.0,29.0,94800.0,Berline,Montagne,4760.0
+S0366,52.0,34.0,42500.0,Berline,Urbaine,540.0
+S0367,44.0,24.0,76000.0,Citadine,Urbaine,2340.0
+S0368,30.0,12.0,39500.0,Citadine,Urbaine,3080.0
+S0369,38.0,14.0,,Citadine,Urbaine,880.0
+S0370,36.0,14.0,66200.0,SUV,Route nationale,4860.0
+S0371,56.0,32.0,92900.0,Citadine,Urbaine,960.0
+S0372,57.0,36.0,152300.0,Citadine,Urbaine,100.0
+S0373,42.0,24.0,122200.0,Berline,Urbaine,5660.0
+S0374,44.0,24.0,143000.0,Citadine,Montagne,6070.0
+S0375,69.0,51.0,30200.0,Citadine,Montagne,860.0
+S0376,34.0,12.0,119800.0,Citadine,Montagne,2460.0
+S0377,57.0,37.0,115400.0,Berline,Montagne,2380.0
+S0378,40.0,17.0,40100.0,Berline,Montagne,2170.0
+S0379,32.0,13.0,40400.0,SUV,Urbaine,2370.0
+S0380,27.0,8.0,22100.0,Utilitaire,Montagne,3580.0
+S0381,37.0,18.0,159600.0,Utilitaire,Route nationale,6880.0
+S0382,25.0,2.0,127000.0,Utilitaire,Urbaine,5930.0
+S0383,43.0,25.0,84300.0,SUV,Route nationale,2460.0
+S0384,40.0,18.0,38600.0,Berline,Route nationale,3400.0
+S0385,27.0,6.0,38200.0,Utilitaire,Route nationale,2510.0
+S0386,49.0,26.0,169400.0,Utilitaire,Route nationale,3770.0
+S0387,33.0,12.0,46500.0,Utilitaire,Route nationale,4330.0
+S0388,22.0,3.0,29800.0,Citadine,Urbaine,1810.0
+S0389,21.0,0.0,26300.0,Citadine,Urbaine,1000.0
+S0390,40.0,20.0,155100.0,SUV,Urbaine,4060.0
+S0391,38.0,16.0,93400.0,Berline,Urbaine,670.0
+S0392,41.0,21.0,110700.0,Berline,Urbaine,6240.0
+S0393,50.0,30.0,111400.0,Citadine,Montagne,3580.0
+S0394,40.0,18.0,178900.0,SUV,Montagne,8940.0
+S0395,39.0,14.0,168000.0,Utilitaire,Urbaine,5000.0
+S0396,35.0,14.0,127900.0,Citadine,Urbaine,4310.0
+S0397,21.0,1.0,30100.0,SUV,Route nationale,890.0
+S0398,38.0,17.0,73400.0,SUV,Urbaine,1730.0
+S0399,56.0,38.0,105500.0,Utilitaire,Route nationale,N/D
+S0400,48.0,26.0,147600.0,Citadine,Route nationale,1190.0
+S0401,50.0,25.0,82400.0,Citadine,Urbaine,740.0
+S0402,48.0,27.0,28300.0,SUV,Route nationale,1520.0
+S0403,29.0,7.0,85400.0,Citadine,Route nationale,2190.0
+S0404,34.0,12.0,101500.0,Berline,Route nationale,370.0
+S0405,40.0,21.0,128500.0,Citadine,Urbaine,4190.0
+S0406,47.0,22.0,39800.0,Citadine,Route nationale,3290.0
+S0407,51.0,29.0,53500.0,Citadine,Route nationale,1410.0
+S0408,35.0,17.0,19700.0,Citadine,Urbaine,3300.0
+S0409,24.0,0.0,8200.0,Citadine,Route nationale,640.0
+S0410,53.0,31.0,16300.0,SUV,Urbaine,1980.0
+S0411,40.0,17.0,84900.0,Berline,Urbaine,1100.0
+S0412,46.0,25.0,35100.0,Berline,Urbaine,1740.0
+S0413,57.0,36.0,23700.0,Berline,Urbaine,1150.0
+S0414,58.0,36.0,135500.0,Citadine,Urbaine,710.0
+S0415,40.0,15.0,174500.0,Berline,Urbaine,2870.0
+S0416,40.0,16.0,156600.0,Berline,Route nationale,8660.0
+S0417,40.0,22.0,13000.0,SUV,Urbaine,700.0
+S0418,55.0,34.0,156000.0,SUV,Route nationale,6140.0
+S0419,49.0,29.0,45900.0,Citadine,Route nationale,1000.0
+S0420,49.0,29.0,94600.0,Citadine,Urbaine,830.0
+S0421,45.0,27.0,155900.0,Citadine,Urbaine,2280.0
+S0422,36.0,13.0,172300.0,Utilitaire,Montagne,13740.0
+S0423,48.0,29.0,26100.0,Citadine,Route nationale,1700.0
+S0424,21.0,0.0,41900.0,Citadine,Montagne,1270.0
+S0425,67.0,49.0,65800.0,Berline,Urbaine,490.0
+S0426,31.0,11.0,17800.0,Berline,Montagne,460.0
+S0427,41.0,22.0,21600.0,Citadine,Montagne,2150.0
+S0428,35.0,11.0,173400.0,Citadine,Urbaine,5710.0
+S0429,40.0,20.0,41800.0,SUV,Route nationale,2740.0
+S0430,44.0,19.0,109700.0,Citadine,Montagne,2970.0
+S0431,55.0,37.0,20300.0,Citadine,Route nationale,1130.0
+S0432,46.0,21.0,,Citadine,Montagne,3430.0
+S0433,36.0,13.0,87600.0,Citadine,Urbaine,5060.0
+S0434,36.0,11.0,159800.0,Citadine,Urbaine,1640.0
+S0435,70.0,45.0,10600.0,Berline,Route nationale,1280.0
+S0436,37.0,15.0,23300.0,Utilitaire,Route nationale,3070.0
+S0437,51.0,30.0,111400.0,Citadine,Urbaine,3030.0
+S0438,34.0,14.0,103800.0,Berline,Route nationale,0
+S0439,48.0,26.0,151500.0,Utilitaire,Route nationale,5010.0
+S0440,50.0,25.0,82800.0,Utilitaire,Urbaine,5150.0
+S0441,38.0,16.0,100400.0,Citadine,Urbaine,6280.0
+S0442,54.0,32.0,98200.0,Berline,Route nationale,2690.0
+S0443,49.0,26.0,75600.0,Berline,Urbaine,1180.0
+S0444,40.0,21.0,111000.0,Citadine,Route nationale,2670.0
+S0445,32.0,14.0,71600.0,Citadine,Route nationale,3960.0
+S0446,60.0,39.0,7200.0,Berline,Urbaine,490.0
+S0447,49.0,27.0,60800.0,Citadine,Route nationale,4410.0
+S0448,47.0,29.0,133000.0,Citadine,Urbaine,1640.0
+S0449,44.0,23.0,69400.0,Citadine,Urbaine,2090.0
+S0450,46.0,28.0,95400.0,Citadine,Route nationale,830.0
+S0451,52.0,32.0,144000.0,Citadine,Urbaine,1450.0
+S0452,60.0,42.0,154700.0,Citadine,Urbaine,3440.0
+S0453,37.0,16.0,127600.0,SUV,Route nationale,9740.0
+S0454,32.0,11.0,53600.0,Citadine,Montagne,1050.0
+S0455,54.0,32.0,19000.0,Utilitaire,Urbaine,2300.0
+S0456,34.0,12.0,50300.0,Citadine,Route nationale,2660.0
+S0457,41.0,18.0,105100.0,Berline,Urbaine,2420.0
+S0458,61.0,39.0,153000.0,Citadine,Urbaine,1930.0
+S0459,37.0,19.0,124600.0,Utilitaire,Urbaine,3100.0
+S0460,52.0,31.0,157400.0,Utilitaire,Route nationale,3170.0
+S0461,57.0,35.0,112400.0,SUV,Urbaine,2150.0
+S0462,34.0,15.0,98600.0,Berline,Urbaine,1300.0
+S0463,40.0,20.0,173900.0,Citadine,Urbaine,6450.0
+S0464,49.0,31.0,8200.0,Berline,Route nationale,1210.0
+S0465,58.0,36.0,19900.0,Citadine,Urbaine,210.0
+S0466,21.0,0.0,38200.0,Citadine,Urbaine,920.0
+S0467,48.0,26.0,125900.0,SUV,Urbaine,3480.0
+S0468,48.0,27.0,101300.0,Citadine,Montagne,2100.0
+S0469,37.0,12.0,103500.0,Citadine,Route nationale,8670.0
+S0470,31.0,12.0,67300.0,Berline,Route nationale,2990.0
+S0471,45.0,27.0,141600.0,Berline,Montagne,8010.0
+S0472,50.0,30.0,25200.0,Citadine,Route nationale,2150.0
+S0473,53.0,30.0,149300.0,SUV,Route nationale,4910.0
+S0474,54.0,36.0,31400.0,Utilitaire,Urbaine,630.0
+S0475,40.0,21.0,179100.0,Utilitaire,Urbaine,6780.0
+S0476,50.0,28.0,47700.0,SUV,Montagne,5740.0
+S0477,37.0,17.0,153500.0,Citadine,Urbaine,860.0
+S0478,52.0,31.0,60000.0,SUV,Route nationale,1630.0
+S0479,49.0,27.0,110500.0,Citadine,Urbaine,1580.0
+S0480,44.0,22.0,148300.0,SUV,Urbaine,7100.0
+S0481,43.0,24.0,123900.0,Citadine,Urbaine,2490.0
+S0482,29.0,5.0,171800.0,Berline,Urbaine,7740.0
+S0483,50.0,32.0,122600.0,Citadine,Urbaine,1390.0
+S0484,45.0,23.0,79400.0,Citadine,Route nationale,1850.0
+S0485,34.0,12.0,93200.0,SUV,Urbaine,2350.0
+S0486,43.0,24.0,76100.0,Berline,Route nationale,3120.0
+S0487,30.0,6.0,82000.0,Citadine,Montagne,1850.0
+S0488,43.0,19.0,30800.0,Citadine,Urbaine,1670.0
+S0489,52.0,31.0,163300.0,Berline,Urbaine,3850.0
+S0490,50.0,29.0,136800.0,Berline,Urbaine,1660.0
+S0491,36.0,16.0,117500.0,Berline,Urbaine,1030.0
+S0492,37.0,14.0,129800.0,Citadine,Route nationale,2290.0
+S0493,43.0,21.0,77400.0,Berline,Montagne,5060.0
+S0494,42.0,17.0,166400.0,Citadine,Montagne,5410.0
+S0495,35.0,14.0,114900.0,Citadine,Urbaine,1760.0
+S0496,23.0,0.0,158600.0,Berline,Urbaine,13050.0
+S0497,34.0,13.0,92100.0,Berline,Urbaine,2540.0
+S0498,42.0,23.0,77800.0,Citadine,Route nationale,610.0
+S0499,38.0,15.0,178500.0,Berline,Montagne,23130.0
+S0500,52.0,31.0,26500.0,Berline,Urbaine,2340.0
+S0501,33.0,8.0,118700.0,Citadine,Urbaine,3450.0
+S0502,32.0,11.0,12600.0,Utilitaire,Route nationale,2360.0
+S0503,32.0,11.0,75500.0,SUV,Urbaine,2000.0
+S0504,55.0,36.0,166300.0,Berline,Urbaine,4640.0
+S0505,70.0,52.0,26400.0,SUV,Urbaine,1220.0
+S0506,55.0,30.0,10300.0,Utilitaire,Urbaine,1590.0
+S0507,24.0,4.0,96000.0,Citadine,Urbaine,1870.0
+S0508,35.0,15.0,160500.0,Utilitaire,Montagne,10860.0
+S0509,30.0,11.0,10700.0,Utilitaire,Urbaine,500.0
+S0510,25.0,6.0,125000.0,Berline,Route nationale,3910.0
+S0511,68.0,50.0,73600.0,SUV,Route nationale,2930.0
+S0512,32.0,7.0,137500.0,Citadine,Urbaine,1330.0
+S0513,49.0,24.0,136800.0,Berline,Route nationale,4230.0
+S0514,26.0,2.0,53000.0,SUV,Urbaine,2350.0
+S0515,26.0,3.0,48800.0,Citadine,Urbaine,1470.0
+S0516,41.0,21.0,18700.0,Citadine,Route nationale,50.0
+S0517,53.0,33.0,85500.0,Utilitaire,Urbaine,410.0
+S0518,52.0,33.0,166300.0,Berline,Route nationale,2530.0
+S0519,41.0,17.0,144800.0,Citadine,Route nationale,2420.0
+S0520,45.0,21.0,61300.0,SUV,Route nationale,1010.0
+S0521,61.0,40.0,27900.0,Citadine,Urbaine,2420.0
+S0522,43.0,22.0,87500.0,Citadine,Urbaine,1700.0
+S0523,34.0,12.0,34200.0,Berline,Route nationale,560.0
+S0524,30.0,8.0,130800.0,Berline,Urbaine,2870.0
+S0525,31.0,12.0,178500.0,Citadine,Urbaine,4040.0
+S0526,57.0,33.0,53700.0,SUV,Urbaine,2880.0
+S0527,37.0,12.0,36600.0,Berline,Montagne,3460.0
+S0528,45.0,22.0,100900.0,Berline,Route nationale,1030.0
+S0529,59.0,34.0,112300.0,Citadine,Urbaine,1900.0
+S0530,21.0,1.0,118600.0,Citadine,Route nationale,5360.0
+S0531,37.0,19.0,120300.0,SUV,Urbaine,2490.0
+S0532,43.0,25.0,162400.0,Berline,Route nationale,1550.0
+S0533,60.0,42.0,141900.0,Berline,Urbaine,3250.0
+S0534,51.0,28.0,78500.0,SUV,Urbaine,4400.0
+S0535,46.0,25.0,54100.0,Citadine,Montagne,360.0
+S0536,57.0,39.0,9500.0,Utilitaire,Urbaine,690.0
+S0537,45.0,26.0,76900.0,SUV,Route nationale,1600.0
+S0538,32.0,13.0,167500.0,Berline,Urbaine,10350.0
+S0539,47.0,24.0,18200.0,Citadine,Urbaine,1080.0
+S0540,33.0,15.0,75700.0,Berline,Montagne,3690.0
+S0541,34.0,16.0,38700.0,SUV,Route nationale,1320.0
+S0542,60.0,37.0,149800.0,Citadine,Urbaine,2180.0
+S0543,29.0,9.0,88100.0,Berline,Montagne,1080.0
+S0544,50.0,26.0,112400.0,Citadine,Urbaine,250.0
+S0545,49.0,29.0,73900.0,Berline,Montagne,12840.0
+S0546,38.0,15.0,146800.0,SUV,Montagne,6160.0
+S0547,37.0,13.0,108900.0,SUV,Urbaine,5480.0
+S0548,25.0,3.0,163400.0,Citadine,Montagne,12430.0
+S0549,21.0,0.0,134000.0,Berline,Urbaine,7620.0
+S0550,37.0,18.0,165100.0,Citadine,Urbaine,3020.0
+S0551,52.0,32.0,40400.0,SUV,Route nationale,4380.0
+S0552,45.0,25.0,51300.0,SUV,Urbaine,210.0
+S0553,36.0,16.0,32100.0,Berline,Montagne,4030.0
+S0554,53.0,31.0,155800.0,Berline,Montagne,6090.0
+S0555,24.0,4.0,71400.0,Berline,Urbaine,330.0
+S0556,24.0,1.0,108400.0,SUV,Montagne,2540.0
+S0557,33.0,11.0,126300.0,SUV,Urbaine,1100.0
+S0558,36.0,12.0,124200.0,Citadine,Route nationale,2080.0
+S0559,56.0,36.0,121900.0,Citadine,Urbaine,1070.0
+S0560,29.0,9.0,109100.0,Citadine,Route nationale,4860.0
+S0561,64.0,40.0,31000.0,Berline,Montagne,1510.0
+S0562,40.0,15.0,31900.0,Utilitaire,Route nationale,6180.0
+S0563,29.0,10.0,33100.0,Berline,Urbaine,2050.0
+S0564,50.0,30.0,109400.0,Berline,Montagne,3860.0
+S0565,30.0,7.0,8700.0,Citadine,Route nationale,2690.0
+S0566,55.0,34.0,20800.0,SUV,Urbaine,1440.0
+S0567,21.0,2.0,123200.0,Citadine,Urbaine,3180.0
+S0568,40.0,20.0,37200.0,Berline,Urbaine,570.0
+S0569,54.0,35.0,93300.0,Berline,Urbaine,7140.0
+S0570,42.0,18.0,21500.0,Berline,Urbaine,1550.0
+S0571,54.0,33.0,94600.0,SUV,Montagne,5560.0
+S0572,23.0,5.0,89100.0,Berline,Urbaine,260.0
+S0573,40.0,21.0,69200.0,Berline,Urbaine,580.0
+S0574,24.0,0.0,22800.0,Citadine,Urbaine,2270.0
+S0575,43.0,21.0,45000.0,Berline,Urbaine,3630.0
+S0576,70.0,45.0,84500.0,Citadine,Route nationale,700.0
+S0577,39.0,19.0,6900.0,SUV,Route nationale,300.0
+S0578,35.0,17.0,28700.0,Berline,Route nationale,720.0
+S0579,56.0,38.0,35500.0,Berline,Route nationale,1110.0
+S0580,42.0,23.0,161400.0,Citadine,Urbaine,1560.0
+S0581,56.0,36.0,12200.0,Citadine,Route nationale,810.0
+S0582,27.0,5.0,52300.0,Citadine,Route nationale,1100.0
+S0583,28.0,4.0,53000.0,SUV,Route nationale,3690.0
+S0584,25.0,3.0,135400.0,Citadine,Urbaine,3120.0
+S0585,50.0,25.0,12400.0,Berline,Urbaine,2160.0
+S0586,38.0,17.0,147000.0,Berline,Route nationale,2910.0
+S0587,32.0,7.0,51300.0,Berline,Montagne,4880.0
+S0588,29.0,11.0,63900.0,SUV,Route nationale,650.0
+S0589,21.0,3.0,137000.0,Citadine,Urbaine,980.0
+S0590,37.0,13.0,179300.0,Utilitaire,Route nationale,4950.0
+S0591,29.0,8.0,67200.0,SUV,Route nationale,4580.0
+S0592,41.0,16.0,24200.0,SUV,Urbaine,890.0
+S0593,26.0,6.0,56600.0,Utilitaire,Montagne,1830.0
+S0594,48.0,27.0,148500.0,SUV,Route nationale,570.0
+S0595,43.0,23.0,133600.0,Berline,Route nationale,8390.0
+S0596,47.0,22.0,60400.0,SUV,Route nationale,9370.0
+S0597,52.0,31.0,148200.0,Berline,Urbaine,840.0
+S0598,26.0,6.0,58300.0,SUV,Route nationale,2420.0
+S0599,40.0,18.0,,SUV,Urbaine,1130.0
+S0600,57.0,32.0,157500.0,Citadine,Route nationale,1930.0
+S0601,50.0,27.0,55700.0,Berline,Montagne,2980.0
+S0602,45.0,20.0,134500.0,Citadine,Urbaine,6190.0
+S0603,29.0,5.0,71600.0,Citadine,Urbaine,170.0
+S0604,29.0,5.0,125700.0,Berline,Route nationale,6330.0
+S0605,47.0,28.0,8600.0,SUV,Route nationale,2760.0
+S0606,26.0,2.0,178200.0,SUV,Route nationale,2880.0
+S0607,42.0,17.0,43900.0,Citadine,Montagne,3380.0
+S0608,47.0,28.0,79500.0,SUV,Route nationale,140.0
+S0609,27.0,7.0,108300.0,Berline,Route nationale,3860.0
+S0610,48.0,29.0,140900.0,Citadine,Route nationale,8170.0
+S0611,43.0,22.0,124700.0,Citadine,Montagne,1180.0
+S0612,48.0,29.0,110500.0,Citadine,Urbaine,2970.0
+S0613,58.0,33.0,53000.0,SUV,Route nationale,790.0
+S0614,28.0,3.0,12900.0,Citadine,Route nationale,1030.0
+S0615,21.0,0.0,55900.0,Berline,Montagne,600.0
+S0616,50.0,25.0,42500.0,Berline,Route nationale,300.0
+S0617,49.0,31.0,139000.0,Citadine,Urbaine,2540.0
+S0618,49.0,28.0,153700.0,Citadine,Urbaine,2100.0
+S0619,33.0,10.0,156600.0,Utilitaire,Route nationale,3050.0
+S0620,32.0,11.0,133000.0,Utilitaire,Route nationale,700.0
+S0621,57.0,39.0,148300.0,Citadine,Urbaine,3200.0
+S0622,42.0,17.0,70200.0,Berline,Urbaine,1330.0
+S0623,51.0,32.0,137000.0,Citadine,Urbaine,1070.0
+S0624,28.0,8.0,87400.0,SUV,Urbaine,3360.0
+S0625,34.0,12.0,132800.0,Citadine,Urbaine,1700.0
+S0626,41.0,19.0,47300.0,Utilitaire,Route nationale,2570.0
+S0627,54.0,30.0,40000.0,Citadine,Route nationale,4040.0
+S0628,42.0,22.0,136500.0,Citadine,Montagne,3470.0
+S0629,48.0,29.0,153300.0,Berline,Route nationale,1310.0
+S0630,34.0,12.0,57000.0,SUV,Route nationale,5280.0
+S0631,70.0,48.0,90900.0,Citadine,Urbaine,1420.0
+S0632,46.0,22.0,81700.0,Berline,Urbaine,2320.0
+S0633,33.0,15.0,156200.0,Citadine,Route nationale,1610.0
+S0634,42.0,23.0,58500.0,SUV,Urbaine,0
+S0635,48.0,26.0,71000.0,Citadine,Route nationale,4710.0
+S0636,39.0,14.0,65000.0,SUV,Route nationale,7030.0
+S0637,65.0,42.0,20500.0,Citadine,Route nationale,360.0
+S0638,51.0,32.0,27000.0,Utilitaire,Urbaine,920.0
+S0639,44.0,20.0,54400.0,Citadine,Urbaine,2950.0
+S0640,47.0,29.0,179100.0,Utilitaire,Urbaine,6950.0
+S0641,46.0,24.0,86500.0,Berline,Urbaine,2840.0
+S0642,46.0,23.0,27700.0,Berline,Urbaine,5190.0
+S0643,48.0,23.0,64600.0,Berline,Montagne,4280.0
+S0644,33.0,8.0,131000.0,SUV,Route nationale,8970.0
+S0645,48.0,26.0,5100.0,Berline,Urbaine,2570.0
+S0646,33.0,13.0,167800.0,Berline,Urbaine,3140.0
+S0647,37.0,15.0,27600.0,Berline,Urbaine,950.0
+S0648,39.0,15.0,155800.0,Citadine,Route nationale,2250.0
+S0649,45.0,25.0,135500.0,Berline,Urbaine,1120.0
+S0650,54.0,35.0,83300.0,SUV,Urbaine,5980.0
+S0651,38.0,17.0,104800.0,Berline,Urbaine,2730.0
+S0652,47.0,27.0,19000.0,Citadine,Urbaine,1890.0
+S0653,24.0,3.0,143000.0,Citadine,Urbaine,2090.0
+S0654,23.0,5.0,16400.0,Berline,Route nationale,1970.0
+S0655,33.0,15.0,26800.0,Berline,Urbaine,530.0
+S0656,30.0,8.0,59600.0,Berline,Urbaine,2080.0
+S0657,21.0,0.0,154200.0,Citadine,Urbaine,1570.0
+S0658,30.0,9.0,83600.0,Citadine,Montagne,1720.0
+S0659,55.0,34.0,18500.0,Berline,Route nationale,1570.0
+S0660,37.0,12.0,16500.0,Berline,Urbaine,4090.0
+S0661,31.0,9.0,114600.0,Citadine,Urbaine,2050.0
+S0662,43.0,23.0,122300.0,Berline,Urbaine,2470.0
+S0663,21.0,0.0,99700.0,Citadine,Urbaine,5260.0
+S0664,51.0,33.0,81900.0,Citadine,Urbaine,3220.0
+S0665,51.0,28.0,147400.0,Citadine,Route nationale,2240.0
+S0666,32.0,12.0,151800.0,Citadine,Urbaine,3590.0
+S0667,27.0,6.0,53100.0,Citadine,Montagne,1940.0
+S0668,25.0,0.0,70900.0,SUV,Urbaine,3720.0
+S0669,70.0,46.0,61500.0,Citadine,Urbaine,760.0
+S0670,37.0,17.0,117900.0,Citadine,Urbaine,690.0
+S0671,62.0,41.0,7100.0,Berline,Urbaine,420.0
+S0672,27.0,8.0,164000.0,Citadine,Urbaine,2520.0
+S0673,34.0,15.0,68400.0,Utilitaire,Montagne,3590.0
+S0674,46.0,26.0,174000.0,Berline,Urbaine,3260.0
+S0675,46.0,28.0,85200.0,Berline,Montagne,1320.0
+S0676,38.0,20.0,75800.0,Berline,Route nationale,5930.0
+S0677,53.0,35.0,58200.0,Berline,Urbaine,1670.0
+S0678,38.0,19.0,129300.0,Citadine,Urbaine,2170.0
+S0679,62.0,43.0,88500.0,Citadine,Urbaine,1490.0
+S0680,39.0,20.0,59800.0,Citadine,Urbaine,530.0
+S0681,43.0,22.0,73400.0,Citadine,Urbaine,980.0
+S0682,48.0,30.0,25300.0,Berline,Urbaine,620.0
+S0683,33.0,15.0,8200.0,Utilitaire,Route nationale,1850.0
+S0684,44.0,21.0,157200.0,Berline,Montagne,5770.0
+S0685,34.0,11.0,88800.0,Citadine,Route nationale,2170.0
+S0686,27.0,2.0,10300.0,Berline,Urbaine,1770.0
+S0687,40.0,20.0,126100.0,Berline,Urbaine,430.0
+S0688,40.0,16.0,163300.0,Berline,Route nationale,2430.0
+S0689,51.0,32.0,31000.0,Utilitaire,Route nationale,1850.0
+S0690,47.0,27.0,116100.0,SUV,Urbaine,1590.0
+S0691,55.0,31.0,135600.0,SUV,Urbaine,1130.0
+S0692,35.0,17.0,104100.0,Citadine,Montagne,8310.0
+S0693,36.0,16.0,17600.0,Berline,Urbaine,1250.0
+S0694,21.0,0.0,8800.0,Citadine,Urbaine,1490.0
+S0695,47.0,26.0,45800.0,Berline,Montagne,1240.0
+S0696,40.0,19.0,9200.0,Citadine,Route nationale,1940.0
+S0697,42.0,19.0,123300.0,Berline,Urbaine,1710.0
+S0698,50.0,32.0,93300.0,Berline,Urbaine,1100.0
+S0699,44.0,24.0,147100.0,Citadine,Montagne,7090.0
+S0700,42.0,23.0,130000.0,Citadine,Montagne,1910.0
+S0701,38.0,17.0,80400.0,Citadine,Montagne,2190.0
+S0702,52.0,31.0,137300.0,Utilitaire,Route nationale,4630.0
+S0703,50.0,32.0,114500.0,Berline,Urbaine,830.0
+S0704,65.0,47.0,110200.0,SUV,Urbaine,3490.0
+S0705,53.0,35.0,59300.0,SUV,Montagne,4290.0
+S0706,21.0,0.0,115300.0,Berline,Urbaine,3940.0
+S0707,22.0,2.0,32200.0,Citadine,Route nationale,1860.0
+S0708,36.0,16.0,5600.0,Citadine,Urbaine,920.0
+S0709,51.0,33.0,44000.0,Berline,Montagne,1020.0
+S0710,41.0,22.0,61300.0,Citadine,Route nationale,1240.0
+S0711,34.0,16.0,14000.0,Citadine,Urbaine,670.0
+S0712,50.0,32.0,104300.0,Utilitaire,Urbaine,460.0
+S0713,52.0,30.0,179300.0,Berline,Urbaine,10400.0
+S0714,21.0,3.0,46900.0,Citadine,Urbaine,2580.0
+S0715,39.0,19.0,37700.0,Citadine,Urbaine,510.0
+S0716,52.0,28.0,66300.0,SUV,Urbaine,2640.0
+S0717,44.0,19.0,19800.0,Berline,Montagne,1770.0
+S0718,39.0,20.0,148800.0,SUV,Route nationale,8780.0
+S0719,39.0,14.0,44200.0,Citadine,Urbaine,180.0
+S0720,48.0,23.0,24200.0,Citadine,Urbaine,1950.0
+S0721,54.0,36.0,88400.0,Citadine,Urbaine,3320.0
+S0722,51.0,32.0,134200.0,Utilitaire,Montagne,4000.0
+S0723,59.0,35.0,70200.0,SUV,Urbaine,2560.0
+S0724,44.0,21.0,66700.0,Berline,Urbaine,620.0
+S0725,51.0,26.0,166500.0,Citadine,Urbaine,3520.0
+S0726,49.0,30.0,143700.0,Citadine,Urbaine,4810.0
+S0727,31.0,10.0,93800.0,Berline,Urbaine,3690.0
+S0728,46.0,26.0,7600.0,Citadine,Montagne,820.0
+S0729,54.0,36.0,136500.0,Citadine,Route nationale,4820.0
+S0730,21.0,0.0,146800.0,SUV,Montagne,5680.0
+S0731,38.0,16.0,108900.0,Citadine,Urbaine,1510.0
+S0732,28.0,9.0,94100.0,Utilitaire,Montagne,0
+S0733,47.0,22.0,61100.0,Citadine,Urbaine,2310.0
+S0734,56.0,34.0,164300.0,Citadine,Route nationale,7320.0
+S0735,65.0,45.0,54000.0,Citadine,Urbaine,690.0
+S0736,35.0,10.0,88800.0,Berline,Urbaine,2270.0
+S0737,35.0,14.0,144100.0,Citadine,Route nationale,2090.0
+S0738,63.0,39.0,27700.0,SUV,Urbaine,1280.0
+S0739,32.0,9.0,13700.0,Berline,Urbaine,2320.0
+S0740,56.0,34.0,68000.0,Citadine,Urbaine,2460.0
+S0741,42.0,17.0,176700.0,SUV,Urbaine,9090.0
+S0742,43.0,18.0,36000.0,Berline,Urbaine,710.0
+S0743,37.0,13.0,111700.0,Berline,Urbaine,420.0
+S0744,51.0,27.0,75900.0,SUV,Montagne,1620.0
+S0745,42.0,20.0,122600.0,Citadine,Urbaine,3570.0
+S0746,30.0,12.0,70100.0,Citadine,Urbaine,2320.0
+S0747,38.0,14.0,17800.0,Berline,Route nationale,450.0
+S0748,34.0,15.0,118400.0,Berline,Urbaine,2270.0
+S0749,36.0,18.0,165100.0,Citadine,Urbaine,4460.0
+S0750,21.0,0.0,130300.0,Berline,Urbaine,2240.0
+S0751,27.0,3.0,36700.0,SUV,Route nationale,1580.0
+S0752,39.0,14.0,61500.0,Citadine,Route nationale,1850.0
+S0753,42.0,20.0,163700.0,Citadine,Route nationale,5110.0
+S0754,32.0,7.0,95900.0,Berline,Urbaine,1240.0
+S0755,46.0,25.0,,SUV,Route nationale,2980.0
+S0756,26.0,5.0,179100.0,Utilitaire,Urbaine,15850.0
+S0757,34.0,13.0,78200.0,Citadine,Route nationale,1850.0
+S0758,58.0,39.0,65900.0,Citadine,Urbaine,1050.0
+S0759,30.0,12.0,106500.0,Citadine,Urbaine,8710.0
+S0760,32.0,14.0,12900.0,Berline,Route nationale,3320.0
+S0761,61.0,43.0,102100.0,Citadine,Urbaine,600.0
+S0762,38.0,20.0,134500.0,Berline,Urbaine,2000.0
+S0763,24.0,6.0,135800.0,Utilitaire,Urbaine,5080.0
+S0764,46.0,28.0,111800.0,Utilitaire,Urbaine,1830.0
+S0765,57.0,39.0,176600.0,Berline,Urbaine,10640.0
+S0766,39.0,17.0,89800.0,SUV,Montagne,5240.0
+S0767,42.0,17.0,175500.0,Berline,Montagne,3140.0
+S0768,47.0,28.0,169700.0,Berline,Urbaine,8330.0
+S0769,38.0,19.0,76700.0,Berline,Urbaine,1740.0
+S0770,41.0,22.0,154900.0,Berline,Urbaine,3490.0
+S0771,25.0,2.0,122100.0,Citadine,Urbaine,2060.0
+S0772,46.0,26.0,131800.0,SUV,Urbaine,2800.0
+S0773,45.0,23.0,66700.0,SUV,Route nationale,2300.0
+S0774,35.0,17.0,97400.0,Citadine,Urbaine,2330.0
+S0775,33.0,15.0,116400.0,Berline,Urbaine,4260.0
+S0776,23.0,5.0,37100.0,Berline,Urbaine,1650.0
+S0777,36.0,17.0,112000.0,Berline,Urbaine,1740.0
+S0778,31.0,10.0,137400.0,Berline,Urbaine,3190.0
+S0779,41.0,16.0,44200.0,Berline,Route nationale,6830.0
+S0780,63.0,39.0,159600.0,Berline,Montagne,2060.0
+S0781,36.0,17.0,37600.0,Citadine,Urbaine,1110.0
+S0782,48.0,28.0,125600.0,Citadine,Route nationale,1310.0
+S0783,21.0,3.0,170200.0,Utilitaire,Route nationale,5660.0
+S0784,35.0,10.0,79700.0,SUV,Montagne,5660.0
+S0785,29.0,10.0,,Berline,Montagne,460.0
+S0786,65.0,42.0,77900.0,Berline,Montagne,1710.0
+S0787,40.0,17.0,145600.0,Citadine,Urbaine,4110.0
+S0788,32.0,11.0,56300.0,Berline,Urbaine,1450.0
+S0789,70.0,45.0,161500.0,Berline,Urbaine,2850.0
+S0790,35.0,17.0,67400.0,Citadine,Urbaine,3040.0
+S0791,38.0,18.0,25000.0,Citadine,Urbaine,1460.0
+S0792,70.0,51.0,54500.0,Berline,Urbaine,300.0
+S0793,55.0,33.0,52700.0,SUV,Montagne,650.0
+S0794,49.0,25.0,101100.0,Utilitaire,Montagne,1430.0
+S0795,33.0,14.0,12200.0,Citadine,Route nationale,2690.0
+S0796,46.0,26.0,39300.0,Berline,Montagne,1250.0
+S0797,21.0,0.0,121800.0,SUV,Montagne,4310.0
+S0798,35.0,15.0,157900.0,Citadine,Route nationale,8930.0
+S0799,32.0,14.0,110800.0,Citadine,Urbaine,1470.0
+S0800,27.0,6.0,163500.0,Citadine,Urbaine,2470.0
+S0801,35.0,14.0,149900.0,Berline,Urbaine,9420.0
+S0802,60.0,41.0,32000.0,SUV,Urbaine,560.0
+S0803,43.0,24.0,109200.0,Citadine,Route nationale,3410.0
+S0804,38.0,16.0,79000.0,Citadine,Urbaine,3200.0
+S0805,38.0,19.0,9500.0,Citadine,Urbaine,690.0
+S0806,36.0,12.0,115100.0,SUV,Urbaine,1200.0
+S0807,29.0,9.0,159500.0,Citadine,Route nationale,5230.0
+S0808,39.0,18.0,79600.0,Citadine,Urbaine,1080.0
+S0809,27.0,7.0,24100.0,Berline,Urbaine,700.0
+S0810,37.0,15.0,154500.0,Citadine,Montagne,5090.0
+S0811,45.0,22.0,33000.0,Berline,Urbaine,920.0
+S0812,38.0,17.0,138400.0,Citadine,Urbaine,1540.0
+S0813,38.0,16.0,150100.0,Utilitaire,Urbaine,11260.0
+S0814,38.0,18.0,86400.0,Utilitaire,Urbaine,270.0
+S0815,26.0,8.0,138700.0,Utilitaire,Route nationale,15150.0
+S0816,51.0,29.0,123700.0,Citadine,Route nationale,2730.0
+S0817,35.0,11.0,142500.0,Berline,Urbaine,9550.0
+S0818,42.0,19.0,121300.0,SUV,Urbaine,1940.0
+S0819,62.0,41.0,102500.0,Berline,Route nationale,1680.0
+S0820,34.0,9.0,70900.0,Citadine,Urbaine,N/D
+S0821,43.0,23.0,75000.0,Berline,Urbaine,2430.0
+S0822,41.0,19.0,166800.0,Utilitaire,Route nationale,14890.0
+S0823,41.0,23.0,153400.0,Citadine,Urbaine,2900.0
+S0824,52.0,31.0,78500.0,Citadine,Route nationale,410.0
+S0825,53.0,28.0,62900.0,Berline,Route nationale,3780.0
+S0826,50.0,29.0,,Berline,Urbaine,3020.0
+S0827,51.0,26.0,12300.0,Berline,Route nationale,2340.0
+S0828,26.0,7.0,35600.0,Berline,Montagne,15860.0
+S0829,49.0,31.0,142900.0,Citadine,Urbaine,590.0
+S0830,40.0,19.0,36800.0,Berline,Urbaine,2790.0
+S0831,37.0,19.0,179600.0,Utilitaire,Urbaine,1430.0
+S0832,42.0,18.0,173000.0,Utilitaire,Urbaine,5460.0
+S0833,58.0,35.0,40700.0,Citadine,Urbaine,570.0
+S0834,54.0,35.0,143000.0,Berline,Urbaine,1590.0
+S0835,51.0,28.0,53600.0,Berline,Route nationale,3810.0
+S0836,53.0,35.0,10000.0,Berline,Urbaine,1210.0
+S0837,64.0,41.0,109200.0,Citadine,Montagne,1920.0
+S0838,29.0,11.0,157000.0,Citadine,Route nationale,6190.0
+S0839,36.0,16.0,34700.0,Berline,Route nationale,1110.0
+S0840,34.0,16.0,21700.0,Citadine,Route nationale,60.0
+S0841,49.0,24.0,66300.0,SUV,Montagne,2670.0
+S0842,44.0,22.0,40800.0,Berline,Montagne,3620.0
+S0843,33.0,12.0,120800.0,Citadine,Urbaine,530.0
+S0844,35.0,10.0,80800.0,Citadine,Urbaine,N/D
+S0845,30.0,9.0,65700.0,Citadine,Urbaine,3240.0
+S0846,49.0,25.0,119000.0,SUV,Urbaine,6150.0
+S0847,24.0,4.0,90200.0,SUV,Route nationale,5370.0
+S0848,21.0,3.0,172600.0,Berline,Urbaine,9990.0
+S0849,54.0,36.0,123000.0,Berline,Montagne,3470.0
+S0850,57.0,37.0,110600.0,SUV,Route nationale,1820.0
+S0851,40.0,19.0,7700.0,Berline,Urbaine,370.0
+S0852,40.0,20.0,161100.0,SUV,Urbaine,2270.0
+S0853,41.0,22.0,99400.0,Utilitaire,Montagne,3910.0
+S0854,45.0,20.0,49400.0,Berline,Urbaine,1510.0
+S0855,31.0,13.0,19500.0,Citadine,Urbaine,1000.0
+S0856,46.0,23.0,84100.0,Citadine,Route nationale,4460.0
+S0857,52.0,34.0,134300.0,Berline,Montagne,10520.0
+S0858,24.0,2.0,95500.0,Citadine,Route nationale,770.0
+S0859,36.0,14.0,105300.0,Citadine,Montagne,1930.0
+S0860,37.0,12.0,38300.0,Citadine,Urbaine,1010.0
+S0861,53.0,31.0,127400.0,Citadine,Route nationale,5380.0
+S0862,29.0,9.0,40700.0,Citadine,Urbaine,1380.0
+S0863,40.0,20.0,168100.0,Berline,Montagne,24730.0
+S0864,21.0,0.0,91100.0,Utilitaire,Urbaine,830.0
+S0865,45.0,26.0,106800.0,Citadine,Route nationale,3250.0
+S0866,29.0,9.0,75500.0,Utilitaire,Route nationale,3210.0
+S0867,43.0,18.0,95800.0,Utilitaire,Urbaine,1850.0
+S0868,43.0,23.0,22900.0,Berline,Montagne,1390.0
+S0869,44.0,26.0,42300.0,Berline,Urbaine,1020.0
+S0870,45.0,21.0,111200.0,Citadine,Urbaine,880.0
+S0871,48.0,25.0,85100.0,Citadine,Montagne,5250.0
+S0872,27.0,6.0,52300.0,Utilitaire,Route nationale,1420.0
+S0873,39.0,18.0,130600.0,Berline,Urbaine,1560.0
+S0874,40.0,16.0,62200.0,Berline,Urbaine,3140.0
+S0875,69.0,46.0,50800.0,Citadine,Urbaine,1420.0
+S0876,31.0,11.0,116200.0,Berline,Urbaine,420.0
+S0877,59.0,38.0,12000.0,Citadine,Montagne,790.0
+S0878,54.0,30.0,18000.0,Citadine,Urbaine,770.0
+S0879,42.0,22.0,33400.0,SUV,Urbaine,180.0
+S0880,29.0,5.0,38700.0,SUV,Urbaine,4230.0
+S0881,70.0,52.0,60400.0,Berline,Urbaine,1620.0
+S0882,44.0,25.0,155500.0,Citadine,Route nationale,8040.0
+S0883,50.0,28.0,114600.0,Berline,Montagne,4600.0
+S0884,37.0,12.0,144800.0,Berline,Route nationale,1610.0
+S0885,29.0,5.0,32700.0,Citadine,Montagne,1440.0
+S0886,41.0,23.0,74600.0,Berline,Urbaine,270.0
+S0887,21.0,3.0,70400.0,Citadine,Urbaine,3280.0
+S0888,40.0,17.0,45000.0,Citadine,Route nationale,1520.0
+S0889,23.0,2.0,12900.0,Berline,Montagne,2740.0
+S0890,21.0,0.0,107600.0,Utilitaire,Urbaine,3070.0
+S0891,47.0,24.0,57300.0,Citadine,Montagne,3120.0
+S0892,45.0,25.0,165200.0,Citadine,Route nationale,4170.0
+S0893,34.0,11.0,91900.0,SUV,Urbaine,1370.0
+S0894,21.0,0.0,122200.0,Citadine,Montagne,4400.0
+S0895,28.0,6.0,145400.0,Citadine,Urbaine,2400.0
+S0896,43.0,25.0,16200.0,Utilitaire,Urbaine,1430.0
+S0897,47.0,29.0,65200.0,Berline,Urbaine,1800.0
+S0898,52.0,27.0,32700.0,Citadine,Urbaine,430.0
+S0899,36.0,12.0,80300.0,Utilitaire,Urbaine,3270.0
+S0900,48.0,29.0,177800.0,Citadine,Urbaine,9600.0

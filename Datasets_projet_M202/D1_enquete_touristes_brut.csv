@@ -1,0 +1,1016 @@
+﻿id_touriste,age,sexe,pays_origine,ville_visitee,niveau_etudes,revenu_mensuel_MAD,nb_enfants,taille_cm,poids_kg,type_hebergement,categorie_hotel,duree_sejour_nuits,agence_reservation,depense_loisirs_MAD,depense_hebergement_MAD,depense_alimentation_MAD,depense_restaurant_MAD,budget_vacances_MAD,temperature_moyenne_C,depense_excursions_MAD,transport_interne,reserve_excursion,note_accueil,note_proprete,note_transport,note_securite,note_prix,frequence_visite,satisfaction
+T0879,35.0,Femme,Royaume-Uni,Marrakech,Doctorat,16640.0,1,155.0,59.8,Hôtel,4 étoiles,5,BerbereAventure,1406.0,4655.0,1338.0,1347.0,11770.0,18.2,396.0,Train,1,6.8,6.2,6.1,6.8,5.9,Première visite,Neutre
+T0878,49.0,Femme,Royaume-Uni,Tetouan,Master,13390.0,3,160.0,62.4,Famille/amis,,3,AtlantisMaroc,927.0,226.0,656.0,813.0,3281.0,28.4,485.0,Voiture de location,0,5.5,5.3,4.9,5.9,6.2,Première visite,Insatisfait
+T0359,40.0,Homme,Allemagne,Agadir,Bac,8520.0,0,174.0,67.4,Famille/amis,,12,KasbahTravel,1012.0,157.0,2486.0,3324.0,7252.0,28.1,469.0,Bus,1,8.0,6.3,9.5,6.3,8.6,Habitué (3+ visites),Neutre
+T0177,46.0,Homme,Espagne,Marrakech,LICENCE,5740.0,1,186.0,,Famille/amis,,3,AtlantisMaroc,162.0,0.0,493.0,532.0,2261.0,20.7,697.0,Bus,0,4.7,4.8,6.1,8.1,7.1,Première visite,Insatisfait
+T0012,41.0,Femme,Maroc (MRE),Chefchaouen,Doctorat,8950.0,0,163.0,,Location Airbnb,,5,RiadConnect,825.0,2394.0,1024.0,799.0,8025.0,29.7,420.0,Voiture de location,0,6.3,8.0,6.8,7.2,9.5,Première visite,Très satisfait
+T0930,30.0,Femme,Maroc (MRE),Essaouira,Doctorat,7550.0,1,158.0,54.1,Famille/amis,,11,AgadirSun,693.0,425.0,1949.0,2446.0,4559.0,14.0,164.0,Bus,0,7.5,9.3,7.7,5.0,10.0,Habitué (3+ visites),Satisfait
+T0034,46.0,Homme,Allemagne,Ouarzazate,Master,14760.0,4,176.0,74.7,Riad,,5,AgadirSun,847.0,4797.0,1337.0,2069.0,11074.0,26.2,,Bus,1,7.2,8.9,4.0,,7.8,Première visite,Neutre
+T0396,43.0,Femme,Etats-Unis,Agadir,licence,19050.0,0,167.0,74.1,Hôtel,4 étoiles,5,ParisMarrakech,1320.0,5082.0,1546.0,2052.0,11225.0,18.1,440.0,Train,1,7.0,8.2,7.8,8.9,9.2,Première visite,Satisfait
+T0511,37.0,Homme ,Belgique,Tanger,Licence,15200.0,0,174.0,62.2,Hôtel,5 étoiles,4,CapSouss,1269.0,3335.0,1135.0,1753.0,7744.0,16.6,354.0,Bus,1,7.0,9.1,6.5,4.7,9.3,Habitué (3+ visites),
+T0856,46.0,H,Maroc (MRE),Ouarzazate,,6620.0,0,172.0,64.5,Famille/amis,,9,ZelligeTours,633.0,80.0,1548.0,1814.0,5474.0,28.0,,Train,0,5.3,7.0,6.1,8.7,4.5,Déjà venu 1-2 fois,Satisfait
+T0348,,Femme,Etats-Unis,Agadir,Licence,12250.0,2,167.0,76.0,Hôtel,4 étoiles,6,IberiaMaghreb,1036.0,4475.0,1511.0,1158.0,6362.0,17.1,260.0,Voiture de location,1,7.0,3.8,9.7,7.6,5.5,Déjà venu 1-2 fois,Satisfait
+T0310,43.0,Femme,France,Agadir,Bac,9020.0,0,156.0,57.5,Hôtel,2 étoiles,5,DirectEnLigne,640.0,3158.0,994.0,1243.0,4646.0,25.4,671.0,Voiture de location,0,10.0,5.0,7.9,9.5,6.0,Première visite,Satisfait
+T0885,34.0,Homme,États-Unis,Rabat,Bac,14850.0,1,175.0,74.3,Location Airbnb,,8,EuroMaroc,923.0,5421.0,2221.0,2409.0,12674.0,26.1,680.0,Bus,1,6.9,7.4,9.7,8.0,6.7,Première visite,Très satisfait
+T0613,36.0,F,Canada,Marrakech,Master,5670.0,0,163.0,61.9,Location Airbnb,,5,BerbereAventure,684.0,1757.0,807.0,1180.0,4446.0,20.0,514.0,Bus,0,6.1,9.2,5.7,,7.0,Habitué (3+ visites),Satisfait
+T0317,51.0,Homme,Pays-Bas,Meknès,Licence,14090.0,2,175.0,,Hôtel,5 étoiles,7,saharatours,1160.0,5901.0,1746.0,2216.0,12033.0,22.6,717.0,Train,1,4.4,5.7,7.5,10.0,8.4,Habitué (3+ visites),Insatisfait
+T0132,28.0,Homme ,Italie,Agadir,Licence,14600.0,3,171.0,57.7,Hôtel,4 étoiles,7,ZelligeTours,1249.0,5792.0,1972.0,2466.0,10001.0,21.1,,Voiture de location,1,6.8,6.1,8.1,7.2,7.0,Première visite,Neutre
+T0611,56.0,Femme,Maroc (MRE),Tanger,Master,14850.0,1,174.0,72.6,Riad,,12,IberiaMaghreb,1122.0,11849.0,3280.0,3307.0,20557.0,23.1,686.0,Voiture de location,1,6.3,7.4,6.6,5.3,7.6,Première visite,Satisfait
+T0199,39.0,F,Pays-Bas,Fès,Bac,28610.0,0,168.0,75.6,Hôtel,5 étoiles,5,ZelligeTours,2010.0,7352.0,2211.0,2427.0,14118.0,29.4,427.0,Train,1,9.2,6.8,7.6,10.0,6.6,Déjà venu 1-2 fois,Satisfait
+T0196,47.0,Homme,États-Unis,Fès,Master,13650.0,1,177.0,73.6,Famille/amis,,6,NomadesDuSud,1053.0,93.0,1641.0,2094.0,4452.0,29.2,406.0,Voiture de location,1,6.3,5.3,7.5,10.0,6.0,Déjà venu 1-2 fois,Très satisfait
+T0521,45.0,Femme ,États-Unis,Meknès,Master,21520.0,3,167.0,66.9,Hôtel,5 étoiles,7,SaharaTours,1681.0,8153.0,2289.0,3373.0,15949.0,22.2,667.0,Voiture de location,1,8.6,6.7,5.3,5.4,7.3,Première visite,Très insatisfait
+T0887,55.0,homme,États-Unis,Rabat,Bac,6720.0,1,190.0,,Hôtel,4 étoiles,7,NomadesDuSud,672.0,3443.0,1378.0,1725.0,8162.0,24.7,,Voiture de location,0,7.7,6.0,7.2,7.1,7.2,Déjà venu 1-2 fois,Neutre
+T0061,33.0,H,Espagne,fès,Bac,11560.0,1,177.0,73.7,Hôtel,5 étoiles,5,MedinaTrip,957.0,3457.0,1235.0,1738.0,8511.0,23.7,713.0,Voiture de location,1,6.4,6.4,6.9,6.4,8.1,Déjà venu 1-2 fois,Insatisfait
+T0993,35.0,H,Arabie Saoudite,Rabat,Licence,24620.0,2,177.0,70.5,Hôtel,5 étoiles,6,IberiaMaghreb,1616.0,7815.0,2282.0,2580.0,15425.0,17.4,,Voiture de location,1,5.3,7.5,6.7,7.6,5.7,Déjà venu 1-2 fois,Satisfait
+T0439,54.0,Homme,Espagne,Tétouan,Master,10990.0,1,185.0,83.8,Camping,,4,AgadirSun,968.0,524.0,877.0,,4518.0,23.3,698.0,Train,1,7.0,7.2,9.4,8.1,6.5,Déjà venu 1-2 fois,Insatisfait
+T0900,47.0,Femme,Royaume-Uni,Chefchaouen,MASTER,15810.0,0,166.0,70.3,Riad,,2,CapSouss,1082.0,2054.0,372.0,,7349.0,15.8,303.0,Voiture de location,1,5.6,5.9,5.5,6.6,6.3,Habitué (3+ visites),Neutre
+T0757,59.0,femme,Royaume-Uni,Marrakech,Licence,12380.0,1,157.0,68.4,Hôtel,5 étoiles,8,BerbereAventure,1245.0,6108.0,1882.0,2082.0,12966.0,21.6,676.0,Voiture de location,1,8.3,8.8,7.4,6.1,7.3,Déjà venu 1-2 fois,Satisfait
+T0367,58.0,Femme ,États-Unis,Casablanca,Licence,20300.0,1,156.0,66.4,Hôtel,4 étoiles,5,AtlasVoyages,1498.0,5771.0,1499.0,2439.0,11728.0,14.5,244.0,Train,1,7.0,6.9,7.3,6.7,6.2,Première visite,Neutre
+T0789,45.0,Femme ,Belgique,Agadir,Master,12440.0,0,175.0,,Hôtel,3 étoiles,7,ZelligeTours,1317.0,5116.0,1848.0,2125.0,12630.0,27.8,559.0,Train,0,5.6,5.0,7.7,6.4,7.6,Première visite,Insatisfait
+T0366,38.0,Homme,France,Casablanca,Master,6300.0,2,163.0,62.7,Riad,,2,BerbereAventure,344.0,1175.0,317.0,236.0,1649.0,24.8,679.0,Voiture de location,0,6.1,8.3,8.9,8.0,7.3,Première visite,Très insatisfait
+T0603,49.0,F,France,Essaouira,Licence,8400.0,2,164.0,71.3,Hôtel,3 étoiles,3,OasisEvasion,663.0,1515.0,767.0,812.0,6453.0,26.6,656.0,Voiture de location,0,5.8,4.7,7.0,8.4,3.5,Déjà venu 1-2 fois,Insatisfait
+T0073,59.0,H,Italie,Casablanca,Bac,17870.0,2,183.0,82.6,Hôtel,5 étoiles,2,Rif&Co,1127.0,2002.0,669.0,1140.0,5913.0,24.3,,Voiture de location,1,5.0,5.5,7.7,7.8,7.1,Première visite,Insatisfait
+T0213,34.0,Femme,france,Agadir,Bac,12070.0,3,161.0,63.0,Riad,,5,ParisMarrakech,1170.0,4230.0,1151.0,1780.0,8350.0,21.1,,Voiture de location,0,7.4,5.9,6.2,7.1,6.8,Déjà venu 1-2 fois,Très insatisfait
+T0300,58.0,Homme,Maroc (MRE),Fès,Bac,8810.0,1,184.0,76.2,Famille/amis,,11,DirectEnLigne,867.0,234.0,2297.0,3102.0,4824.0,21.1,651.0,Bus,0,8.0,8.9,6.0,7.3,8.5,Déjà venu 1-2 fois,Satisfait
+T0004,50.0,femme,Maroc (MRE),Meknès,Master,,0,173.0,71.9,Riad,,12,OasisEvasion,895.0,11340.0,3073.0,2458.0,15049.0,31.1,337.0,Train,0,7.9,5.4,7.2,7.8,7.5,Première visite,Satisfait
+T0849,49.0,Homme,Royaume-Uni,Agadir,LICENCE,8340.0,1,170.0,66.8,Hôtel,4 étoiles,5,AtlantisMaroc,575.0,2775.0,1070.0,758.0,6587.0,32.8,,Voiture de location,1,7.4,7.6,6.6,4.1,5.6,Première visite,Neutre
+T0167,47.0,F,Espagne,Meknès,bac,3420.0,0,158.0,61.4,Riad,,6,Rif&Co,383.0,2234.0,831.0,770.0,3414.0,22.0,659.0,Bus,0,4.7,7.9,4.9,4.7,7.9,Première visite,Neutre
+T0953,25.0,Femme,États-Unis,Tanger,Master,7270.0,0,156.0,,Riad,,8,RiadConnect,738.0,4872.0,1621.0,1416.0,11103.0,19.0,,Bus,0,4.0,9.2,7.7,6.7,6.3,Première visite,Très insatisfait
+T0815,,femme,Pays-Bas,Essaouira,Licence,11070.0,1,155.0,,Famille/amis,,6,KasbahTravel,1114.0,223.0,1439.0,1546.0,2602.0,14.8,185.0,Bus,1,3.7,7.9,5.1,9.4,7.7,Première visite,Neutre
+T0676,30.0,Femme,États-Unis,Tanger,Master,8500.0,0,162.0,,Riad,,3,MedinaTrip,707.0,2020.0,657.0,443.0,5469.0,24.3,743.0,Bus,0,4.4,5.8,7.8,7.2,9.0,Habitué (3+ visites),Insatisfait
+T0840,59.0,homme,États-Unis,Marrakesh,Licence,12120.0,3,171.0,80.0,Location Airbnb,,4,IberiaMaghreb,1048.0,2356.0,937.0,913.0,6709.0,14.3,129.0,Voiture de location,1,6.1,4.3,8.4,7.7,9.7,Déjà venu 1-2 fois,Satisfait
+T0194,52.0,Femme,France,Casablanca,Licence,14620.0,0,164.0,,Riad,,4,ZelligeTours,958.0,3811.0,967.0,931.0,8629.0,22.3,679.0,Train,1,5.4,7.8,8.8,6.8,4.2,Première visite,Satisfait
+T0974,55.0,Homme,Espagne,Chefchaouen,Licence,,0,175.0,80.7,Riad,,5,MedinaTrip,1414.0,6963.0,1551.0,2398.0,15912.0,31.7,330.0,Voiture de location,1,4.9,10.0,5.0,9.4,5.5,Déjà venu 1-2 fois,Très satisfait
+T0812,57.0,M,Maroc (MRE),Agadir,Bac,3220.0,0,185.0,80.7,Famille/amis,,9,GoldenSands,898.0,90.0,1437.0,881.0,5011.0,31.0,319.0,Bus,0,7.5,5.4,5.8,9.3,7.8,Déjà venu 1-2 fois,Neutre
+T0952,51.0,femme,Royaume-Uni,Casablanca,bac,6800.0,1,161.0,65.7,Hôtel,2 étoiles,4,ZelligeTours,669.0,2043.0,746.0,612.0,4440.0,25.2,613.0,Train,0,5.9,7.1,9.1,4.2,6.8,Déjà venu 1-2 fois,Très insatisfait
+T0342,42.0,Femme,Royaume-Uni,Casablanca,Master,,0,159.0,68.2,Location Airbnb,,5,ParisMarrakech,1120.0,3815.0,1436.0,2813.0,8264.0,23.3,695.0,Train,1,8.9,6.7,6.9,7.2,8.0,Déjà venu 1-2 fois,Très satisfait
+T0433,23.0,Femme,France,Marrakech,Bac,7860.0,0,171.0,65.5,Location Airbnb,,8,RiadConnect,724.0,3473.0,1643.0,1148.0,5302.0,16.8,246.0,Bus,0,6.6,6.2,9.2,7.1,6.4,Habitué (3+ visites),Neutre
+T0966,49.0,Homme,Chine,Marrakech,Doctorat,,0,184.0,,Riad,,7,CapSouss,1169.0,7480.0,2120.0,2390.0,15483.0,27.6,,Bus,1,8.4,9.8,5.6,10.0,10.0,Déjà venu 1-2 fois,Très satisfait
+T0289,20.0,Femme,Maroc (MRE),Casablanca,Licence,4620.0,0,163.0,65.3,Location Airbnb,,12,AtlantisMaroc,675.0,3816.0,2127.0,2201.0,5729.0,28.3,492.0,Bus,0,6.2,9.2,9.8,6.8,7.8,Première visite,Satisfait
+T0795,51.0,Femme ,Canada,Fès,Bac,,0,161.0,74.0,Hôtel,5 étoiles,6,Rif&Co,1433.0,6649.0,2144.0,3218.0,11084.0,25.2,622.0,Voiture de location,1,6.0,7.2,3.7,6.2,5.8,Habitué (3+ visites),
+T0380,33.0,M,États-Unis,Agadir,MASTER,,0,180.0,72.6,Location Airbnb,,6,EuroMaroc,1027.0,3499.0,1553.0,2518.0,9099.0,31.9,246.0,Voiture de location,1,4.7,5.3,7.7,6.5,5.3,Première visite,Neutre
+T0710,45.0,Homme,Royaume-Uni,Fès,Master,20800.0,2,162.0,67.2,Hôtel,5 étoiles,5,Rif&Co,1397.0,5554.0,1622.0,2144.0,11433.0,34.1,190.0,Voiture de location,1,6.9,6.0,7.6,8.3,8.7,Déjà venu 1-2 fois,Très insatisfait
+T0510,49.0,Homme,Espagne,Chefchaouen,Doctorat,28190.0,1,187.0,,Riad,,3,MedinaTrip,1651.0,5164.0,1262.0,1162.0,12813.0,34.1,210.0,Voiture de location,1,8.9,6.9,4.0,7.4,8.0,Déjà venu 1-2 fois,Satisfait
+T0533,34.0,Femme,France,Dakhla,Bac,4430.0,0,158.0,60.7,Riad,,5,DirectEnLigne,726.0,2264.0,901.0,1003.0,3429.0,28.8,511.0,Bus,0,7.4,8.1,1.9,7.4,7.0,Habitué (3+ visites),Satisfait
+T0575,31.0,H,Belgique,Essaouira,Master,7200.0,0,175.0,65.8,Location Airbnb,,3,MedinaTrip,372.0,1332.0,637.0,791.0,2329.0,35.4,127.0,Bus,0,4.3,9.1,4.4,6.4,5.0,Première visite,Très insatisfait
+T0584,44.0,Homme,Espagne,Essaouira,Bac,6480.0,0,187.0,,Hôtel,2 étoiles,6,DirectEnLigne,459.0,2823.0,1159.0,696.0,4797.0,19.9,489.0,Bus,0,7.6,7.8,9.1,6.4,6.4,Première visite,
+T0470,34.0,H,Pays-Bas,Casablanca,Bac,19030.0,2,190.0,74.6,Hôtel,5 étoiles,4,AtlasVoyages,1077.0,4237.0,1204.0,1351.0,9943.0,30.7,,Voiture de location,1,4.3,7.0,8.1,5.0,8.8,Première visite,Très insatisfait
+T0024,39.0,femme,France ,Marrakech,BAC,13840.0,0,160.0,,Hôtel,5 étoiles,6,RiadConnect,1072.0,4729.0,1532.0,,10041.0,15.4,231.0,Voiture de location,1,5.9,4.8,10.0,8.3,5.9,Première visite,Neutre
+T0579,26.0,Femme,France,Casablanca,Doctorat,5130.0,0,173.0,68.3,Riad,,1,KasbahTravel,509.0,244.0,349.0,144.0,1496.0,28.2,518.0,Bus,0,6.7,6.1,8.0,9.4,6.3,Première visite,Satisfait
+T0282,30.0,Femme,Maroc (MRE),Tanger,Bac,3730.0,0,162.0,56.6,Hôtel,2 étoiles,8,ZelligeTours,571.0,2959.0,1199.0,1109.0,3687.0,15.6,170.0,Bus,0,6.5,5.1,7.9,8.1,6.8,Habitué (3+ visites),Très insatisfait
+T0448,58.0,Femme,États-Unis,Agadir,Licence,,3,162.0,,Location Airbnb,,10,AtlasVoyages,2076.0,13922.0,4757.0,9264.0,31114.0,37.2,112.0,Voiture de location,1,6.8,7.0,6.6,9.7,7.3,Première visite,Neutre
+T0842,18.0,femme,Maroc (MRE),marrakech,Master,8640.0,0,163.0,61.2,Famille/amis,,9,RiadConnect,891.0,82.0,1809.0,2447.0,7058.0,19.5,,Train,0,5.1,6.7,4.6,4.1,8.9,Première visite,Très insatisfait
+T0873,61.0,Femme,France,Tetouan,Licence,10060.0,1,157.0,,Hôtel,4 étoiles,4,ParisMarrakech,774.0,2433.0,886.0,748.0,8481.0,29.2,537.0,Voiture de location,0,10.0,8.4,7.2,8.0,7.0,Habitué (3+ visites),Très satisfait
+T0563,43.0,Homme,Arabie Saoudite,Fès,BAC,,0,168.0,,Hôtel,3 étoiles,5,Rif&Co,1496.0,3914.0,1335.0,1017.0,8560.0,23.8,674.0,Train,1,6.4,8.1,6.0,7.2,7.4,Déjà venu 1-2 fois,Insatisfait
+T0818,18.0,Femme,FRANCE,Agadir,Bac,10210.0,0,164.0,65.9,Hôtel,5 étoiles,4,CapSouss,837.0,2533.0,759.0,1121.0,5875.0,25.2,697.0,Bus,0,6.5,7.9,5.6,7.0,7.6,Déjà venu 1-2 fois,Très insatisfait
+T0362,40.0,femme,Espagne,Rabat,Bac,5390.0,0,169.0,63.2,Location Airbnb,,5,RiadConnect,523.0,1665.0,876.0,924.0,8287.0,23.8,720.0,Bus,0,8.6,5.9,6.8,5.8,8.1,Déjà venu 1-2 fois,Insatisfait
+T0353,41.0,F,Maroc (MRE),Agadir,Bac,8600.0,1,177.0,77.9,Famille/amis,,8,AtlantisMaroc,735.0,355.0,1449.0,1262.0,1466.0,23.9,742.0,Train,0,8.0,5.1,9.0,7.7,6.0,Déjà venu 1-2 fois,Satisfait
+T0568,43.0,H,Espagne,Agadir,Master,7390.0,1,165.0,63.0,Riad,,4,CapSouss,719.0,2585.0,715.0,970.0,6655.0,32.2,250.0,Bus,0,5.9,7.7,6.8,7.0,5.6,Première visite,Satisfait
+T0653,43.0,homme,Royaume-Uni,Marrakech,Bac,15530.0,3,192.0,85.3,Hôtel,5 étoiles,2,SaharaTours,1058.0,1782.0,586.0,948.0,1754.0,21.0,529.0,Voiture de location,1,8.6,7.0,7.3,7.2,7.0,Déjà venu 1-2 fois,Satisfait
+T0864,42.0,Femme,Canada,Ouarzazate,doctorat,9860.0,2,164.0,65.4,Location Airbnb,,4,AtlantisMaroc,532.0,2032.0,947.0,1302.0,6112.0,21.3,696.0,Voiture de location,0,5.1,7.3,4.2,8.4,9.0,Première visite,Satisfait
+T0893,44.0,Homme,France,Chefchaouen,Doctorat,20190.0,1,174.0,81.1,Riad,,3,RiadConnect,1141.0,3973.0,945.0,1391.0,9579.0,26.0,711.0,Train,1,6.4,7.1,5.7,5.4,4.8,Première visite,Satisfait
+T0985,40.0,M,France,Tanger,Licence,8360.0,1,163.0,63.8,Hôtel,2 étoiles,5,GoldenSands,576.0,2774.0,882.0,947.0,3642.0,16.1,262.0,Bus,0,8.0,7.6,7.6,9.9,8.0,Déjà venu 1-2 fois,Très satisfait
+T0850,53.0,Femme,Espagne,Ouarzazate,Bac,8530.0,0,162.0,,Camping,,5,SaharaTours,758.0,263.0,960.0,1582.0,3176.0,32.7,239.0,Train,0,5.1,7.2,8.1,8.0,4.2,Première visite,Neutre
+T0453,199.0,Femme ,Espagne,Marrakech,Bac,17860.0,2,167.0,,Hôtel,4 étoiles,7,MedinaTrip,1187.0,6787.0,2285.0,2082.0,12162.0,21.5,572.0,Voiture de location,1,9.4,7.3,6.4,6.1,7.8,Déjà venu 1-2 fois,Satisfait
+T0235,50.0,Femme ,États-Unis,Tetouan,Doctorat,24150.0,1,165.0,,Hôtel,5 étoiles,4,BerbereAventure,1523.0,5144.0,1305.0,2329.0,11590.0,17.9,328.0,Train,1,9.7,8.2,7.2,6.7,8.9,Première visite,Très satisfait
+T0632,41.0,H,Italie,Rabat,Master,,1,170.0,67.6,Location Airbnb,,6,MedinaTrip,1217.0,5138.0,2003.0,2164.0,13523.0,24.8,661.0,Train,1,4.7,9.5,5.9,7.3,8.7,Déjà venu 1-2 fois,Satisfait
+T0481,35.0,Femme,Belgique,Tetouan,Master,8600.0,0,164.0,,Hôtel,4 étoiles,3,OasisEvasion,906.0,1755.0,687.0,737.0,5737.0,13.0,80.0,Bus,0,9.2,3.8,5.9,9.1,6.5,Déjà venu 1-2 fois,Satisfait
+T0921,44.0,F,Espagne,Tanger,Bac,8380.0,2,176.0,,Riad,,6,SaharaTours,820.0,3953.0,1176.0,1519.0,6701.0,28.6,488.0,Train,0,4.3,7.9,4.4,6.0,6.6,Première visite,Neutre
+T0330,54.0,femme,Espagne,Essaouira,Licence,8390.0,2,168.0,,Hôtel,2 étoiles,5,MedinaTrip,755.0,2767.0,1148.0,1472.0,4177.0,24.9,643.0,Train,0,7.0,6.8,4.2,10.0,6.0,Première visite,Très satisfait
+T0029,45.0,Femme,Allemagne,Agadir,Bac,13690.0,1,166.0,69.2,Hôtel,5 étoiles,5,GoldenSands,751.0,3873.0,1264.0,1290.0,6064.0,28.2,615.0,Voiture de location,0,6.3,5.3,8.2,7.4,7.0,Première visite,Très insatisfait
+T0587,24.0,Homme,Canada,Agadir,Bac,10560.0,0,186.0,73.6,Hôtel,5 étoiles,1,AgadirSun,580.0,578.0,239.0,204.0,2589.0,22.3,655.0,Train,0,6.5,8.7,7.3,8.8,6.8,Déjà venu 1-2 fois,Neutre
+T0726,25.0,F,France,Tétouan,Bac,5410.0,0,167.0,65.5,Hôtel,2 étoiles,7,AgadirSun,608.0,3084.0,1243.0,1554.0,6542.0,22.4,639.0,Bus,0,9.1,5.0,5.7,7.5,7.8,Première visite,Neutre
+T0445,61.0,homme,Allemagne,Marrakech,Bac,14580.0,1,172.0,,Hôtel,4 étoiles,8,KasbahTravel,1125.0,6680.0,2236.0,3589.0,13157.0,17.6,409.0,Voiture de location,1,8.6,8.7,6.1,5.2,6.6,Habitué (3+ visites),Très satisfait
+T0826,39.0,Femme,Canada,Dakhla,Master,14880.0,2,173.0,66.3,Riad,,5,DirectEnLigne,967.0,4985.0,1510.0,2273.0,11638.0,19.9,523.0,Voiture de location,0,7.2,8.8,3.9,7.4,9.9,Déjà venu 1-2 fois,Neutre
+T0872,35.0,Homme,États-Unis,Ouarzazate,Licence,,0,164.0,56.7,Hôtel,5 étoiles,4,NomadesDuSud,1111.0,3790.0,1054.0,2017.0,8296.0,22.6,661.0,Voiture de location,1,7.5,5.8,4.5,8.2,6.1,Première visite,Neutre
+T0959,26.0,H,Allemagne,Fès,Bac,11900.0,1,174.0,63.8,Hôtel,5 étoiles,10,AtlantisMaroc,885.0,7077.0,2432.0,1980.0,17544.0,33.6,199.0,Voiture de location,0,6.7,5.3,7.1,6.4,5.2,Première visite,Insatisfait
+T0086,52.0,homme,France,Rabat,Bac,14940.0,1,177.0,,Famille/amis,,6,EuroMaroc,890.0,399.0,1501.0,2722.0,4473.0,22.9,641.0,Train,0,5.9,10.0,7.2,8.2,7.3,Déjà venu 1-2 fois,Très satisfait
+T0107,53.0,Homme,France,Fès,Licence,5540.0,5,154.0,64.3,Hôtel,4 étoiles,7,IberiaMaghreb,724.0,3148.0,1260.0,1201.0,6617.0,38.0,119.0,Voiture de location,0,8.1,6.5,6.5,6.9,7.8,Première visite,Satisfait
+T0245,19.0,homme,Canada,Rabat,,7850.0,0,169.0,67.6,Hôtel,3 étoiles,2,KasbahTravel,835.0,1156.0,271.0,593.0,3894.0,27.6,563.0,Bus,0,6.2,9.8,8.8,6.6,6.1,Habitué (3+ visites),Satisfait
+T0400,51.0,Homme,Pays-Bas,Marrakech,Licence,20700.0,1,178.0,86.8,Riad,,9,Rif&Co,1538.0,12175.0,2990.0,4605.0,20544.0,19.6,491.0,Voiture de location,1,8.8,7.9,6.4,7.0,5.2,Habitué (3+ visites),Très satisfait
+T0522,42.0,Femme ,Espagne,Agadir,Bac,2820.0,1,166.0,65.7,Hôtel,2 étoiles,5,AgadirSun,594.0,1481.0,712.0,747.0,3192.0,27.3,593.0,Bus,0,9.4,6.5,6.4,8.0,7.7,Déjà venu 1-2 fois,Très satisfait
+T0013,34.0,Femme ,Allemagne,Marrakech,licence,13100.0,1,160.0,66.0,Hôtel,5 étoiles,10,ParisMarrakech,1183.0,7770.0,2435.0,4099.0,16603.0,18.6,417.0,Train,0,9.1,9.1,7.5,6.9,4.6,Déjà venu 1-2 fois,Satisfait
+T0718,26.0,Femme,Allemagne,Tanger,Licence,16880.0,0,176.0,67.4,Famille/amis,,8,Rif&Co,1014.0,439.0,2340.0,2470.0,7717.0,25.4,694.0,Voiture de location,1,9.7,8.4,6.3,7.2,5.4,Déjà venu 1-2 fois,Satisfait
+T0833,48.0,Homme,Italie,Casablanca,Licence,13220.0,0,168.0,74.2,Camping,,6,SaharaTours,947.0,932.0,1415.0,1300.0,5452.0,23.6,761.0,Bus,1,5.3,6.5,7.1,7.4,6.6,Première visite,Insatisfait
+T0848,45.0,H,Allemagne,Marrakech,Licence,8710.0,0,,66.1,Hôtel,3 étoiles,2,DirectEnLigne,555.0,1317.0,599.0,601.0,2378.0,26.5,678.0,Bus,0,6.8,10.0,8.7,4.4,5.9,Première visite,Neutre
+T0697,45.0,Femme,France,Marrakech,Bac,7860.0,0,165.0,73.7,Riad,,4,RiadConnect,774.0,2737.0,795.0,969.0,8046.0,17.3,333.0,Bus,0,7.3,8.8,7.5,6.4,7.1,Première visite,Satisfait
+T0337,50.0,M,Espagne,Marrakech,Bac,14310.0,4,174.0,,Hôtel,5 étoiles,3,NomadesDuSud,903.0,2467.0,916.0,882.0,5408.0,25.8,676.0,Voiture de location,0,4.7,6.6,5.8,6.0,6.1,Première visite,Insatisfait
+T0732,27.0,Femme,France,Agadir,Licence,5470.0,1,164.0,56.9,Hôtel,2 étoiles,5,AtlantisMaroc,404.0,2136.0,936.0,1063.0,4617.0,14.8,209.0,Bus,0,7.2,9.8,7.0,8.6,8.5,Déjà venu 1-2 fois,Très satisfait
+T0643,40.0,homme,Maroc (MRE),Fès,Licence,4620.0,1,175.0,7.5,Hôtel,2 étoiles,13,BerbereAventure,1052.0,5168.0,2183.0,2603.0,12718.0,23.7,700.0,Bus,0,8.9,6.6,6.7,7.1,6.7,Première visite,Satisfait
+T0204,31.0,femme,Royaume-Uni,Dakhla,Licence,13450.0,0,165.0,66.2,Location Airbnb,,9,EuroMaroc,1158.0,5718.0,2369.0,3640.0,10306.0,24.5,657.0,Voiture de location,1,6.1,5.5,5.6,6.6,5.4,Première visite,Satisfait
+T0915,27.0,H,France,Marrakech,Bac,8710.0,0,178.0,61.3,Camping,,5,NomadesDuSud,709.0,459.0,988.0,712.0,2829.0,22.6,659.0,Voiture de location,0,8.8,8.8,10.0,9.7,5.7,Première visite,Satisfait
+T0149,27.0,Homme,Italie,Marrakech,Bac,,0,177.0,65.6,Hôtel,2 étoiles,6,BerbereAventure,982.0,4167.0,1441.0,1104.0,8661.0,21.4,561.0,Bus,0,4.2,5.8,6.3,9.6,8.0,Première visite,Insatisfait
+T0122,42.0,femme,États-Unis,Casablanca,Bac,8930.0,0,161.0,63.0,Hôtel,4 étoiles,3,SaharaTours,582.0,1712.0,631.0,514.0,4239.0,27.1,,Voiture de location,0,7.4,5.5,9.2,7.1,7.7,Première visite,Neutre
+T0251,28.0,H,Royaume-Uni,Rabat,bac,8480.0,1,187.0,75.8,Riad,,3,AgadirSun,461.0,2290.0,553.0,464.0,5103.0,27.3,538.0,Train,0,5.3,5.6,7.1,7.4,8.2,Première visite,Insatisfait
+T0895,,Homme,France,Rabat,Bac,7990.0,0,184.0,67.9,Location Airbnb,,6,AgadirSun,861.0,2694.0,1215.0,1283.0,6177.0,28.3,497.0,Bus,0,7.7,7.5,9.3,7.7,7.0,Première visite,Neutre
+T0280,18.0,Femme,France,Marrakech,Licence,4920.0,0,,59.8,Hôtel,3 étoiles,3,Rif&Co,596.0,1145.0,536.0,376.0,1688.0,23.4,,Bus,0,6.5,7.1,7.1,7.6,8.1,Première visite,Neutre
+T0208,58.0,Homme,Royaume-Uni,Rabat,Bac,28800.0,0,178.0,,Hôtel,5 étoiles,6,RiadConnect,1650.0,8946.0,2510.0,4638.0,18765.0,22.2,669.0,Train,1,5.0,7.7,7.6,7.5,7.2,Première visite,Neutre
+T0428,28.0,homme,France,Agadir,Bac,10120.0,1,165.0,61.5,Famille/amis,,7,ParisMarrakech,835.0,74.0,1707.0,1288.0,4760.0,20.3,581.0,Train,0,7.1,4.7,6.9,8.3,6.1,Déjà venu 1-2 fois,Neutre
+T0749,39.0,Homme,Chine,Agadir,Master,11520.0,2,171.0,68.6,Hôtel,4 étoiles,2,EuroMaroc,955.0,1477.0,331.0,445.0,7201.0,20.1,556.0,Train,0,6.8,9.6,6.6,8.6,9.2,Déjà venu 1-2 fois,Insatisfait
+T0627,61.0,H,Maroc (MRE),Marrakech,Doctorat,12740.0,1,172.0,,Famille/amis,,8,SaharaTours,1020.0,396.0,1906.0,2528.0,5375.0,20.3,496.0,Voiture de location,1,6.4,7.0,7.3,7.7,6.7,Habitué (3+ visites),Satisfait
+T0961,46.0,Femme,Canada,Chefchaouen,Licence,8830.0,0,159.0,,Riad,,4,AgadirSun,933.0,2764.0,748.0,930.0,6126.0,20.2,560.0,Bus,0,7.8,8.5,6.6,8.1,8.0,Première visite,Très satisfait
+T0357,38.0,Homme,Royaume-Uni,Agadir,Licence,15090.0,1,168.0,69.9,Riad,,6,BerbereAventure,1155.0,6218.0,1610.0,1425.0,8346.0,28.8,430.0,Voiture de location,0,9.4,7.7,4.3,10.0,6.0,Première visite,Très satisfait
+T0134,36.0,Homme,États-Unis,Tanger,Doctorat,,1,177.0,63.9,Riad,,6,KasbahTravel,829.0,4944.0,1293.0,2216.0,7598.0,29.8,362.0,Bus,0,3.5,6.7,7.2,,4.7,Habitué (3+ visites),Très insatisfait
+T0545,30.0,Homme,France,Rabat,Bac,8280.0,0,188.0,77.8,Riad,,5,AtlasVoyages,754.0,3200.0,1006.0,1159.0,5190.0,21.8,693.0,Bus,0,5.8,4.1,7.5,8.3,6.3,Déjà venu 1-2 fois,Insatisfait
+T0877,23.0,Femme,Belgique,Chefchaouen,bac,3800.0,0,170.0,63.2,Hôtel,2 étoiles,4,KasbahTravel,525.0,1685.0,561.0,,595.0,36.4,179.0,Bus,0,6.1,8.2,4.9,7.6,7.0,Déjà venu 1-2 fois,Satisfait
+T0823,,Homme,Maroc (MRE),Tetouan,Master,19380.0,2,180.0,79.8,Riad,,15,AtlantisMaroc,1509.0,19063.0,4548.0,6438.0,33823.0,22.3,,Voiture de location,1,8.5,4.5,7.4,7.5,6.9,Première visite,Neutre
+T0518,31.0,H,Etats-Unis,Rabat,Master,22560.0,0,180.0,,Hôtel,5 étoiles,8,GoldenSands,1677.0,9883.0,2599.0,5662.0,20140.0,21.6,655.0,Train,1,8.0,6.1,9.2,5.3,9.2,Déjà venu 1-2 fois,Insatisfait
+T0503,36.0,Femme,Royaume-Uni,Fès,Master,10420.0,0,159.0,64.6,Hôtel,4 étoiles,7,AtlantisMaroc,604.0,4632.0,1483.0,2515.0,13679.0,29.5,,Bus,0,8.4,7.0,4.4,5.3,7.2,Déjà venu 1-2 fois,Neutre
+T0369,250.0,Femme,Espagne,Tanger,Master,,0,168.0,57.8,Riad,,5,AgadirSun,654.0,4223.0,1301.0,889.0,7733.0,23.3,726.0,Bus,1,6.3,9.1,7.5,7.1,6.0,Première visite,Très satisfait
+T0988,42.0,Homme,Arabie Saoudite,Marrakech,Doctorat,20640.0,2,171.0,67.8,Hôtel,5 étoiles,3,SaharaTours,1320.0,3296.0,897.0,1781.0,5114.0,20.7,553.0,Voiture de location,1,7.7,4.6,10.0,7.1,6.8,Déjà venu 1-2 fois,Neutre
+T0356,37.0,Femme ,Chine,Tetouan,bac,16360.0,0,166.0,64.7,Riad,,8,MedinaTrip,1188.0,8796.0,2399.0,2833.0,16503.0,18.3,344.0,Voiture de location,1,7.3,5.8,8.5,6.7,8.6,Première visite,Neutre
+T0036,40.0,H,États-Unis,Agadir,Bac,,2,170.0,72.2,Famille/amis,,4,NomadesDuSud,1000.0,251.0,896.0,764.0,1742.0,24.4,,Bus,0,6.4,5.7,7.1,6.2,6.9,Première visite,Insatisfait
+T0464,35.0,femme,Allemagne,Tanger,Master,19870.0,1,149.0,,Hôtel,5 étoiles,4,EuroMaroc,1528.0,4278.0,1288.0,1123.0,11134.0,9.6,105.0,Voiture de location,1,6.1,7.3,8.1,,6.5,Déjà venu 1-2 fois,Très satisfait
+T0951,54.0,Homme,France,Tanger,Licence,10440.0,1,182.0,,Hôtel,4 étoiles,3,AtlasVoyages,947.0,1913.0,696.0,514.0,3633.0,18.2,465.0,Voiture de location,1,7.9,9.0,8.0,5.8,7.0,Première visite,Neutre
+T0891,32.0,Homme,Espagne,Tanger,,8840.0,1,168.0,64.5,Hôtel,4 étoiles,10,EuroMaroc,583.0,5684.0,2031.0,2462.0,11438.0,23.2,573.0,Bus,0,6.2,3.0,7.7,9.0,6.1,Habitué (3+ visites),Très insatisfait
+T0772,71.0,Homme,Etats-Unis,Rabat,Licence,18190.0,1,182.0,89.1,Hôtel,5 étoiles,4,CapSouss,1175.0,3767.0,1193.0,1711.0,8251.0,18.2,,Train,1,5.0,9.6,6.3,6.8,5.5,Première visite,Neutre
+T0957,42.0,H,Belgique,Casablanca,Doctorat,11910.0,1,186.0,81.6,Hôtel,4 étoiles,8,Rif&Co,962.0,6069.0,1976.0,1574.0,9998.0,19.6,,Train,1,7.4,8.6,6.5,5.0,7.5,Déjà venu 1-2 fois,Insatisfait
+T0764,45.0,Homme,France ,Marrakech,Master,6810.0,1,173.0,68.7,Location Airbnb,,3,ParisMarrakech,637.0,1284.0,477.0,517.0,3710.0,35.2,150.0,Bus,0,6.5,8.8,7.1,5.3,8.5,Première visite,Très insatisfait
+T0601,50.0,Femme,États-Unis,Agadir,Licence,,1,167.0,,Famille/amis,,7,SaharaTours,2042.0,623.0,3511.0,3962.0,10155.0,17.7,440.0,Voiture de location,1,5.8,6.0,7.3,9.0,6.9,Habitué (3+ visites),Neutre
+T0820,54.0,H,Espagne,Fès,Master,12300.0,0,183.0,,Hôtel,4 étoiles,6,OasisEvasion,925.0,4307.0,1480.0,1458.0,9375.0,30.0,385.0,Train,1,7.0,5.9,8.4,7.6,8.8,Première visite,Neutre
+T0420,37.0,homme,Royaume-Uni,Ouarzazate,Licence,,0,178.0,78.1,Riad,,4,AtlasVoyages,911.0,3667.0,919.0,1668.0,6946.0,17.3,,Train,1,5.9,8.3,5.6,6.4,5.9,Première visite,Satisfait
+T0944,61.0,H,Chine,Agadir,bac,8350.0,1,,72.0,Riad,,4,IberiaMaghreb,802.0,2610.0,727.0,828.0,6874.0,19.1,486.0,Train,0,9.5,8.1,9.5,9.8,7.0,Première visite,Satisfait
+T0437,49.0,femme,Espagne,Rabat,Licence,15930.0,4,161.0,,Hôtel,4 étoiles,5,OasisEvasion,998.0,4639.0,1602.0,1979.0,10953.0,27.2,598.0,Voiture de location,0,6.5,7.4,9.4,8.2,5.6,Habitué (3+ visites),Insatisfait
+T0060,57.0,H,France,Casablanca,Master,5630.0,2,171.0,,Famille/amis,,9,MedinaTrip,744.0,64.0,1572.0,1643.0,1289.0,17.4,423.0,Bus,0,6.6,7.3,6.2,7.1,5.7,Première visite,Neutre
+T0298,40.0,femme,États-Unis,Agadir,Bac,6470.0,0,157.0,69.5,Hôtel,2 étoiles,6,AtlasVoyages,597.0,3105.0,1017.0,710.0,5942.0,23.5,694.0,Train,0,8.6,8.8,8.3,8.1,9.4,Déjà venu 1-2 fois,Satisfait
+T0832,38.0,Homme,Allemagne,Marrakesh,BAC,11870.0,1,163.0,59.2,Location Airbnb,,4,DirectEnLigne,891.0,2216.0,953.0,1234.0,3218.0,31.6,319.0,Bus,1,7.5,4.5,7.1,5.1,8.7,Habitué (3+ visites),Neutre
+T0942,21.0,Homme,Maroc (MRE),fès,Doctorat,8800.0,1,175.0,72.8,Riad,,12,BerbereAventure,1050.0,8150.0,2617.0,3524.0,14768.0,23.6,711.0,Bus,0,9.7,6.0,4.4,9.3,8.3,Déjà venu 1-2 fois,Satisfait
+T0755,22.0,Femme,Arabie Saoudite,Casablanca,,7980.0,0,168.0,67.1,Hôtel,4 étoiles,8,KasbahTravel,731.0,4403.0,1665.0,1772.0,9104.0,30.8,310.0,Bus,0,7.0,6.3,7.4,8.6,7.0,Déjà venu 1-2 fois,Insatisfait
+T0761,32.0,Homme ,Espagne,Marrakech,Licence,5840.0,0,176.0,73.7,Hôtel,2 étoiles,5,MedinaTrip,669.0,2010.0,1038.0,1230.0,4833.0,29.6,,Bus,0,8.2,6.0,8.0,8.2,6.7,Première visite,Insatisfait
+T0847,19.0,Femme,Belgique,Marrakech,Master,780000.0,0,166.0,64.7,Hôtel,4 étoiles,4,AtlasVoyages,622.0,1837.0,575.0,537.0,968.0,25.1,688.0,Train,0,7.5,7.3,7.1,,9.6,Première visite,Satisfait
+T0209,55.0,Homme,Royaume-Uni,Rabat,Master,16170.0,2,177.0,,Riad,,5,MedinaTrip,1143.0,5577.0,1427.0,1534.0,12216.0,23.0,812.0,Train,1,5.5,7.8,7.5,8.7,7.2,Première visite,Satisfait
+T0809,40.0,femme,Italie,Marrakech,Licence,8750.0,0,168.0,,Hôtel,3 étoiles,7,BerbereAventure,639.0,4212.0,1561.0,1472.0,8856.0,22.4,658.0,Train,0,7.9,5.8,6.7,8.3,7.5,Première visite,Insatisfait
+T0537,46.0,Femme,France,Ouarzazate,Master,12970.0,0,153.0,55.9,Riad,,5,RiadConnect,992.0,4502.0,1102.0,978.0,6594.0,25.6,734.0,Voiture de location,0,10.0,10.0,9.1,6.4,8.8,Déjà venu 1-2 fois,Très satisfait
+T0976,37.0,F,Espagne,Marrakech,Master,13200.0,0,164.0,58.4,Camping,,8,IberiaMaghreb,1028.0,1149.0,2007.0,2946.0,5543.0,32.1,237.0,Bus,1,7.4,6.1,8.2,5.6,6.8,Première visite,Neutre
+T0098,37.0,H,Italie,Casablanca,LICENCE,8930.0,0,166.0,53.1,Famille/amis,,5,NomadesDuSud,624.0,301.0,1049.0,982.0,3006.0,29.8,334.0,Train,0,5.3,10.0,6.9,7.8,5.7,Déjà venu 1-2 fois,Satisfait
+T0806,24.0,Femme,Maroc (MRE),Tanger,Master,5690.0,1,163.0,56.7,Hôtel,2 étoiles,10,Rif&Co,790.0,4403.0,1871.0,1632.0,8508.0,22.4,702.0,Bus,0,7.1,7.4,8.0,6.7,5.0,Première visite,Très satisfait
+T0565,51.0,Homme,Chine,Marrakech,MASTER,10150.0,0,183.0,,Hôtel,4 étoiles,5,AtlantisMaroc,856.0,3004.0,1206.0,,3319.0,22.5,626.0,Bus,1,7.8,5.5,8.8,4.8,7.7,Déjà venu 1-2 fois,Très satisfait
+T0754,38.0,femme,Allemagne,Marrakech,BAC,16260.0,1,156.0,55.3,Riad,,6,CapSouss,910.0,6618.0,1597.0,3228.0,14776.0,28.9,512.0,Voiture de location,0,7.3,6.0,8.6,5.3,8.2,Déjà venu 1-2 fois,Neutre
+T0818,18.0,Femme,FRANCE,Agadir,Bac,10210.0,0,164.0,65.9,Hôtel,5 étoiles,4,CapSouss,837.0,2533.0,759.0,1121.0,5875.0,25.2,697.0,Bus,0,6.5,7.9,5.6,7.0,7.6,Déjà venu 1-2 fois,Très insatisfait
+T0554,32.0,Homme,France,Chefchaouen,BAC,6420.0,0,178.0,67.9,Location Airbnb,,12,EuroMaroc,785.0,4460.0,2217.0,1851.0,9012.0,29.9,404.0,Bus,0,6.7,7.7,4.1,8.1,4.0,Première visite,Neutre
+T0696,31.0,femme,Italie,fès,bac,,0,165.0,61.5,Hôtel,4 étoiles,8,IberiaMaghreb,1079.0,6815.0,2207.0,2148.0,13229.0,36.5,136.0,Train,0,6.7,6.8,5.5,6.9,6.1,Première visite,Neutre
+T0160,38.0,Femme,Espagne,Rabat,Bac,,0,158.0,52.9,Hôtel,4 étoiles,7,Rif&Co,1230.0,6198.0,1863.0,3394.0,14936.0,21.9,644.0,Voiture de location,1,8.8,4.1,7.9,8.3,6.1,Première visite,Satisfait
+T0229,36.0,Homme,Espagne,Chefchaouen,licence,6920.0,1,170.0,64.6,Camping,,6,EuroMaroc,817.0,625.0,1077.0,1332.0,3706.0,15.9,261.0,Bus,0,7.3,6.2,7.3,8.3,5.7,Déjà venu 1-2 fois,Très insatisfait
+T0995,75.0,Femme,Italie,Marrakech,Licence,,2,173.0,,Riad,,4,NomadesDuSud,1217.0,4269.0,1015.0,1280.0,8550.0,25.6,,Train,1,7.0,5.8,7.3,4.6,5.9,Déjà venu 1-2 fois,Insatisfait
+T0785,,Femme,Belgique,Ouarzazate,Licence,,0,,60.8,Hôtel,2 étoiles,6,KasbahTravel,792.0,3325.0,1185.0,1103.0,5957.0,24.5,766.0,Bus,0,5.6,6.1,9.0,9.6,7.7,Déjà venu 1-2 fois,Satisfait
+T0476,51.0,Homme,Royaume-Uni,Marrakech,Bac,6440.0,1,162.0,,Location Airbnb,,6,AgadirSun,647.0,2336.0,1118.0,1584.0,7630.0,32.1,299.0,Train,0,9.6,7.9,6.4,8.3,7.0,Première visite,Très satisfait
+T0547,42.0,F,Maroc (MRE),Meknès,Licence,6510.0,2,169.0,,Famille/amis,,10,CapSouss,722.0,382.0,1877.0,2354.0,6050.0,10.7,93.0,Voiture de location,0,6.3,8.8,6.8,8.0,6.9,Habitué (3+ visites),Satisfait
+T0248,64.0,Homme,France,Fès,Master,18320.0,3,175.0,82.7,Hôtel,5 étoiles,2,AtlasVoyages,961.0,1883.0,587.0,560.0,6210.0,33.1,226.0,Voiture de location,1,4.5,6.9,9.6,7.4,5.2,Habitué (3+ visites),Neutre
+T0405,46.0,Femme,Maroc (MRE),Fès,Bac,,1,158.0,70.7,Hôtel,2 étoiles,9,NomadesDuSud,638.0,3520.0,1472.0,986.0,6872.0,38.8,64.0,Bus,0,5.5,7.1,9.4,8.8,5.6,Première visite,Très satisfait
+T0734,47.0,Homme,Royaume-Uni,Ouarzazate,,,0,170.0,70.1,Hôtel,5 étoiles,6,CapSouss,1470.0,7961.0,2039.0,2913.0,15558.0,20.0,529.0,Train,1,7.3,9.9,6.7,7.8,3.5,Habitué (3+ visites),Satisfait
+T0105,49.0,Homme,Espagne,Tétouan,Licence,8900.0,1,,,Riad,,6,RiadConnect,845.0,4238.0,1157.0,1493.0,7531.0,21.7,,Bus,0,4.2,9.9,5.9,4.8,7.2,Déjà venu 1-2 fois,Neutre
+T0515,40.0,F,Belgique,Essaouira,Bac,16890.0,1,158.0,,Hôtel,4 étoiles,6,AtlasVoyages,978.0,5626.0,1782.0,2522.0,10824.0,20.0,,Train,1,5.3,8.0,5.2,8.2,7.8,Déjà venu 1-2 fois,Très satisfait
+T0936,46.0,femme,Arabie Saoudite,Tetouan,bac,7660.0,1,157.0,,Location Airbnb,,8,RiadConnect,643.0,3395.0,1533.0,1956.0,6193.0,22.7,663.0,Train,0,7.5,7.2,5.5,8.8,6.9,Première visite,Satisfait
+T0127,40.0,Homme,France,Marrakech,Master,8290.0,0,180.0,71.8,Hôtel,3 étoiles,4,IberiaMaghreb,808.0,2240.0,802.0,766.0,5858.0,31.8,,Bus,0,6.7,5.8,8.4,5.6,6.2,Première visite,Neutre
+T0694,40.0,Homme,France,Chefchaouen,Doctorat,14150.0,0,175.0,,Riad,,6,DirectEnLigne,1157.0,5832.0,1693.0,1311.0,10249.0,23.0,,Bus,1,6.7,4.4,4.1,,8.7,Première visite,
+T0725,40.0,Homme,Italie,Casablanca,Bac,7550.0,1,168.0,69.8,Location Airbnb,,8,DirectEnLigne,842.0,3187.0,1535.0,1487.0,7485.0,25.5,698.0,Voiture de location,0,9.2,10.0,9.3,5.1,7.6,Première visite,Très satisfait
+T0237,41.0,Homme,États-Unis,Marrakech,Licence,8300.0,1,167.0,61.2,Hôtel,2 étoiles,4,NomadesDuSud,894.0,2201.0,920.0,789.0,5855.0,24.0,,Voiture de location,1,10.0,5.6,3.6,7.7,7.4,Habitué (3+ visites),Satisfait
+T0058,31.0,Homme,Italie,Tétouan,Bac,,1,170.0,67.9,Riad,,5,IberiaMaghreb,1588.0,8386.0,2015.0,2018.0,15045.0,18.6,457.0,Voiture de location,1,5.2,5.7,7.5,6.8,5.9,Déjà venu 1-2 fois,Très satisfait
+T0538,41.0,F,Royaume-Uni,Fès,Master,,1,153.0,53.4,Hôtel,4 étoiles,5,atlasvoyages,1644.0,6220.0,1661.0,2603.0,14129.0,19.6,474.0,Voiture de location,1,5.3,4.7,10.0,7.0,5.1,Première visite,Très insatisfait
+T0978,27.0,femme,USA,Fès,Bac,12240.0,3,158.0,58.5,Riad,,2,OasisEvasion,984.0,1759.0,476.0,841.0,4547.0,12.5,179.0,Voiture de location,1,6.2,5.3,5.8,6.6,9.0,Première visite,Neutre
+T0426,38.0,Homme,Espagne,Marrakech,Doctorat,,1,171.0,72.0,Hôtel,4 étoiles,6,EuroMaroc,1168.0,5257.0,1578.0,2768.0,12560.0,32.4,279.0,Bus,0,5.9,6.4,5.9,5.2,7.8,Première visite,Neutre
+T0479,36.0,F,France,Marrakech,Licence,7900.0,0,,,Location Airbnb,,3,MedinaTrip,369.0,1117.0,524.0,474.0,4242.0,25.0,691.0,Bus,0,8.0,7.3,9.7,6.8,7.7,Première visite,Satisfait
+T0424,57.0,F,Italie,Marrakech,Licence,12410.0,0,153.0,,Location Airbnb,,9,OasisEvasion,921.0,5213.0,2240.0,1724.0,11830.0,22.2,668.0,Voiture de location,1,5.1,5.4,8.9,5.5,6.8,Déjà venu 1-2 fois,Satisfait
+T0296,19.0,Femme ,Pays-Bas,Marrakech,Licence,640000.0,0,154.0,52.9,Hôtel,2 étoiles,4,MedinaTrip,651.0,1887.0,826.0,745.0,7967.0,31.3,277.0,Bus,0,7.6,7.0,7.4,7.3,7.1,Déjà venu 1-2 fois,Satisfait
+T0301,35.0,Femme,Italie,Rabat,Licence,19140.0,0,152.0,59.4,Hôtel,5 étoiles,5,OasisEvasion,1367.0,5152.0,1561.0,2260.0,8767.0,20.9,642.0,Bus,1,7.1,4.9,6.1,8.0,6.7,Première visite,Neutre
+T0231,19.0,Homme ,Maroc (MRE),Agadir,Bac,3690.0,0,169.0,54.8,Famille/amis,,6,ParisMarrakech,943.0,0.0,893.0,488.0,4265.0,21.1,559.0,Bus,0,7.9,6.1,5.3,7.2,6.9,Première visite,Neutre
+T0960,33.0,H,États-Unis,Rabat,BAC,22200.0,0,178.0,70.0,Riad,,4,CapSouss,1622.0,5836.0,1413.0,1581.0,11174.0,28.6,468.0,Train,1,7.3,5.5,6.2,6.6,5.7,Déjà venu 1-2 fois,Insatisfait
+T0918,38.0,Homme,Espagne,Marrakech,Licence,7140.0,1,184.0,83.1,Famille/amis,,7,IberiaMaghreb,673.0,148.0,1365.0,1582.0,5332.0,28.7,433.0,Bus,0,8.7,5.8,9.8,5.4,6.3,Première visite,Très satisfait
+T0455,39.0,M,Royaume-Uni,Marrakech,Master,,2,174.0,64.6,Hôtel,5 étoiles,7,ParisMarrakech,1622.0,9031.0,2662.0,3972.0,19661.0,18.7,468.0,Voiture de location,1,9.3,6.8,7.5,6.8,8.1,Première visite,Très satisfait
+T0837,62.0,H,Chine,Chefchaouen,Licence,10280.0,5,185.0,83.1,Riad,,6,KasbahTravel,592.0,4562.0,1372.0,1848.0,9113.0,28.2,560.0,Voiture de location,0,7.4,7.2,3.2,5.6,7.8,Première visite,Très satisfait
+T0600,51.0,Homme,Italie,Tétouan,licence,17650.0,0,172.0,73.1,Riad,,7,RiadConnect,1378.0,8215.0,2184.0,3045.0,15827.0,15.8,186.0,Voiture de location,1,6.0,7.4,6.4,9.4,6.7,Habitué (3+ visites),Très satisfait
+T0651,48.0,F,France,Agadir,Licence,11180.0,1,158.0,,Hôtel ,5 étoiles,8,Rif&Co,806.0,5460.0,1912.0,2479.0,6916.0,21.9,624.0,Bus,0,5.6,8.2,7.8,7.4,7.5,Déjà venu 1-2 fois,Satisfait
+T0139,47.0,Homme,Allemagne,Agadir,Licence,,1,167.0,66.1,Riad,,8,AtlasVoyages,1639.0,11558.0,2696.0,4955.0,21286.0,15.9,259.0,Voiture de location,1,7.3,7.3,7.8,5.1,8.3,Déjà venu 1-2 fois,Satisfait
+T0982,68.0,F,France,Tanger,Bac,6490.0,3,166.0,77.3,Hôtel,2 étoiles,8,KasbahTravel,833.0,3673.0,1468.0,2056.0,9000.0,30.4,376.0,Voiture de location,0,9.5,8.0,10.0,4.7,9.0,Habitué (3+ visites),Très satisfait
+T0482,24.0,Femme,États-Unis,Marrakech,Master,18400.0,0,159.0,53.2,Hôtel,5 étoiles,7,Rif&Co,1356.0,6929.0,2062.0,3458.0,13475.0,24.2,728.0,Voiture de location,1,8.6,4.9,8.6,5.2,8.7,Première visite,Neutre
+T0986,32.0,M,France,Casablanca,Master,10310.0,1,183.0,67.4,Hôtel ,4 étoiles,5,EuroMaroc,909.0,3304.0,1032.0,1826.0,5942.0,19.2,452.0,Train,1,5.5,4.8,9.1,6.0,10.0,Habitué (3+ visites),Neutre
+T0332,46.0,Homme,Maroc (MRE),Chefchaouen,MASTER,10960.0,3,174.0,,Riad,,14,ParisMarrakech,1032.0,11398.0,3259.0,3146.0,20269.0,21.1,655.0,Voiture de location,0,7.8,5.5,4.0,6.5,4.5,Première visite,Satisfait
+T0202,74.0,femme,Maroc (MRE),Tanger,Master,15500.0,2,167.0,69.3,Riad,,12,DirectEnLigne,1250.0,12470.0,3271.0,5068.0,21385.0,15.1,211.0,Train,1,7.0,4.9,8.6,8.8,6.3,Déjà venu 1-2 fois,Très satisfait
+T0371,34.0,femme,Allemagne,Agadir,Doctorat,,0,158.0,65.5,Hôtel,5 étoiles,3,GoldenSands,1735.0,4053.0,1149.0,1212.0,9034.0,29.9,382.0,Voiture de location,1,5.5,7.0,8.2,8.3,10.0,Première visite,Satisfait
+T0991,56.0,H,France,Essaouira,Bac,10960.0,2,153.0,,Hôtel,5 étoiles,6,AtlasVoyages,782.0,3919.0,1418.0,2014.0,7020.0,19.3,508.0,Voiture de location,0,7.2,5.9,8.9,10.0,7.7,Première visite,Satisfait
+T0787,60.0,Femme,Canada,Chefchaouen,Bac,15890.0,1,166.0,73.7,Hôtel,5 étoiles,4,GoldenSands,1046.0,3530.0,1056.0,1641.0,6360.0,12.7,,Voiture de location,1,8.8,9.4,5.1,6.8,8.5,Première visite,Satisfait
+T0478,35.0,Femme,Italie,Agadir,Bac,2920.0,1,154.0,54.8,Famille/amis,,5,DirectEnLigne,355.0,224.0,737.0,634.0,3005.0,19.9,493.0,Bus,0,7.2,7.2,7.9,9.3,5.9,Habitué (3+ visites),Neutre
+T0712,19.0,Homme,Maroc (MRE),Agadir,Licence,4410.0,1,174.0,65.7,Hôtel,3 étoiles,10,ParisMarrakech,581.0,3855.0,1588.0,1424.0,8256.0,15.6,205.0,Bus,0,7.0,8.7,6.4,7.3,7.7,Habitué (3+ visites),Très satisfait
+T0669,30.0,M,Etats-Unis,Marrakech,BAC,12610.0,0,178.0,,Famille/amis,,4,DirectEnLigne,669.0,238.0,1146.0,936.0,3816.0,19.1,453.0,Train,0,6.6,8.7,7.5,6.4,6.3,Première visite,Satisfait
+T0628,47.0,Homme,France,Agadir,Doctorat,17660.0,1,178.0,76.1,Hôtel,4 étoiles,6,KasbahTravel,1263.0,5811.0,1489.0,2486.0,9508.0,24.4,766.0,Voiture de location,1,8.7,8.8,5.6,5.9,6.5,Déjà venu 1-2 fois,Satisfait
+T0674,45.0,H,France,Marrakech,Doctorat,9760.0,3,177.0,,Hôtel,3 étoiles,7,DirectEnLigne,1018.0,4322.0,1607.0,1126.0,6313.0,18.6,495.0,Voiture de location,0,5.8,6.5,7.0,8.4,8.1,Habitué (3+ visites),Satisfait
+T0118,63.0,H,France,Agadir,licence,7120.0,4,163.0,,Location Airbnb,,4,AtlasVoyages,717.0,1776.0,617.0,989.0,4368.0,19.2,396.0,Voiture de location,1,7.8,6.4,6.1,7.6,6.6,Habitué (3+ visites),Satisfait
+T0685,28.0,H,Royaume-Uni,Casablanca,Doctorat,14070.0,0,167.0,60.7,Hôtel,4 étoiles,3,IberiaMaghreb,1193.0,2456.0,666.0,1404.0,8341.0,26.3,647.0,Voiture de location,1,5.2,8.6,7.8,3.9,8.9,Première visite,Satisfait
+T0328,45.0,M,Italie,Marrakech,Bac,13900.0,1,177.0,75.3,Hôtel,4 étoiles,4,EuroMaroc,1122.0,3407.0,1080.0,1767.0,8012.0,20.4,,Bus,0,6.4,5.3,8.2,5.5,4.4,Première visite,Neutre
+T0467,38.0,F,Royaume-Uni,Marrakech,Licence,17820.0,2,160.0,65.5,Hôtel,5 étoiles,8,CapSouss,1115.0,7822.0,2446.0,4280.0,15036.0,20.4,480.0,Voiture de location,1,3.5,8.4,8.6,6.8,6.9,Première visite,Très insatisfait
+T0502,40.0,femme,france,Casablanca,bac,9980.0,0,165.0,61.8,Location Airbnb,,5,CapSouss,902.0,2526.0,1158.0,1193.0,6003.0,25.9,670.0,Bus,1,6.9,6.6,9.7,7.3,5.8,Habitué (3+ visites),Insatisfait
+T0870,42.0,Femme,Canada,Ouarzazate,Licence,7070.0,2,159.0,65.3,Riad,,6,RiadConnect,604.0,3506.0,991.0,1232.0,4249.0,31.6,253.0,Bus,0,4.4,5.2,4.5,7.2,8.5,Déjà venu 1-2 fois,Très insatisfait
+T0385,45.0,Femme ,France,Marrakech,Licence,26550.0,1,169.0,78.6,Hôtel,5 étoiles,4,DirectEnLigne,1626.0,5479.0,1579.0,2876.0,9035.0,29.1,451.0,Voiture de location,1,10.0,8.6,6.9,7.1,6.5,Première visite,Neutre
+T0859,49.0,Femme,Maroc (MRE),Ouarzazate,Bac,2500.0,4,158.0,66.5,Famille/amis,,7,BerbereAventure,677.0,284.0,1163.0,939.0,3071.0,30.7,319.0,Voiture de location,0,8.4,7.7,7.8,7.1,9.0,Habitué (3+ visites),Satisfait
+T0939,61.0,H,France ,Marrakech,Bac,8480.0,4,179.0,,Riad,,4,CapSouss,907.0,2554.0,1028.0,618.0,6216.0,24.6,,Bus,1,6.1,3.6,5.5,6.4,5.3,Déjà venu 1-2 fois,Insatisfait
+T0166,29.0,Femme ,Chine,Fes,Licence,8620.0,0,152.0,,Famille/amis,,6,ZelligeTours,847.0,86.0,1160.0,1914.0,4969.0,22.8,673.0,Bus,0,10.0,7.0,7.9,5.1,7.3,Première visite,Satisfait
+T0041,39.0,homme,Espagne,Marrakech,Bac,9140.0,1,189.0,83.3,Riad,,5,AtlasVoyages,705.0,3467.0,1015.0,1188.0,5715.0,24.7,699.0,Bus,1,8.6,4.8,7.1,8.1,6.9,Déjà venu 1-2 fois,
+T0756,35.0,Femme,Maroc (MRE),Casablanca,Master,9480.0,1,149.0,56.5,Hôtel,2 étoiles,12,Rif&Co,1090.0,7180.0,2633.0,2354.0,12876.0,22.0,696.0,Bus,1,8.8,7.2,10.0,7.7,8.5,Première visite,Neutre
+T0516,48.0,M,Maroc (MRE),Agadir,Bac,10930.0,0,181.0,,Famille/amis,,9,BerbereAventure,1034.0,136.0,2212.0,3039.0,6039.0,17.7,303.0,Train,0,10.0,6.7,5.6,9.9,8.1,Première visite,Très satisfait
+T0743,24.0,Homme,États-Unis,Fes,Bac,11370.0,0,172.0,,Hôtel,3 étoiles,9,DirectEnLigne,1015.0,6353.0,2087.0,2648.0,11362.0,16.9,,Voiture de location,0,5.0,5.5,4.0,8.0,8.7,Déjà venu 1-2 fois,Insatisfait
+T0557,30.0,Homme,France,Ouarzazate,,2510.0,2,166.0,68.2,Location Airbnb,,5,BerbereAventure,508.0,1006.0,702.0,553.0,3277.0,30.5,413.0,Bus,0,10.0,7.6,6.2,7.9,7.3,Déjà venu 1-2 fois,Satisfait
+T0294,21.0,Femme,Canada,Ouarzazate,Bac,6950.0,0,167.0,54.9,Famille/amis,,3,AgadirSun,662.0,98.0,587.0,405.0,110.0,18.9,428.0,Bus,1,7.2,5.5,8.1,10.0,8.0,Habitué (3+ visites),Très satisfait
+T0276,31.0,H,Belgique,Agadir,Master,7210.0,1,177.0,,Hôtel,2 étoiles,5,IberiaMaghreb,625.0,2436.0,1023.0,1365.0,5441.0,27.2,618.0,Bus,0,8.4,8.4,8.0,7.3,5.3,Déjà venu 1-2 fois,Satisfait
+T0919,48.0,H,Chine,Marrakech,Licence,10300.0,0,177.0,,Riad,,7,MedinaTrip,955.0,5277.0,1547.0,1585.0,11128.0,22.7,667.0,Bus,0,7.5,10.0,6.0,4.5,7.1,Première visite,Insatisfait
+T0200,45.0,Homme ,Belgique,Marrakech,Bac,13490.0,0,160.0,,Hôtel,5 étoiles,8,IberiaMaghreb,846.0,6404.0,2274.0,3663.0,12449.0,13.0,118.0,Bus,1,7.7,5.8,6.5,8.5,5.3,Première visite,Neutre
+T0197,29.0,Femme ,France,Fès,Bac,4720.0,0,152.0,53.6,Hôtel,2 étoiles,8,OasisEvasion,545.0,3089.0,1211.0,1651.0,5419.0,21.5,568.0,Bus,0,8.6,8.9,4.7,6.1,7.7,Première visite,Satisfait
+T0270,54.0,F,Allemagne,Agadir,Bac,10780.0,0,170.0,,Hôtel,5 étoiles,4,KasbahTravel,911.0,2654.0,970.0,836.0,4844.0,23.9,735.0,Bus,1,9.0,5.6,7.2,8.0,7.5,Déjà venu 1-2 fois,Neutre
+T0072,47.0,Femme,Espagne,Agadir,Licence,10110.0,0,153.0,57.7,Riad,,5,Rif&Co,847.0,4017.0,1093.0,1790.0,8996.0,19.2,424.0,Bus,0,7.8,8.7,8.4,5.5,7.5,Habitué (3+ visites),Neutre
+T0163,35.0,Femme,France,Rabat,Bac,4550.0,1,162.0,57.2,Camping,,6,AgadirSun,701.0,496.0,926.0,941.0,4168.0,22.3,757.0,Bus,0,6.0,7.7,7.7,7.5,7.0,Habitué (3+ visites),Satisfait
+T0154,25.0,Homme,Belgique,Casablanca,Licence,9900.0,0,175.0,63.4,Location Airbnb,,4,Rif&Co,854.0,2155.0,866.0,985.0,4887.0,23.7,,Bus,0,8.5,5.1,7.1,8.3,6.6,Déjà venu 1-2 fois,Insatisfait
+T0268,40.0,Femme,Espagne,Dakhla,Licence,8630.0,1,164.0,60.0,Riad,,4,AgadirSun,792.0,2769.0,873.0,1268.0,4434.0,24.3,,Bus,1,8.2,5.6,6.6,9.2,4.4,Première visite,Neutre
+T0505,45.0,Homme,Chine,Rabat,Licence,10180.0,0,166.0,61.5,Riad,,8,RiadConnect,802.0,5881.0,1799.0,2713.0,8475.0,32.6,223.0,Bus,0,5.9,8.0,5.1,4.3,5.7,Première visite,Insatisfait
+T0668,20.0,Homme,Pays-Bas,Essaouira,Licence,12790.0,0,172.0,65.6,Hôtel,2 étoiles,5,AtlasVoyages,935.0,3834.0,1053.0,1281.0,6296.0,22.9,758.0,Bus,0,8.6,6.7,5.6,8.1,8.4,Première visite,Satisfait
+T0965,27.0,Femme,Belgique,Ouarzazate,Bac,5710.0,0,164.0,51.7,Hôtel,2 étoiles,11,ZelligeTours,806.0,4480.0,1880.0,1555.0,5334.0,25.6,739.0,Bus,0,7.5,10.0,6.6,,9.9,Déjà venu 1-2 fois,Très satisfait
+T0778,43.0,F,Maroc (MRE),Agadir,master,5290.0,1,156.0,,Hôtel,3 étoiles,13,AgadirSun,769.0,5472.0,2393.0,2666.0,11816.0,23.9,668.0,Bus,0,7.9,6.9,7.4,9.6,6.3,Déjà venu 1-2 fois,Satisfait
+T0635,42.0,H,Chine,Rabat,Bac,10720.0,0,185.0,,Location Airbnb,,7,OasisEvasion,920.0,3680.0,1604.0,2191.0,9694.0,30.1,335.0,Train,0,5.7,4.7,7.4,7.7,8.8,Première visite,Neutre
+T0038,26.0,Femme,FRANCE,Casablanca,BAC,950000.0,0,166.0,66.1,Hôtel,5 étoiles,3,MedinaTrip,1058.0,2760.0,792.0,891.0,4468.0,24.0,715.0,Voiture de location,1,5.5,7.7,7.6,,6.7,Première visite,Satisfait
+T0566,,Homme ,Espagne,Marrakech,Licence,13680.0,1,185.0,83.5,Hôtel,4 étoiles,5,Rif&Co,1204.0,4035.0,1185.0,1285.0,9807.0,35.2,169.0,Train,1,6.8,5.6,7.7,5.6,9.0,Habitué (3+ visites),Insatisfait
+T0345,45.0,Homme,Canada,Meknès,Bac,9970.0,5,179.0,,Riad,,6,GoldenSands,917.0,4811.0,1352.0,1557.0,9353.0,20.2,506.0,Voiture de location,1,7.7,6.7,6.9,,6.1,Première visite,Neutre
+T0152,21.0,Femme ,France ,Rabat,BAC,13450.0,0,165.0,57.6,Hôtel,4 étoiles,5,BerbereAventure,969.0,4024.0,1271.0,1602.0,10908.0,30.0,470.0,Bus,0,4.4,8.9,4.7,6.2,9.0,Première visite,Neutre
+T0648,51.0,Femme,France,Chefchaouen,Licence,15850.0,0,160.0,58.5,Hôtel,4 étoiles,7,SaharaTours,1098.0,6564.0,1844.0,2951.0,12781.0,23.0,671.0,Train,1,10.0,9.2,4.8,7.1,6.5,Première visite,Très satisfait
+T0085,32.0,Femme,Maroc (MRE),Meknès,Master,10820.0,0,168.0,66.3,Hôtel,4 étoiles,10,OasisEvasion,737.0,6576.0,2081.0,2002.0,10774.0,26.0,680.0,Bus,0,6.3,8.9,3.2,6.3,6.2,Première visite,Neutre
+T0888,48.0,Homme,Maroc (MRE),Agadir,LICENCE,11400.0,1,179.0,74.5,Famille/amis,,8,ParisMarrakech,1010.0,134.0,1875.0,,7304.0,23.9,816.0,Train,0,7.1,8.5,3.2,6.5,4.8,Déjà venu 1-2 fois,Neutre
+T0483,27.0,femme,Royaume-Uni,Marrakech,Master,,1,159.0,56.1,Hôtel,5 étoiles,6,GoldenSands,1579.0,8017.0,2237.0,2191.0,13271.0,37.0,74.0,Voiture de location,1,10.0,8.8,9.0,4.2,7.9,Première visite,Neutre
+T0631,40.0,F,Royaume-Uni,Casablanca,Licence,10970.0,1,175.0,75.8,Hôtel,3 étoiles,5,RiadConnect,956.0,3567.0,1068.0,1108.0,8370.0,15.0,212.0,Voiture de location,0,3.9,6.5,5.1,7.4,4.7,Habitué (3+ visites),Neutre
+T0774,55.0,F,france,Marrakech,Licence,5710.0,2,156.0,,Hôtel,2 étoiles,3,CapSouss,522.0,1108.0,461.0,558.0,749.0,23.3,,Bus,0,10.0,6.3,5.5,8.5,5.9,Déjà venu 1-2 fois,Satisfait
+T0124,39.0,Homme,Maroc (MRE),Marrakech,Doctorat,4170.0,3,185.0,,Famille/amis,,13,MedinaTrip,596.0,310.0,2206.0,1492.0,4406.0,20.2,,Bus,0,7.7,4.7,9.3,7.5,6.5,Déjà venu 1-2 fois,Très insatisfait
+T0501,31.0,Femme,Espagne,Tanger,Master,6950.0,0,159.0,56.0,Hôtel,3 étoiles,8,AtlasVoyages,850.0,3934.0,1595.0,,10075.0,14.7,199.0,Bus,0,6.6,9.1,5.0,6.1,4.1,Déjà venu 1-2 fois,Neutre
+T0393,43.0,H,USA,Marrakech,Bac,7800.0,1,176.0,75.5,Hôtel,4 étoiles,4,AtlantisMaroc,742.0,2097.0,952.0,1143.0,6644.0,28.4,478.0,Voiture de location,0,7.7,5.9,7.6,7.3,6.2,Déjà venu 1-2 fois,Neutre
+T0361,28.0,homme,Espagne,Ouarzazate,Bac,10630.0,1,187.0,,Riad,,5,MedinaTrip,899.0,4027.0,1113.0,1125.0,9394.0,28.8,445.0,Bus,1,9.1,7.9,7.4,6.9,6.9,Première visite,Satisfait
+T0109,37.0,femme,Maroc (MRE),Agadir,licence,4420.0,0,161.0,,Hôtel,2 étoiles,8,IberiaMaghreb,637.0,3072.0,1128.0,1583.0,7494.0,25.0,635.0,Bus,0,5.9,6.6,7.7,8.0,5.9,Déjà venu 1-2 fois,Très insatisfait
+T0407,57.0,Femme,Espagne,Rabat,Licence,4550.0,0,165.0,77.2,Hôtel,2 étoiles,7,KasbahTravel,494.0,2665.0,1343.0,760.0,5806.0,22.4,701.0,Train,0,5.5,8.0,8.1,5.7,7.4,Première visite,Neutre
+T0355,29.0,F,Belgique,Ouarzazate,Licence,7320.0,1,168.0,67.0,Riad,,8,AtlantisMaroc,593.0,4875.0,1496.0,1652.0,9446.0,33.1,281.0,Train,0,7.9,7.5,5.6,7.6,5.4,Déjà venu 1-2 fois,Satisfait
+T0247,25.0,Femme,Arabie Saoudite,Essaouira,Bac,8180.0,0,165.0,61.3,Location Airbnb,,6,ParisMarrakech,727.0,2827.0,1168.0,1542.0,6503.0,28.7,454.0,Bus,0,4.8,6.8,6.4,8.3,8.3,Première visite,Neutre
+T0602,40.0,femme,Pays-Bas,Agadir,Licence,8880.0,0,165.0,66.8,Riad,,4,IberiaMaghreb,784.0,2936.0,778.0,836.0,6198.0,25.0,689.0,Bus,0,6.4,6.6,9.1,10.0,8.5,Première visite,Neutre
+T0727,62.0,Femme,Espagne,Casablanca,Master,1200000.0,2,161.0,,Hôtel,3 étoiles,1,IberiaMaghreb,593.0,333.0,305.0,151.0,2016.0,19.8,,Train,1,5.2,8.1,8.4,6.7,7.7,Habitué (3+ visites),Insatisfait
+T0684,46.0,Homme,Espagne,Casablanca,,7020.0,2,170.0,,Famille/amis,,3,AgadirSun,629.0,73.0,536.0,417.0,604.0,15.3,,Bus,0,7.8,5.6,7.9,6.1,3.1,Déjà venu 1-2 fois,Neutre
+T0578,37.0,F,France,Casablanca,Master,16910.0,1,156.0,58.9,Riad,,3,AtlasVoyages,1164.0,3416.0,552.0,1329.0,7068.0,31.1,300.0,Voiture de location,1,7.0,8.3,4.4,8.8,7.4,Première visite,Satisfait
+T0690,51.0,Homme,France,Agadir,doctorat,12150.0,0,174.0,71.8,Hôtel,4 étoiles,7,BerbereAventure,1079.0,5151.0,1851.0,2503.0,10557.0,34.1,186.0,Train,1,5.2,3.5,6.9,8.2,5.4,Première visite,Neutre
+T0493,37.0,H,Royaume-Uni,Agadir,Licence,14350.0,1,166.0,,Hôtel,3 étoiles,9,RiadConnect,1307.0,7284.0,2341.0,2329.0,14792.0,30.0,370.0,Voiture de location,1,7.8,7.6,6.8,7.1,6.0,Première visite,Neutre
+T0259,42.0,M,France,Agadir,master,9960.0,1,,74.4,Riad,,1,AtlasVoyages,670.0,876.0,84.0,177.0,2181.0,24.5,786.0,Voiture de location,0,8.2,7.8,6.4,9.1,9.9,Première visite,Satisfait
+T0637,48.0,H,Arabie Saoudite,Chefchaouen,Master,12560.0,2,192.0,81.7,Hôtel,5 étoiles,4,IberiaMaghreb,827.0,2916.0,1056.0,1378.0,3397.0,25.9,685.0,Voiture de location,1,7.8,7.5,5.2,8.1,8.1,Première visite,Insatisfait
+T0425,63.0,Homme,France,Marrakech,Licence,18240.0,2,185.0,,Famille/amis,,2,BerbereAventure,1127.0,0.0,779.0,556.0,3209.0,10.9,92.0,Voiture de location,1,4.8,7.1,10.0,6.3,4.4,Déjà venu 1-2 fois,Insatisfait
+T0765,46.0,F,Belgique,Agadir,MASTER,9560.0,0,172.0,69.7,Hôtel,3 étoiles,5,ParisMarrakech,877.0,3200.0,1075.0,979.0,7064.0,19.2,521.0,Train,1,7.2,7.7,8.4,7.4,8.2,Première visite,Satisfait
+T0793,56.0,Femme,Belgique,Tanger,Bac,,0,160.0,63.8,Riad,,6,IberiaMaghreb,975.0,4552.0,1324.0,1592.0,11255.0,32.5,249.0,Voiture de location,1,7.7,7.0,8.8,6.1,7.6,Première visite,Très satisfait
+T0323,56.0,Homme,Maroc (MRE),Fes,Doctorat,15840.0,0,178.0,,Hôtel,4 étoiles,8,AtlasVoyages,1361.0,7127.0,2340.0,3990.0,13061.0,12.2,175.0,Train,1,8.7,8.3,9.2,6.9,6.3,Première visite,Très satisfait
+T0446,66.0,Homme,France,Rabat,Licence,15940.0,0,187.0,81.6,Hôtel,4 étoiles,7,MedinaTrip,919.0,6156.0,1790.0,1926.0,10159.0,19.0,437.0,Train,1,8.4,8.8,9.7,5.8,6.2,Première visite,Neutre
+T0777,44.0,Homme,Maroc (MRE),Marrakech,bac,3800.0,2,180.0,78.1,Famille/amis,,13,DirectEnLigne,665.0,407.0,2104.0,1264.0,3434.0,30.4,,Voiture de location,0,9.9,5.6,5.5,6.2,4.8,Déjà venu 1-2 fois,Très insatisfait
+T0179,27.0,Femme ,Royaume-Uni,Fès,Master,7960.0,0,166.0,,Riad,,6,atlasvoyages,860.0,3776.0,1272.0,806.0,7065.0,23.0,692.0,Bus,0,5.7,6.2,7.5,10.0,8.7,Déjà venu 1-2 fois,Neutre
+T0525,33.0,Femme,France,Agadir,Licence,16800.0,0,159.0,54.7,Hôtel,5 étoiles,9,KasbahTravel,1344.0,8452.0,2608.0,4509.0,18933.0,27.3,568.0,Voiture de location,1,6.5,7.2,5.0,10.0,5.4,Première visite,Satisfait
+T0911,47.0,F,Allemagne,Marrakech,master,9980.0,1,171.0,76.1,Hôtel,5 étoiles,2,EuroMaroc,686.0,1444.0,711.0,578.0,1379.0,23.6,709.0,Train,0,8.1,6.3,6.7,6.5,7.6,Première visite,Satisfait
+T0958,43.0,femme,France,Fès,bac,9030.0,1,170.0,78.5,Hôtel,3 étoiles,6,AgadirSun,1026.0,3554.0,1345.0,1404.0,9031.0,22.3,646.0,Train,0,7.0,5.0,7.3,7.2,9.9,Première visite,Neutre
+T0287,18.0,Femme,France,Agadir,Licence,13740.0,0,161.0,60.2,Hôtel,5 étoiles,6,AgadirSun,1024.0,4776.0,1372.0,1915.0,10820.0,15.8,225.0,Train,1,9.3,5.4,7.2,8.9,6.1,Première visite,Neutre
+T0798,38.0,F,Espagne,Rabat,bac,8160.0,0,162.0,,Hôtel,3 étoiles,3,saharatours,683.0,1736.0,580.0,782.0,4021.0,29.6,379.0,Train,0,4.2,9.9,10.0,10.0,9.1,Première visite,Insatisfait
+T0140,24.0,M,Etats-Unis,Agadir,Master,12260.0,0,179.0,76.5,Famille/amis,,9,BerbereAventure,777.0,468.0,2208.0,,6239.0,21.0,609.0,Bus,0,7.0,7.6,8.8,6.1,10.0,Première visite,Neutre
+T0890,23.0,Homme ,Allemagne,Casablanca,,5140.0,0,183.0,64.5,Camping,,4,EuroMaroc,566.0,302.0,876.0,850.0,1816.0,23.5,655.0,Bus,0,6.1,7.9,7.8,7.9,4.7,Déjà venu 1-2 fois,Satisfait
+T0913,40.0,H,États-Unis,Casablanca,Master,10120.0,0,173.0,65.7,Famille/amis,,8,atlasvoyages,1044.0,237.0,1831.0,,4447.0,24.0,688.0,Bus,0,5.9,4.6,8.7,7.6,7.4,Première visite,Neutre
+T0008,40.0,Homme,Maroc (MRE),Ouarzazate,Licence,10180.0,0,175.0,74.7,Famille/amis,,14,CapSouss,947.0,583.0,3229.0,4632.0,8033.0,18.4,,Bus,0,6.5,8.2,6.2,5.7,6.9,Déjà venu 1-2 fois,Neutre
+T0753,26.0,Femme,France,Essaouira,Licence,,0,157.0,58.3,Camping,,8,AtlasVoyages,782.0,775.0,1787.0,1392.0,4533.0,21.0,603.0,Bus,0,6.4,6.9,6.0,9.5,6.7,Première visite,Neutre
+T0620,70.0,Femme,Pays-Bas,Tétouan,Bac,11500.0,4,161.0,,Riad,,4,NomadesDuSud,777.0,3385.0,1112.0,973.0,6219.0,20.6,501.0,Voiture de location,0,8.3,5.7,7.0,7.6,10.0,Première visite,Neutre
+T0834,38.0,Femme,Royaume-Uni,marrakech,,10010.0,2,175.0,64.7,Hôtel,3 étoiles,7,KasbahTravel,834.0,4445.0,1695.0,1525.0,5895.0,30.3,368.0,Bus,1,8.3,6.1,6.6,6.2,5.9,Première visite,Satisfait
+T0417,44.0,Femme,Canada,Agadir,Bac,10110.0,0,163.0,,Riad,,7,MedinaTrip,568.0,5058.0,1442.0,1773.0,8698.0,28.0,511.0,Train,0,4.9,8.4,8.1,7.6,3.6,Première visite,Insatisfait
+T0354,35.0,F,Italie,Agadir,Master,12280.0,2,159.0,62.5,Riad,,6,MedinaTrip,1123.0,5267.0,1455.0,1674.0,10373.0,22.0,645.0,Voiture de location,1,6.8,9.6,10.0,4.9,5.8,Habitué (3+ visites),Neutre
+T0435,29.0,F,Espagne,Fès,Licence,5540.0,0,157.0,58.7,Hôtel,2 étoiles,7,EuroMaroc,671.0,3096.0,1281.0,1469.0,7905.0,24.4,659.0,Bus,0,8.7,8.5,7.7,9.0,6.1,Première visite,Insatisfait
+T0666,39.0,H,france,Fes,Bac,,1,175.0,,Riad,,6,KasbahTravel,824.0,5382.0,1540.0,1267.0,9421.0,23.1,677.0,Bus,0,9.4,6.8,7.3,6.7,5.7,Habitué (3+ visites),Neutre
+T0344,49.0,F,Canada,fès,Master,9840.0,1,162.0,67.3,Riad,,5,CapSouss,953.0,3574.0,1044.0,1005.0,5357.0,26.4,625.0,Bus,1,10.0,3.9,6.2,7.0,8.0,Déjà venu 1-2 fois,Satisfait
+T0588,21.0,Homme,France,Fès,Licence,5420.0,1,179.0,69.8,Famille/amis,,2,saharatours,674.0,232.0,393.0,453.0,341.0,24.0,750.0,Bus,0,7.5,8.6,7.1,5.9,6.6,Déjà venu 1-2 fois,Satisfait
+T0928,34.0,Homme,FRANCE,Fès,Bac,7640.0,1,172.0,64.0,Hôtel ,2 étoiles,5,MedinaTrip,762.0,2541.0,1187.0,893.0,2502.0,32.3,203.0,Bus,0,10.0,8.0,5.5,7.9,7.5,Déjà venu 1-2 fois,Satisfait
+T0556,52.0,F,Maroc (MRE),Meknès,Bac,3700.0,1,164.0,56.9,Famille/amis,,7,OasisEvasion,595.0,97.0,925.0,758.0,292.0,23.5,,Bus,0,9.1,6.1,5.3,8.0,5.4,Déjà venu 1-2 fois,
+T0180,34.0,Femme,Italie,Agadir,Master,8490.0,1,154.0,54.4,Hôtel,4 étoiles,4,IberiaMaghreb,669.0,2251.0,834.0,1286.0,4479.0,29.3,448.0,Bus,0,4.9,5.3,5.6,9.2,6.3,Habitué (3+ visites),Satisfait
+T0831,42.0,Homme,Maroc (MRE),Casablanca,Licence,6340.0,1,181.0,,Famille/amis,,4,BerbereAventure,479.0,8.0,651.0,1046.0,1818.0,21.5,635.0,Bus,0,5.1,7.3,6.8,7.6,5.5,Déjà venu 1-2 fois,Neutre
+T0043,52.0,Homme ,france,Marrakesh,Licence,11720.0,1,176.0,75.3,Hôtel,3 étoiles,3,GoldenSands,1114.0,2127.0,748.0,770.0,5235.0,20.9,568.0,Bus,0,7.4,7.8,8.0,5.9,5.7,Déjà venu 1-2 fois,Neutre
+T0284,24.0,F,Royaume-Uni,Tanger,Bac,7720.0,0,147.0,,Hôtel,2 étoiles,2,AtlasVoyages,393.0,1051.0,171.0,369.0,729.0,27.4,,Bus,0,6.6,7.4,6.7,6.7,9.5,Déjà venu 1-2 fois,Neutre
+T0980,26.0,Femme,Royaume-Uni,Ouarzazate,Master,,0,166.0,55.9,Hôtel,5 étoiles,6,CapSouss,1515.0,5468.0,1767.0,2157.0,11669.0,26.0,637.0,Train,1,6.8,7.0,5.8,7.8,6.1,Déjà venu 1-2 fois,Très insatisfait
+T0153,55.0,homme,Belgique,Agadir,Licence,8450.0,4,174.0,,Camping,,5,CapSouss,651.0,479.0,1155.0,1171.0,3534.0,23.5,696.0,Voiture de location,0,7.9,6.6,7.2,9.8,6.5,Habitué (3+ visites),Très satisfait
+T0335,27.0,H,Royaume-Uni,Casablanca,Bac,10700.0,0,173.0,65.9,Hôtel,4 étoiles,8,atlasvoyages,940.0,5052.0,1766.0,1646.0,9805.0,39.4,74.0,Bus,0,4.8,7.0,9.0,6.6,3.2,Première visite,Neutre
+T0791,29.0,Femme,France,Chefchaouen,Licence,5010.0,2,156.0,50.6,Hôtel,2 étoiles,7,CapSouss,789.0,2897.0,1012.0,1304.0,6749.0,22.8,743.0,Bus,0,6.6,7.2,6.7,8.4,4.5,Déjà venu 1-2 fois,Insatisfait
+T0471,52.0,Homme,France,Marrakech,Doctorat,23720.0,0,179.0,73.4,Hôtel,5 étoiles,5,ParisMarrakech,1434.0,6170.0,1693.0,2858.0,11658.0,25.7,640.0,Train,1,7.9,5.8,9.6,5.2,6.7,Première visite,Insatisfait
+T0135,27.0,M,Chine,Chefchaouen,Bac,14080.0,0,166.0,61.6,Riad,,6,DirectEnLigne,1051.0,5800.0,1533.0,1699.0,11645.0,25.4,631.0,Bus,0,8.7,9.5,4.6,6.7,6.5,Habitué (3+ visites),Très satisfait
+T0053,38.0,homme,Royaume-Uni,Tanger,Licence,7620.0,2,185.0,78.0,Hôtel,2 étoiles,4,AtlantisMaroc,581.0,1941.0,796.0,1157.0,3823.0,20.7,513.0,Bus,0,7.8,10.0,8.6,6.9,6.9,Première visite,Satisfait
+T0260,45.0,Femme,Allemagne,Casablanca,Licence,17940.0,2,164.0,61.7,Hôtel,5 étoiles,4,AtlantisMaroc,1277.0,3715.0,1146.0,1800.0,6821.0,22.9,717.0,Voiture de location,1,9.2,6.5,7.5,7.2,5.2,Première visite,Très satisfait
+T0350,72.0,Femme,Canada,marrakech,Master,10740.0,0,149.0,66.3,Famille/amis,,6,NomadesDuSud,817.0,186.0,1420.0,1003.0,4137.0,17.6,270.0,Train,1,6.1,8.5,5.8,8.5,7.3,Première visite,Satisfait
+T0803,63.0,Femme,Maroc (MRE),Casablanca,,7510.0,1,172.0,76.8,Famille/amis,,7,MedinaTrip,853.0,137.0,1331.0,1942.0,3066.0,27.8,491.0,Voiture de location,0,5.0,5.5,7.3,6.2,7.0,Première visite,Neutre
+T0468,27.0,H,France,Casablanca,Licence,6550.0,1,170.0,66.4,Hôtel,2 étoiles,7,EuroMaroc,403.0,3243.0,1305.0,1212.0,4249.0,27.9,680.0,Bus,0,4.6,5.5,9.0,8.4,8.6,Habitué (3+ visites),Insatisfait
+T0717,19.0,H,États-Unis,Agadir,Master,17870.0,0,173.0,64.0,Hôtel,3 étoiles,6,ZelligeTours,1397.0,5895.0,1879.0,2114.0,9054.0,32.5,273.0,Voiture de location,0,10.0,7.0,10.0,7.7,6.5,Déjà venu 1-2 fois,Très satisfait
+T0130,20.0,Homme,Italie,Essaouira,,2570.0,0,186.0,61.1,Hôtel,2 étoiles,5,RiadConnect,381.0,1661.0,807.0,764.0,5316.0,20.7,614.0,Bus,0,6.7,4.8,7.2,6.9,5.2,Déjà venu 1-2 fois,Satisfait
+T0313,27.0,Femme,Maroc (MRE),Tanger,Master,7440.0,1,148.0,41.5,Location Airbnb,,7,CapSouss,749.0,2881.0,1310.0,1988.0,6448.0,19.7,550.0,Bus,0,5.4,8.4,8.4,7.3,7.2,Première visite,Neutre
+T0214,34.0,Femme,Espagne,Fès,Licence,7450.0,1,156.0,60.8,Famille/amis,,2,MedinaTrip,575.0,80.0,368.0,328.0,-227.0,16.3,236.0,Bus,0,6.6,6.8,6.3,8.6,8.2,Première visite,Neutre
+T0495,43.0,H,Allemagne,Dakhla,licence,11080.0,0,177.0,74.3,Hôtel,3 étoiles,8,ZelligeTours,948.0,5416.0,1583.0,1997.0,8424.0,22.0,596.0,Bus,0,9.4,8.8,4.7,8.5,6.1,Déjà venu 1-2 fois,Très satisfait
+T0941,39.0,homme,Italie,Tétouan,DOCTORAT,8440.0,2,168.0,69.1,Hôtel,2 étoiles,3,OasisEvasion,636.0,1753.0,489.0,590.0,2849.0,22.9,656.0,Voiture de location,0,7.2,6.2,6.7,3.1,7.7,Première visite,Satisfait
+T0867,45.0,Femme,Maroc (MRE),Casablanca,Bac,6050.0,2,154.0,57.9,Famille/amis,,10,SaharaTours,1199.0,82.0,1885.0,2197.0,5085.0,15.2,211.0,Train,0,5.5,10.0,6.1,7.0,6.1,Première visite,Insatisfait
+T0391,37.0,femme,Maroc (MRE),Casablanca,DOCTORAT,3110.0,2,173.0,78.1,Hôtel,2 étoiles,13,OasisEvasion,614.0,4214.0,1979.0,2101.0,8467.0,18.2,,Bus,0,5.0,8.8,7.0,6.6,6.3,Déjà venu 1-2 fois,Insatisfait
+T0486,40.0,F,Belgique,Tanger,Licence,19990.0,1,169.0,,Hôtel,5 étoiles,4,MedinaTrip,1289.0,4330.0,1160.0,1255.0,10783.0,23.3,733.0,Voiture de location,1,8.0,7.5,10.0,9.2,3.8,Habitué (3+ visites),Neutre
+T0790,26.0,femme,Maroc (MRE),Tanger,Bac,4370.0,0,157.0,61.1,Famille/amis,,9,RiadConnect,499.0,0.0,1435.0,1575.0,2279.0,31.3,326.0,Bus,0,8.2,6.2,9.9,5.4,7.5,Habitué (3+ visites),
+T0644,49.0,Femme,france,Casablanca,Bac,4610.0,2,173.0,74.5,Hôtel ,2 étoiles,10,GoldenSands,286.0,3745.0,1663.0,1594.0,6352.0,22.5,639.0,Train,0,4.5,9.1,4.6,7.8,7.8,Déjà venu 1-2 fois,Satisfait
+T0518,31.0,H,Etats-Unis,Rabat,Master,22560.0,0,180.0,,Hôtel,5 étoiles,8,GoldenSands,1677.0,9883.0,2599.0,5662.0,20140.0,21.6,655.0,Train,1,8.0,6.1,9.2,5.3,9.2,Déjà venu 1-2 fois,Insatisfait
+T0987,38.0,Homme,Allemagne,Marrakech,Licence,11970.0,0,181.0,,Famille/amis,,2,DirectEnLigne,933.0,53.0,414.0,,3353.0,25.7,646.0,Bus,0,8.3,5.4,3.8,4.8,5.6,Première visite,Insatisfait
+T0133,34.0,Homme,Maroc (MRE),Rabat,Licence,3610.0,1,179.0,73.7,Famille/amis,,5,ParisMarrakech,145.0,71.0,859.0,508.0,2927.0,24.9,712.0,Bus,0,7.4,8.0,7.2,6.7,8.7,Déjà venu 1-2 fois,Neutre
+T0955,42.0,M,Maroc (MRE),Essaouira,Licence,5360.0,1,,76.1,Hôtel,2 étoiles,12,EuroMaroc,207.0,4986.0,2204.0,,9547.0,27.7,522.0,Bus,0,8.8,5.6,5.5,6.7,7.0,Première visite,Insatisfait
+T0597,33.0,Homme,Maroc (MRE),Agadir,Licence,4940.0,0,171.0,69.0,Location Airbnb,,8,ParisMarrakech,821.0,2808.0,1391.0,1023.0,6300.0,26.9,640.0,Bus,0,6.2,7.3,5.5,7.1,6.4,Déjà venu 1-2 fois,Satisfait
+T0689,48.0,H,Maroc (MRE),Marrakech,Licence,4390.0,2,174.0,72.0,Hôtel,2 étoiles,12,NomadesDuSud,561.0,4518.0,2056.0,1530.0,7160.0,29.6,392.0,Bus,0,5.8,5.3,5.0,6.0,7.1,Déjà venu 1-2 fois,Satisfait
+T0067,32.0,Femme,France,Tanger,Licence,19450.0,1,164.0,,Hôtel,5 étoiles,3,MedinaTrip,1357.0,3152.0,843.0,1296.0,8276.0,22.1,679.0,Voiture de location,1,6.4,6.8,6.9,4.0,6.1,Déjà venu 1-2 fois,Neutre
+T0150,,H,France,Essaouira,bac,13060.0,0,172.0,69.3,Hôtel,3 étoiles,8,DirectEnLigne,921.0,6120.0,2227.0,3144.0,11505.0,24.9,717.0,Bus,0,10.0,9.9,5.2,6.9,10.0,Première visite,Très satisfait
+T0609,49.0,Femme ,Maroc (MRE),Tanger,Bac,8180.0,0,154.0,,Location Airbnb,,11,GoldenSands,858.0,4850.0,2167.0,2453.0,12429.0,21.3,607.0,Train,0,5.1,6.3,7.8,7.2,8.9,Première visite,Insatisfait
+T0875,29.0,Homme,Royaume-Uni,Rabat,Licence,12630.0,0,176.0,69.7,Hôtel,5 étoiles,7,EuroMaroc,1366.0,5198.0,1691.0,1861.0,11823.0,36.0,152.0,Train,1,7.0,6.3,5.5,8.2,5.0,Première visite,Satisfait
+T0698,46.0,Femme,États-Unis,Tanger,Doctorat,27100.0,0,156.0,66.4,Hôtel,5 étoiles,9,ParisMarrakech,2003.0,12482.0,3488.0,7170.0,24621.0,24.0,656.0,Voiture de location,1,9.2,7.5,9.1,8.0,7.5,Habitué (3+ visites),Très satisfait
+T0144,47.0,femme,France,Chefchaouen,Licence,13570.0,0,162.0,66.0,Location Airbnb,,3,NomadesDuSud,1154.0,2118.0,722.0,,8517.0,13.8,149.0,Voiture de location,0,7.7,8.6,5.0,5.4,6.4,Première visite,Très satisfait
+T0711,42.0,homme,Canada,Agadir,licence,7490.0,0,175.0,,Location Airbnb,,2,SaharaTours,840.0,753.0,546.0,577.0,1525.0,27.6,491.0,Train,1,4.7,7.8,7.5,6.0,7.7,Première visite,Très insatisfait
+T0262,26.0,femme,Royaume-Uni,Ouarzazate,Master,19740.0,1,157.0,63.5,Hôtel,5 étoiles,5,AtlasVoyages,1340.0,5369.0,1577.0,1538.0,11473.0,28.7,485.0,Voiture de location,1,6.0,8.9,7.9,6.8,8.5,Habitué (3+ visites),Satisfait
+T0984,29.0,femme,Canada,Agadir,,4500.0,0,166.0,,Riad,,10,KasbahTravel,901.0,4566.0,1478.0,2071.0,9140.0,23.0,705.0,Bus,1,6.5,9.0,10.0,6.8,9.9,Première visite,Satisfait
+T0185,48.0,Homme,Pays-Bas,Agadir,Licence,10420.0,1,185.0,,Famille/amis,,7,BerbereAventure,936.0,360.0,1529.0,1893.0,5041.0,17.8,340.0,Bus,0,7.2,8.2,7.3,6.7,8.2,Première visite,Satisfait
+T0465,36.0,M,France,Casablanca,Bac,6480.0,0,189.0,,Location Airbnb,,6,IberiaMaghreb,813.0,2164.0,1075.0,1345.0,5846.0,24.4,679.0,Voiture de location,0,6.5,7.9,6.2,8.3,7.9,Première visite,Neutre
+T0788,41.0,F,France,Agadir,Licence,8380.0,1,154.0,58.9,Location Airbnb,,6,SaharaTours,1055.0,2749.0,1424.0,844.0,6828.0,21.4,609.0,Bus,0,5.6,8.7,7.0,7.8,7.3,Première visite,Satisfait
+T0164,38.0,Homme,Italie,Marrakech,Master,3860.0,1,172.0,73.6,Famille/amis,,8,SaharaTours,578.0,225.0,1288.0,1527.0,4430.0,30.2,391.0,Voiture de location,0,7.0,8.3,5.9,1.5,7.9,Première visite,Insatisfait
+T0526,40.0,Femme ,Maroc (MRE),Fès,Master,8170.0,2,181.0,71.1,Famille/amis,,11,atlasvoyages,1192.0,333.0,2422.0,,6444.0,29.3,489.0,Train,1,6.5,4.9,6.8,7.6,9.2,Déjà venu 1-2 fois,Neutre
+T0046,35.0,Femme,Maroc (MRE),Fes,LICENCE,4260.0,0,149.0,53.4,Camping,,11,AgadirSun,882.0,944.0,1857.0,2009.0,5245.0,31.2,343.0,Bus,0,9.0,7.8,7.8,9.0,6.6,Première visite,Neutre
+T0814,39.0,Femme,Italie,Marrakech,Bac,8900.0,1,158.0,,Famille/amis,,7,Rif&Co,561.0,0.0,1653.0,1562.0,3206.0,31.5,311.0,Train,0,6.3,7.3,6.0,6.7,7.4,Première visite,Satisfait
+T0630,48.0,Femme,France,Marrakech,Licence,11460.0,0,167.0,73.5,Hôtel,3 étoiles,4,MedinaTrip,1044.0,2827.0,858.0,1434.0,8715.0,24.1,,Train,1,7.4,6.1,5.2,5.9,8.0,Déjà venu 1-2 fois,Très insatisfait
+T0121,48.0,Homme,Belgique,Marrakech,Licence,11360.0,2,173.0,78.6,Hôtel,3 étoiles,3,EuroMaroc,997.0,2159.0,664.0,,4323.0,22.5,723.0,Train,0,9.6,8.2,10.0,5.3,9.1,Déjà venu 1-2 fois,Très satisfait
+T0421,29.0,Homme,Maroc (MRE),Agadir,Master,10570.0,0,179.0,70.2,Riad,,11,NomadesDuSud,978.0,8576.0,2550.0,4050.0,15589.0,12.1,142.0,Bus,0,7.3,4.3,8.6,2.9,7.8,Première visite,Très insatisfait
+T0090,55.0,Homme,Allemagne,marrakech,licence,,0,,74.3,Riad,,6,DirectEnLigne,808.0,5708.0,1567.0,1669.0,8016.0,27.0,588.0,Train,1,5.9,7.0,4.6,4.9,8.7,Première visite,Neutre
+T0964,44.0,H,France,Casablanca,Master,12300.0,1,158.0,63.1,Riad,,5,GoldenSands,1107.0,4560.0,1084.0,1753.0,9441.0,17.0,,Voiture de location,1,5.7,5.4,7.9,7.8,5.9,Première visite,Neutre
+T0593,,Homme,Royaume-Uni,Rabat,Bac,13380.0,0,179.0,79.1,Hôtel,3 étoiles,6,AgadirSun,805.0,4980.0,1400.0,1368.0,10274.0,21.7,614.0,Train,1,5.4,7.4,8.8,6.9,8.1,Première visite,Neutre
+T0108,45.0,Homme,Royaume-Uni,Marrakech,Doctorat,16010.0,0,170.0,,Riad,,7,DirectEnLigne,1048.0,7469.0,2025.0,2805.0,14469.0,26.5,605.0,Train,1,6.2,3.2,6.8,7.8,5.9,Première visite,Insatisfait
+T0157,23.0,F,Chine,Marrakech,licence,10160.0,0,163.0,63.2,Location Airbnb,,3,AtlasVoyages,736.0,1562.0,716.0,1018.0,5681.0,29.8,352.0,Bus,1,8.3,7.3,5.0,6.5,5.8,Première visite,Très satisfait
+T0715,37.0,Homme,Espagne,Fès,Master,15450.0,1,175.0,,Location Airbnb,,4,RiadConnect,1304.0,2592.0,1094.0,1839.0,5156.0,13.8,134.0,Voiture de location,1,3.8,5.2,6.9,7.1,8.1,Première visite,Neutre
+T0596,43.0,Homme,France ,Marrakech,Master,,2,178.0,79.3,Hôtel,4 étoiles,5,SaharaTours,1014.0,4479.0,1477.0,1367.0,8583.0,14.7,236.0,Train,1,9.3,5.2,7.1,5.5,6.0,Habitué (3+ visites),Neutre
+T0267,55.0,Femme ,Arabie Saoudite,Fès,Master,18310.0,1,155.0,,Riad,,2,SaharaTours,1359.0,2503.0,915.0,582.0,7098.0,25.3,641.0,Voiture de location,1,8.1,6.2,5.9,5.1,9.0,Première visite,Très insatisfait
+T0735,40.0,Homme,Pays-Bas,Casablanca,Licence,20300.0,2,182.0,68.6,Hôtel,5 étoiles,6,AgadirSun,1321.0,6580.0,1997.0,3305.0,15947.0,19.0,502.0,Voiture de location,1,5.6,5.6,8.6,6.0,8.2,Déjà venu 1-2 fois,Insatisfait
+T0675,34.0,Homme,Maroc (MRE),marrakech,Bac,3330.0,0,165.0,65.0,Hôtel,2 étoiles,12,KasbahTravel,561.0,3947.0,1934.0,1067.0,8771.0,27.2,544.0,Bus,0,5.5,9.1,7.5,6.7,5.0,Première visite,Neutre
+T0580,49.0,F,Canada,Ouarzazate,Master,26630.0,2,156.0,57.6,Hôtel,5 étoiles,9,AgadirSun,1882.0,12455.0,3569.0,6403.0,23592.0,22.0,711.0,Voiture de location,1,7.1,7.4,5.8,7.3,9.5,Première visite,Très satisfait
+T0250,36.0,Homme,France,marrakech,Licence,4260.0,3,161.0,64.4,Hôtel,2 étoiles,7,EuroMaroc,628.0,2509.0,1308.0,1344.0,9103.0,27.6,553.0,Bus,0,8.1,8.7,8.5,8.1,7.6,Première visite,Satisfait
+T0654,56.0,Femme,Pays-Bas,Marrakech,,23050.0,3,168.0,,Hôtel,5 étoiles,7,KasbahTravel,1526.0,8535.0,2378.0,3139.0,14897.0,21.8,592.0,Voiture de location,1,8.1,4.1,6.2,8.3,6.8,Déjà venu 1-2 fois,Neutre
+T0733,,Femme,Pays-Bas,Marrakech,Master,16340.0,1,170.0,65.0,Hôtel,5 étoiles,2,AtlasVoyages,1110.0,1874.0,583.0,710.0,3974.0,36.0,96.0,Bus,1,5.5,8.4,7.0,7.7,8.4,Première visite,Neutre
+T0629,45.0,femme,Royaume-Uni,Essaouira,Licence,,0,168.0,66.4,Hôtel,3 étoiles,5,CapSouss,882.0,4015.0,1376.0,1384.0,9063.0,17.8,394.0,Bus,1,8.0,7.8,4.9,7.6,7.0,Première visite,Satisfait
+T0297,48.0,Homme,Espagne,Ouarzazate,Licence,13150.0,0,178.0,78.2,Hôtel,4 étoiles,2,ZelligeTours,828.0,1449.0,707.0,457.0,1736.0,25.1,630.0,Train,0,5.2,6.3,4.8,8.0,3.6,Habitué (3+ visites),
+T0141,33.0,homme,Belgique,Agadir,Master,11240.0,0,189.0,77.3,Hôtel,3 étoiles,9,DirectEnLigne,1140.0,6087.0,2010.0,3094.0,13016.0,23.0,722.0,Bus,0,4.5,6.6,9.9,4.5,6.3,Première visite,Neutre
+T0578,37.0,F,France,Casablanca,Master,16910.0,1,156.0,58.9,Riad,,3,AtlasVoyages,1164.0,3416.0,552.0,1329.0,7068.0,31.1,300.0,Voiture de location,1,7.0,8.3,4.4,8.8,7.4,Première visite,Satisfait
+T0841,33.0,Femme,Royaume-Uni,Chefchaouen,,17700.0,0,160.0,,Hôtel,5 étoiles,6,AtlantisMaroc,914.0,5872.0,1726.0,1982.0,11496.0,21.2,600.0,Train,0,8.3,7.9,6.2,9.6,6.4,Première visite,Insatisfait
+T0768,50.0,H,Canada,Marrakech,Bac,6960.0,1,150.0,57.0,Famille/amis,,7,AtlasVoyages,990.0,315.0,1298.0,1207.0,3983.0,26.9,,Voiture de location,1,6.9,8.5,7.5,7.6,7.1,Première visite,Satisfait
+T0434,29.0,Homme,Royaume-Uni,Fès,Licence,9870.0,0,179.0,,Hôtel,5 étoiles,8,ZelligeTours,891.0,4822.0,1750.0,1672.0,10643.0,28.1,564.0,Bus,0,6.1,7.2,4.4,5.9,6.6,Habitué (3+ visites),Insatisfait
+T0389,20.0,homme,Arabie Saoudite,Tétouan,Licence,9180.0,0,172.0,63.9,Hôtel,3 étoiles,5,EuroMaroc,686.0,2897.0,1066.0,1277.0,6551.0,24.2,,Bus,0,7.7,7.1,9.4,4.9,6.9,Première visite,Neutre
+T0151,64.0,Femme ,Pays-Bas,Fes,Licence,5250.0,2,163.0,,Hôtel,2 étoiles,8,NomadesDuSud,679.0,3046.0,1409.0,,6841.0,28.6,508.0,Bus,0,5.9,5.0,8.1,7.8,5.3,Première visite,Très insatisfait
+T0843,42.0,Homme ,Pays-Bas,Agadir,Licence,7530.0,3,182.0,70.8,Riad,,4,BerbereAventure,941.0,2286.0,679.0,542.0,4329.0,29.3,498.0,Bus,0,8.8,7.1,8.7,6.4,6.9,Première visite,Très satisfait
+T0100,18.0,H,Canada,Marrakech,Bac,16090.0,1,183.0,62.7,Hôtel,4 étoiles,7,EuroMaroc,1273.0,6295.0,2047.0,2069.0,11096.0,22.6,656.0,Bus,1,8.4,4.0,9.1,6.0,6.8,Première visite,Satisfait
+T0303,53.0,Homme,Espagne,Tanger,,,0,176.0,,Riad,,9,AgadirSun,1288.0,11493.0,2713.0,3447.0,19227.0,18.6,394.0,Train,1,8.6,6.3,6.9,9.2,6.7,Première visite,Satisfait
+T0821,38.0,Homme,France,Casablanca,,6480.0,1,183.0,,Hôtel,2 étoiles,5,AtlantisMaroc,522.0,2272.0,885.0,867.0,1404.0,26.9,618.0,Bus,0,4.7,9.5,5.6,3.5,7.1,Déjà venu 1-2 fois,Neutre
+T0480,49.0,H,France,Essaouira,Licence,9110.0,0,168.0,67.3,Hôtel,2 étoiles,8,ParisMarrakech,830.0,4532.0,1551.0,1183.0,11584.0,24.3,710.0,Voiture de location,0,8.8,7.6,6.4,8.2,7.7,Déjà venu 1-2 fois,Satisfait
+T0125,23.0,H,FRANCE,Chefchaouen,,9510.0,0,177.0,70.7,Hôtel,2 étoiles,8,BerbereAventure,982.0,4826.0,1785.0,2364.0,12175.0,25.8,681.0,Bus,0,7.9,8.1,8.8,9.6,5.6,Première visite,Satisfait
+T0612,28.0,femme,Allemagne,Agadir,Licence,26590.0,1,168.0,62.4,Riad,,4,OasisEvasion,1616.0,6839.0,1454.0,1624.0,11974.0,24.4,726.0,Voiture de location,1,10.0,8.7,7.8,7.1,6.6,Déjà venu 1-2 fois,Très satisfait
+T0349,47.0,M,États-Unis,Casablanca,Licence,,3,171.0,70.7,Hôtel,3 étoiles,7,MedinaTrip,977.0,5288.0,1669.0,1336.0,8830.0,18.6,400.0,Train,0,7.7,6.0,5.9,8.3,6.7,Première visite,Satisfait
+T0142,37.0,Homme,Maroc (MRE),Agadir,MASTER,6910.0,1,182.0,73.0,Famille/amis,,7,AtlantisMaroc,749.0,298.0,1368.0,,564.0,25.3,716.0,Bus,0,7.0,9.5,6.7,6.3,4.8,Déjà venu 1-2 fois,Insatisfait
+T0541,41.0,Femme,Maroc (MRE),Casablanca,Licence,6770.0,1,167.0,65.6,Hôtel,3 étoiles,8,EuroMaroc,775.0,3691.0,1556.0,1069.0,5779.0,22.4,688.0,Train,0,4.2,7.6,5.5,7.8,8.3,Première visite,Neutre
+T0022,41.0,M,Allemagne,Tanger,Licence,13080.0,3,188.0,72.9,Camping,,1,EuroMaroc,892.0,300.0,194.0,334.0,1516.0,20.5,556.0,Voiture de location,0,6.0,10.0,6.9,7.9,6.0,Première visite,Neutre
+T0487,46.0,F,France,Tanger,Licence,30270.0,0,165.0,,Hôtel,5 étoiles,6,BerbereAventure,1839.0,9327.0,2397.0,,19312.0,35.2,90.0,Voiture de location,1,9.1,6.6,6.6,6.9,7.7,Habitué (3+ visites),Satisfait
+T0452,36.0,Femme,Maroc (MRE),Marrakech,Master,18980.0,2,152.0,49.0,Hôtel,5 étoiles,15,SaharaTours,1538.0,15919.0,4604.0,4089.0,27336.0,19.0,467.0,Voiture de location,1,10.0,6.4,7.0,5.4,7.5,Habitué (3+ visites),Satisfait
+T0440,34.0,Femme,Italie,Tanger,Bac,4580.0,0,161.0,58.1,Riad,,5,MedinaTrip,817.0,2458.0,793.0,739.0,7564.0,14.8,169.0,Bus,0,7.4,6.4,6.5,5.6,7.9,Première visite,Satisfait
+T0050,32.0,Femme ,Belgique,Marrakech,Licence,17040.0,1,159.0,65.4,Riad,,5,KasbahTravel,1057.0,5809.0,1466.0,2296.0,8431.0,32.0,278.0,Train,1,7.6,6.2,7.2,5.8,6.0,Première visite,Satisfait
+T0853,51.0,Homme,Canada,Agadir,Master,21570.0,1,187.0,,Hôtel,5 étoiles,8,MedinaTrip,1458.0,9187.0,2811.0,4042.0,18282.0,21.5,632.0,Train,1,6.7,5.0,7.0,7.2,8.4,Déjà venu 1-2 fois,Neutre
+T0946,27.0,Homme ,Belgique,Meknès,Doctorat,14590.0,0,179.0,73.3,Hôtel,5 étoiles,2,CapSouss,1143.0,1781.0,432.0,487.0,2871.0,21.2,634.0,Train,1,6.7,6.6,4.5,6.3,6.9,Première visite,Neutre
+T0531,18.0,H,Canada,Essaouira,Licence,7510.0,0,171.0,59.3,Location Airbnb,,4,CapSouss,264.0,1700.0,654.0,945.0,2248.0,24.7,726.0,Bus,0,4.8,8.9,7.3,,7.8,Déjà venu 1-2 fois,Satisfait
+T0616,20.0,H,Espagne,Casablanca,Bac,13220.0,0,170.0,61.9,Riad,,11,AtlantisMaroc,1121.0,10128.0,2716.0,3131.0,16589.0,17.5,408.0,Bus,0,7.2,5.1,9.8,7.3,9.7,Habitué (3+ visites),Neutre
+T0051,36.0,femme,Chine,Agadir,Doctorat,12530.0,0,169.0,62.0,Riad,,7,GoldenSands,924.0,6430.0,1709.0,2683.0,12116.0,8.8,102.0,Bus,1,8.1,8.2,8.8,6.5,10.0,Première visite,Neutre
+T0324,54.0,F,Chine,Tétouan,Master,10010.0,2,169.0,74.9,Riad,,5,OasisEvasion,1036.0,3825.0,1021.0,813.0,5342.0,32.2,307.0,Voiture de location,0,5.5,8.0,10.0,8.2,7.9,Première visite,Satisfait
+T0655,37.0,Femme,États-Unis,Agadir,Licence,8450.0,2,162.0,62.0,Hôtel,2 étoiles,7,ZelligeTours,678.0,3817.0,1532.0,1809.0,9523.0,19.7,,Bus,0,5.4,6.9,6.8,7.0,8.5,Première visite,Neutre
+T0327,55.0,F,France,Casablanca,Bac,8470.0,2,162.0,,Hôtel,4 étoiles,6,SaharaTours,759.0,3502.0,1327.0,1635.0,6202.0,28.3,,Train,0,6.0,8.3,9.1,8.3,7.3,Déjà venu 1-2 fois,Satisfait
+T0562,61.0,Homme,Espagne,Marrakech,Master,,0,169.0,69.2,Hôtel,3 étoiles,3,GoldenSands,887.0,2574.0,996.0,1189.0,4716.0,17.6,,Train,1,8.4,7.8,8.3,2.2,6.0,Première visite,Satisfait
+T0938,46.0,homme,France,Casablanca,Master,10890.0,1,166.0,70.5,Hôtel,4 étoiles,7,IberiaMaghreb,1144.0,4886.0,1686.0,1836.0,10352.0,20.1,525.0,Voiture de location,1,8.0,8.1,8.4,3.0,7.9,Première visite,Neutre
+T0582,48.0,M,Belgique,Marrakech,Bac,8320.0,2,184.0,86.2,Hôtel,3 étoiles,4,Rif&Co,681.0,2223.0,899.0,867.0,7167.0,36.0,127.0,Voiture de location,0,7.9,6.8,6.6,10.0,5.7,Première visite,Très insatisfait
+T0555,49.0,Homme,Espagne,Tanger,Licence,9670.0,0,174.0,73.0,Hôtel,3 étoiles,9,ParisMarrakech,884.0,5707.0,2123.0,1597.0,12354.0,20.1,585.0,Bus,0,8.0,8.4,8.2,7.1,7.6,Première visite,Très insatisfait
+T0442,44.0,homme,Arabie Saoudite,Agadir,Master,10780.0,3,162.0,,Hôtel,4 étoiles,7,IberiaMaghreb,593.0,4667.0,1760.0,2499.0,10960.0,18.4,345.0,Bus,1,9.2,8.3,7.8,5.6,6.3,Première visite,Satisfait
+T0764,45.0,Homme,France ,Marrakech,Master,6810.0,1,173.0,68.7,Location Airbnb,,3,ParisMarrakech,637.0,1284.0,477.0,517.0,3710.0,35.2,150.0,Bus,0,6.5,8.8,7.1,5.3,8.5,Première visite,Très insatisfait
+T0027,29.0,Femme,Allemagne,Casablanca,licence,4490.0,1,166.0,68.7,Famille/amis,,6,NomadesDuSud,436.0,76.0,1081.0,1126.0,624.0,27.0,546.0,Bus,0,3.1,5.1,10.0,4.9,3.9,Déjà venu 1-2 fois,Très insatisfait
+T0737,22.0,F,Espagne,Marrakech,Doctorat,14490.0,0,164.0,,Riad,,6,BerbereAventure,1235.0,6135.0,1715.0,2855.0,12533.0,29.7,401.0,Bus,0,8.5,9.4,9.7,7.5,8.1,Première visite,Très satisfait
+T0254,44.0,Femme,Canada,Ouarzazate,Doctorat,12830.0,1,161.0,64.0,Location Airbnb,,5,CapSouss,1033.0,3066.0,1235.0,1181.0,7278.0,25.4,578.0,Train,0,5.3,7.4,5.0,7.6,7.6,Déjà venu 1-2 fois,Neutre
+T0804,54.0,Homme ,Maroc (MRE),Rabat,Licence,6230.0,1,154.0,,Riad,,3,KasbahTravel,772.0,1563.0,430.0,608.0,1458.0,33.0,,Bus,1,7.5,7.1,9.4,5.6,8.0,Déjà venu 1-2 fois,Neutre
+T0811,34.0,M,Royaume-Uni,Agadir,Doctorat,,0,177.0,68.6,Hôtel,3 étoiles,7,NomadesDuSud,1311.0,7919.0,2148.0,2504.0,17929.0,15.4,184.0,Voiture de location,1,5.5,8.2,5.2,8.0,8.0,Habitué (3+ visites),Neutre
+T0581,29.0,Femme ,France,Marrakech,Licence,6180.0,0,154.0,,Camping,,4,ZelligeTours,806.0,366.0,756.0,757.0,2707.0,26.9,572.0,Bus,0,8.6,5.3,5.7,4.7,5.2,Première visite,Satisfait
+T0386,33.0,homme,Canada,Agadir,Bac,6110.0,0,166.0,66.4,Hôtel,2 étoiles,2,BerbereAventure,416.0,1109.0,407.0,,691.0,25.0,663.0,Bus,0,6.3,6.6,6.9,7.1,8.7,Habitué (3+ visites),Neutre
+T0773,43.0,Femme,Italie,Tanger,Master,15290.0,0,158.0,65.5,Hôtel,5 étoiles,7,GoldenSands,1205.0,6164.0,1938.0,2348.0,10627.0,38.8,116.0,Bus,1,5.6,5.0,5.5,7.6,5.7,Déjà venu 1-2 fois,Insatisfait
+T0427,25.0,Homme,Canada,Fès,Master,22150.0,0,172.0,63.7,Hôtel,5 étoiles,3,MedinaTrip,1349.0,3452.0,918.0,1171.0,7295.0,20.9,624.0,Voiture de location,1,8.9,6.2,5.6,6.1,6.3,Première visite,Insatisfait
+T0273,,Femme,Canada,Marrakech,LICENCE,17090.0,0,165.0,54.3,Riad,,5,GoldenSands,1335.0,5543.0,1414.0,1290.0,12572.0,24.5,,Train,1,6.5,8.9,6.6,6.0,8.5,Première visite,Insatisfait
+T0473,41.0,Femme,Maroc (MRE),Marrakesh,Licence,4080.0,0,166.0,72.2,Famille/amis,,10,BerbereAventure,702.0,314.0,1573.0,1878.0,2613.0,13.1,195.0,Train,0,10.0,6.0,4.9,5.7,8.3,Première visite,Satisfait
+T0241,36.0,Femme,Royaume-Uni,Marrakech,Master,8000.0,1,159.0,64.1,Hôtel,2 étoiles,6,ZelligeTours,585.0,3101.0,1092.0,,4158.0,15.2,226.0,Train,0,5.9,6.3,10.0,7.6,6.3,Déjà venu 1-2 fois,Insatisfait
+T0311,46.0,H,Maroc (MRE),Essaouira,Licence,2500.0,5,167.0,,Famille/amis,,7,OasisEvasion,608.0,8.0,935.0,553.0,1611.0,21.7,670.0,Voiture de location,0,5.6,9.3,6.7,8.5,4.5,Habitué (3+ visites),Satisfait
+T0054,37.0,Femme ,Canada,Rabat,Licence,21870.0,1,170.0,,Riad,,8,IberiaMaghreb,1767.0,11399.0,2560.0,3864.0,20119.0,27.1,636.0,Voiture de location,1,4.5,9.6,5.8,7.4,6.9,Première visite,Neutre
+T0347,41.0,Homme,France,Fes,Licence,25780.0,0,172.0,79.5,Hôtel,5 étoiles,6,AgadirSun,1811.0,8115.0,2171.0,4300.0,18150.0,22.3,687.0,Train,1,6.5,6.9,8.2,,6.0,Habitué (3+ visites),Satisfait
+T0663,31.0,Femme,Espagne,Tanger,Master,8370.0,0,155.0,51.9,Riad,,4,BerbereAventure,647.0,2903.0,612.0,1215.0,6190.0,25.3,662.0,Bus,0,7.4,6.7,7.2,7.4,6.1,Première visite,Satisfait
+T0395,56.0,H,Arabie Saoudite,Ouarzazate,Bac,9790.0,3,178.0,,Hôtel,3 étoiles,6,CapSouss,843.0,3780.0,1200.0,1559.0,7904.0,20.6,550.0,Voiture de location,0,7.2,6.6,5.3,8.2,8.7,Habitué (3+ visites),Très satisfait
+T0444,47.0,femme,france,Tanger,,11080.0,1,158.0,65.3,Location Airbnb,,2,AtlasVoyages,885.0,1205.0,554.0,,6722.0,17.3,313.0,Train,1,10.0,8.0,7.4,6.4,5.4,Première visite,Satisfait
+T0977,55.0,Homme,Italie,Agadir,Master,17940.0,0,174.0,74.7,Riad,,5,OasisEvasion,1533.0,5746.0,1537.0,2143.0,13846.0,18.6,501.0,Train,1,7.2,6.6,7.0,6.2,10.0,Habitué (3+ visites),Très satisfait
+T0387,48.0,Homme,Pays-Bas,Fès,Bac,7630.0,1,,79.2,Hôtel,3 étoiles,6,KasbahTravel,1023.0,3108.0,1068.0,1669.0,10272.0,25.4,685.0,Bus,1,5.2,6.0,8.7,6.4,9.6,Habitué (3+ visites),Neutre
+T0791,29.0,Femme,France,Chefchaouen,Licence,5010.0,2,156.0,50.6,Hôtel,2 étoiles,7,CapSouss,789.0,2897.0,1012.0,1304.0,6749.0,22.8,743.0,Bus,0,6.6,7.2,6.7,8.4,4.5,Déjà venu 1-2 fois,Insatisfait
+T0286,31.0,Homme,Royaume-Uni,Tetouan,Licence,,0,170.0,65.0,Location Airbnb,,6,GoldenSands,842.0,2955.0,1142.0,1914.0,6460.0,31.9,249.0,Bus,0,5.0,5.4,5.0,6.2,7.5,Première visite,Insatisfait
+T0339,47.0,Homme,Espagne,Marrakech,Master,13190.0,1,183.0,81.0,Riad,,3,BerbereAventure,987.0,2726.0,789.0,966.0,5538.0,15.3,246.0,Voiture de location,0,8.0,6.8,7.4,8.9,5.9,Habitué (3+ visites),Satisfait
+T0865,50.0,Femme ,Royaume-Uni,Tetouan,doctorat,10220.0,1,177.0,71.3,Hôtel,4 étoiles,7,AtlantisMaroc,611.0,4432.0,1569.0,2439.0,9622.0,26.5,637.0,Train,0,5.7,6.5,6.1,8.6,8.4,Première visite,Neutre
+T0233,45.0,femme,Royaume-Uni,Rabat,Licence,9060.0,0,167.0,,Hôtel,3 étoiles,7,MedinaTrip,911.0,4238.0,1383.0,2342.0,10650.0,27.5,549.0,Bus,0,7.6,6.9,8.7,6.3,7.5,Première visite,Satisfait
+T0156,51.0,F,Allemagne,Casablanca,Licence,14640.0,3,,,Hôtel,3 étoiles,7,KasbahTravel,1061.0,5784.0,1713.0,,10188.0,35.2,132.0,Voiture de location,1,7.3,6.5,6.0,4.1,8.0,Habitué (3+ visites),Insatisfait
+T0279,26.0,Femme,Maroc (MRE),Agadir,Master,6750.0,1,158.0,56.6,Location Airbnb,,5,BerbereAventure,769.0,1837.0,990.0,1202.0,8110.0,23.3,646.0,Bus,0,7.3,7.0,5.7,6.7,6.7,Déjà venu 1-2 fois,Satisfait
+T0569,53.0,Femme,Etats-Unis,Marrakech,,,1,171.0,75.2,Location Airbnb,,2,EuroMaroc,998.0,1235.0,387.0,588.0,9152.0,23.9,595.0,Train,0,8.1,7.2,8.9,9.0,6.8,Habitué (3+ visites),Très satisfait
+T0882,44.0,Homme ,France,Casablanca,,11280.0,2,174.0,,Famille/amis,,9,DirectEnLigne,1139.0,362.0,2142.0,2498.0,5091.0,13.5,165.0,Train,1,4.4,7.1,8.2,7.8,8.6,Déjà venu 1-2 fois,Très satisfait
+T0776,63.0,Femme,Allemagne,Essaouira,Master,22970.0,3,161.0,,Famille/amis,,3,SaharaTours,1472.0,160.0,906.0,1729.0,4646.0,24.3,664.0,Voiture de location,1,10.0,7.9,6.0,6.6,8.7,Première visite,Satisfait
+T0553,35.0,F,Belgique,Fès,LICENCE,11040.0,2,157.0,54.0,Riad,,4,BerbereAventure,575.0,3358.0,1013.0,1021.0,8508.0,25.7,600.0,Voiture de location,0,9.8,9.4,7.0,5.1,9.8,Première visite,Satisfait
+T0846,75.0,Homme,Royaume-Uni,Fès,Licence,,3,156.0,66.1,Hôtel ,5 étoiles,6,KasbahTravel,1207.0,4807.0,1494.0,2624.0,10101.0,24.5,746.0,Train,1,6.2,4.4,9.8,4.4,9.4,Déjà venu 1-2 fois,Insatisfait
+T0624,52.0,F,Belgique,Casablanca,doctorat,9320.0,1,158.0,,Riad,,5,BerbereAventure,893.0,3661.0,1179.0,863.0,5838.0,27.2,570.0,Voiture de location,0,7.6,9.6,8.7,6.8,8.3,Première visite,Satisfait
+T0307,35.0,Homme,Belgique,Agadir,,7940.0,1,177.0,66.0,Hôtel,2 étoiles,5,DirectEnLigne,764.0,2755.0,947.0,1447.0,5692.0,25.7,693.0,Train,0,5.9,8.9,6.4,4.4,8.8,Déjà venu 1-2 fois,Insatisfait
+T0274,54.0,Femme,Espagne,Fès,Licence,,2,163.0,,Riad,,6,RiadConnect,1913.0,11459.0,2594.0,3918.0,19678.0,24.2,669.0,Voiture de location,1,7.3,7.6,8.0,8.9,7.3,Déjà venu 1-2 fois,Neutre
+T0645,44.0,Femme,France,Ouarzazate,Licence,23450.0,0,162.0,68.4,Camping,,5,AtlantisMaroc,1433.0,1198.0,1741.0,3153.0,5039.0,30.5,,Voiture de location,1,8.5,7.9,3.2,4.6,7.3,Première visite,Satisfait
+T0063,41.0,F,Belgique,Casablanca,Bac,,0,165.0,64.9,Riad,,5,EuroMaroc,674.0,2886.0,1003.0,961.0,5872.0,18.0,,Bus,0,6.5,4.9,6.7,8.7,7.2,Déjà venu 1-2 fois,Très insatisfait
+T0863,44.0,homme,Allemagne,Rabat,Master,21660.0,1,182.0,68.5,Hôtel,5 étoiles,2,AtlantisMaroc,1449.0,2277.0,836.0,1360.0,6157.0,30.3,377.0,Train,1,7.4,7.4,7.6,7.9,10.0,Première visite,Satisfait
+T0647,45.0,F,Maroc (MRE),Meknès,Master,12810.0,1,171.0,65.8,Hôtel,5 étoiles,6,Rif&Co,939.0,4696.0,1494.0,1816.0,9601.0,27.2,546.0,Bus,1,7.5,6.7,4.2,7.6,5.6,Déjà venu 1-2 fois,Satisfait
+T0513,43.0,M,Chine,Marrakech,Bac,11500.0,1,178.0,73.2,Location Airbnb,,4,DirectEnLigne,964.0,2241.0,1129.0,1379.0,6049.0,14.3,170.0,Bus,0,8.2,4.9,6.7,5.5,6.3,Première visite,Neutre
+T0826,39.0,Femme,Canada,Dakhla,Master,14880.0,2,173.0,66.3,Riad,,5,DirectEnLigne,967.0,4985.0,1510.0,2273.0,11638.0,19.9,523.0,Voiture de location,0,7.2,8.8,3.9,7.4,9.9,Déjà venu 1-2 fois,Neutre
+T0574,53.0,Homme,Arabie Saoudite,Marrakech,BAC,9850.0,1,170.0,,Riad,,2,GoldenSands,341.0,1573.0,408.0,713.0,353.0,20.9,,Voiture de location,0,8.2,7.2,7.8,6.3,9.1,Déjà venu 1-2 fois,Satisfait
+T0642,37.0,Homme,Maroc (MRE),Casablanca,Bac,7190.0,2,182.0,80.5,Famille/amis,,13,SaharaTours,1079.0,333.0,2654.0,2376.0,5899.0,30.0,378.0,Bus,0,8.6,8.9,8.3,8.1,8.9,Première visite,Satisfait
+T0457,49.0,Homme,Italie,Marrakech,Master,6860.0,0,171.0,68.7,Camping,,6,GoldenSands,559.0,615.0,1130.0,766.0,3151.0,17.1,398.0,Train,0,8.1,5.2,6.3,3.9,4.7,Première visite,Neutre
+T0884,30.0,Femme,Allemagne,Tetouan,bac,9780.0,0,170.0,66.9,Hôtel,4 étoiles,7,GoldenSands,831.0,4655.0,1568.0,1121.0,8852.0,32.2,206.0,Bus,0,9.2,8.8,6.8,6.0,9.0,Déjà venu 1-2 fois,Insatisfait
+T0112,42.0,homme,Pays-Bas,Rabat,Master,16170.0,0,182.0,75.2,Hôtel,5 étoiles,7,AtlasVoyages,1388.0,6344.0,2049.0,1979.0,11273.0,20.9,553.0,Bus,1,6.2,8.5,10.0,,6.1,Première visite,
+T0714,48.0,Homme,Allemagne,Casablanca,,14120.0,2,173.0,69.3,Riad,,6,NomadesDuSud,1283.0,5697.0,1411.0,2138.0,9880.0,22.7,726.0,Voiture de location,1,4.9,6.7,7.8,7.6,7.1,Première visite,Neutre
+T0640,60.0,Femme,Maroc (MRE),Tanger,Licence,,2,167.0,,Hôtel,5 étoiles,6,DirectEnLigne,1337.0,5220.0,1608.0,2104.0,10741.0,21.4,627.0,Train,1,8.6,8.1,7.6,8.8,8.8,Première visite,Très satisfait
+T0760,32.0,femme,Canada,Chefchaouen,Bac,7220.0,1,171.0,71.3,Riad,,4,RiadConnect,809.0,2514.0,772.0,613.0,4201.0,35.2,185.0,Bus,0,5.6,5.6,4.4,4.6,7.8,Déjà venu 1-2 fois,Satisfait
+T0796,73.0,homme,Royaume-Uni,Tanger,,7100.0,1,173.0,,Hôtel,2 étoiles,4,EuroMaroc,616.0,2131.0,898.0,,4801.0,27.0,,Voiture de location,0,8.2,3.0,6.8,8.5,4.4,Première visite,Très satisfait
+T0724,23.0,Femme,France,Agadir,Master,4090.0,0,159.0,57.6,Hôtel,2 étoiles,5,AgadirSun,509.0,1998.0,857.0,715.0,2728.0,16.8,336.0,Bus,0,7.2,5.7,6.1,6.2,5.9,Déjà venu 1-2 fois,Satisfait
+T0742,40.0,H,France,Rabat,Bac,4100.0,0,178.0,76.4,Hôtel,2 étoiles,4,EuroMaroc,483.0,1412.0,627.0,424.0,2763.0,27.8,515.0,Bus,0,7.1,6.0,7.7,7.6,5.7,Habitué (3+ visites),Satisfait
+T0527,39.0,homme,Royaume-Uni,Agadir,Licence,14610.0,0,171.0,63.8,Hôtel,5 étoiles,7,AgadirSun,875.0,5786.0,1808.0,2382.0,10896.0,30.8,294.0,Train,1,9.3,6.6,8.4,7.7,9.5,Première visite,Satisfait
+T0459,47.0,Homme ,Maroc (MRE),Tétouan,Bac,2500.0,0,180.0,,Famille/amis,,5,EuroMaroc,575.0,325.0,838.0,703.0,3103.0,22.9,672.0,Train,0,8.1,6.7,8.0,,6.8,Déjà venu 1-2 fois,Satisfait
+T0667,33.0,Femme ,Arabie Saoudite,Agadir,Bac,13910.0,0,158.0,61.0,Riad,,6,ZelligeTours,1123.0,5842.0,1605.0,1865.0,10710.0,27.2,587.0,Train,0,5.7,7.8,6.7,6.8,8.2,Première visite,Satisfait
+T0463,32.0,Femme,Maroc (MRE),Dakhla,Licence,8640.0,1,167.0,66.5,Hôtel,3 étoiles,7,AgadirSun,794.0,3869.0,1360.0,2127.0,7729.0,30.2,339.0,Voiture de location,1,8.4,8.9,6.8,8.9,6.4,Déjà venu 1-2 fois,Très satisfait
+T0614,53.0,F,Chine,Tanger,master,8870.0,4,167.0,72.7,Hôtel,2 étoiles,8,SaharaTours,742.0,4533.0,1604.0,1432.0,9674.0,30.2,366.0,Voiture de location,1,6.4,9.6,9.2,6.8,7.7,Première visite,Satisfait
+T0326,49.0,Homme,Royaume-Uni,Agadir,Bac,7580.0,0,171.0,,Location Airbnb,,7,ZelligeTours,663.0,3022.0,1519.0,1465.0,4097.0,23.6,715.0,Bus,0,7.7,5.4,6.5,5.4,7.5,Déjà venu 1-2 fois,Satisfait
+T0198,52.0,F,Belgique,Tanger,Master,7890.0,1,167.0,,Hôtel,3 étoiles,5,ParisMarrakech,958.0,2468.0,1092.0,760.0,5921.0,20.6,551.0,Voiture de location,1,6.7,4.3,7.1,7.5,8.4,Première visite,Neutre
+T0695,,H,Belgique,Marrakech,Licence,6540.0,0,175.0,64.6,Riad,,6,DirectEnLigne,655.0,3482.0,1222.0,1042.0,7935.0,19.0,428.0,Bus,0,6.3,4.8,5.8,5.8,7.2,Première visite,Satisfait
+T0069,18.0,Homme ,Belgique,fès,Doctorat,13060.0,1,184.0,69.7,Location Airbnb,,4,MedinaTrip,955.0,2416.0,1000.0,1069.0,6361.0,27.1,626.0,Bus,1,7.2,9.7,7.1,9.1,6.5,Première visite,Très satisfait
+T0937,57.0,Homme,Allemagne,Marrakech,Master,45450.0,2,173.0,,Hôtel,5 étoiles,4,EuroMaroc,2531.0,8832.0,2330.0,4145.0,19636.0,14.9,231.0,Voiture de location,1,6.8,5.5,9.4,6.4,4.3,Première visite,Insatisfait
+T0506,41.0,F,Belgique,Marrakech,Licence,14950.0,1,154.0,52.1,Hôtel,4 étoiles,4,AgadirSun,952.0,3532.0,1035.0,995.0,7112.0,29.3,479.0,Train,1,7.9,3.2,7.7,3.5,6.5,Déjà venu 1-2 fois,Satisfait
+T0844,,homme,Arabie Saoudite,Rabat,Licence,16300.0,0,170.0,60.0,Riad,,11,ParisMarrakech,1508.0,12106.0,3219.0,5609.0,22296.0,21.0,624.0,Bus,1,9.1,8.0,5.8,8.0,4.4,Première visite,Très satisfait
+T0855,42.0,Femme,France ,Marrakech,Doctorat,12160.0,1,154.0,,Hôtel,5 étoiles,5,GoldenSands,959.0,3558.0,1236.0,1243.0,9325.0,22.0,660.0,Bus,0,7.0,3.8,8.8,7.5,7.2,Déjà venu 1-2 fois,Très insatisfait
+T0418,31.0,homme,Italie,Dakhla,Licence,11400.0,0,181.0,73.6,Hôtel,3 étoiles,8,KasbahTravel,1073.0,5493.0,1933.0,2139.0,12361.0,37.0,59.0,Train,0,9.4,9.3,5.9,7.9,7.8,Déjà venu 1-2 fois,Satisfait
+T0805,,Femme,Pays-Bas,Fès,Licence,9680.0,0,161.0,,Riad,,6,IberiaMaghreb,845.0,4436.0,1220.0,1308.0,8510.0,27.7,603.0,Train,1,5.6,8.7,8.2,7.6,5.0,Déjà venu 1-2 fois,Satisfait
+T0410,31.0,Homme ,France ,Rabat,Bac,19540.0,0,169.0,63.9,Riad,,5,MedinaTrip,1225.0,6429.0,1575.0,2081.0,13242.0,30.4,454.0,Voiture de location,1,6.4,8.0,8.8,9.4,7.1,Première visite,Neutre
+T0188,52.0,F,France,Chefchaouen,bac,8710.0,1,157.0,,Hôtel,5 étoiles,6,CapSouss,892.0,3532.0,1257.0,1596.0,8556.0,18.5,397.0,Voiture de location,0,8.0,10.0,6.1,8.8,8.3,Première visite,Satisfait
+T0397,26.0,Femme ,Maroc (MRE),Meknès,Licence,7970.0,0,158.0,62.1,Famille/amis,,8,OasisEvasion,973.0,251.0,1573.0,1485.0,2596.0,25.5,632.0,Voiture de location,1,4.2,5.6,7.2,6.1,7.7,Première visite,Neutre
+T0822,27.0,Homme,Allemagne,Marrakech,Licence,8000.0,0,158.0,59.2,Hôtel,3 étoiles,6,NomadesDuSud,514.0,3151.0,1212.0,,5741.0,30.5,285.0,Bus,0,7.4,6.2,5.5,7.9,5.5,Première visite,Insatisfait
+T0903,46.0,Homme,France,Essaouira,Bac,5320.0,3,177.0,75.6,Camping,,3,ZelligeTours,455.0,56.0,649.0,314.0,341.0,24.9,656.0,Voiture de location,0,7.5,8.5,6.9,6.5,6.9,Première visite,Très insatisfait
+T0422,46.0,Femme,Etats-Unis,Marrakech,Bac,,3,165.0,,Hôtel,5 étoiles,4,AgadirSun,1310.0,4921.0,1401.0,2345.0,9819.0,19.2,476.0,Voiture de location,1,8.3,9.2,8.2,6.1,5.9,Première visite,Satisfait
+T0331,42.0,Femme ,Maroc (MRE),Marrakech,bac,9570.0,0,171.0,,Famille/amis,,4,ParisMarrakech,526.0,19.0,970.0,894.0,1671.0,10.7,,Bus,0,7.5,5.7,8.7,4.3,8.5,Première visite,Satisfait
+T0343,39.0,Homme,Chine,Chefchaouen,Licence,6800.0,1,170.0,,Hôtel,3 étoiles,6,AtlasVoyages,552.0,2815.0,1159.0,1220.0,3742.0,17.7,331.0,Bus,0,6.2,6.6,3.4,6.9,4.4,Première visite,Satisfait
+T0116,57.0,Femme,Maroc (MRE),Tanger,Licence,8000.0,0,166.0,64.2,Famille/amis,,9,Rif&Co,844.0,0.0,1735.0,1898.0,2709.0,24.8,692.0,Voiture de location,1,6.3,10.0,8.9,9.3,6.5,Première visite,Neutre
+T0564,48.0,Homme ,Allemagne,Chefchaouen,Master,11810.0,1,166.0,,Famille/amis,,7,SaharaTours,1347.0,443.0,1706.0,2484.0,5466.0,31.0,271.0,Train,1,5.9,6.2,7.3,8.8,7.1,Habitué (3+ visites),Très satisfait
+T0364,55.0,F,Allemagne,Marrakesh,Master,16160.0,2,162.0,69.9,Hôtel,5 étoiles,4,Rif&Co,1121.0,3523.0,1106.0,1077.0,7426.0,27.2,596.0,Train,1,10.0,5.5,6.1,5.2,9.0,Première visite,Satisfait
+T0314,31.0,femme,France ,Agadir,Master,5480.0,1,156.0,62.4,Hôtel,2 étoiles,6,DirectEnLigne,532.0,2619.0,1175.0,1156.0,5217.0,24.2,636.0,Bus,0,7.3,8.2,8.1,5.7,9.8,Habitué (3+ visites),Neutre
+T0489,18.0,Homme,Maroc (MRE),marrakech,MASTER,14550.0,0,180.0,,Hôtel,4 étoiles,12,BerbereAventure,1072.0,10122.0,3042.0,5051.0,17828.0,25.6,729.0,Bus,0,7.1,5.5,7.1,7.8,7.8,Déjà venu 1-2 fois,Insatisfait
+T0490,52.0,Femme,Canada,Agadir,Master,30310.0,3,162.0,,Hôtel,5 étoiles,5,GoldenSands,1876.0,7745.0,1861.0,4111.0,17604.0,29.1,475.0,Voiture de location,1,5.0,9.2,6.4,10.0,7.3,Habitué (3+ visites),Neutre
+T0441,45.0,Femme,Chine,Marrakech,Licence,11240.0,2,164.0,65.6,Hôtel,3 étoiles,8,IberiaMaghreb,1084.0,5480.0,1891.0,1792.0,11042.0,17.0,338.0,Voiture de location,1,6.7,9.3,8.1,5.2,7.0,Habitué (3+ visites),Très satisfait
+T0195,37.0,Homme,Espagne,Marrakesh,Master,12300.0,1,175.0,65.8,Hôtel,5 étoiles,6,ParisMarrakech,996.0,4330.0,1575.0,1367.0,8071.0,24.5,716.0,Train,0,7.1,4.9,7.3,6.9,7.1,Première visite,Satisfait
+T0914,41.0,Femme,Espagne,Agadir,licence,10350.0,0,169.0,64.3,Hôtel,3 étoiles,7,OasisEvasion,1129.0,4505.0,1627.0,2230.0,11597.0,19.7,487.0,Train,1,8.6,6.1,5.5,5.8,8.5,Première visite,Insatisfait
+T0906,45.0,Femme,Espagne,Casablanca,Licence,6240.0,0,165.0,70.7,Riad,,3,AtlantisMaroc,699.0,1575.0,633.0,655.0,4706.0,11.8,166.0,Train,0,7.0,3.4,6.4,4.6,7.2,Déjà venu 1-2 fois,Insatisfait
+T0927,42.0,homme,Chine,Tanger,Bac,10670.0,2,176.0,74.2,Famille/amis,,7,MedinaTrip,985.0,204.0,1492.0,1428.0,4642.0,12.4,148.0,Train,0,8.7,6.7,7.8,6.9,8.2,Déjà venu 1-2 fois,Neutre
+T0225,48.0,H,Italie,Agadir,Bac,8260.0,0,181.0,79.7,Famille/amis,,6,GoldenSands,500.0,62.0,1181.0,999.0,2185.0,30.3,441.0,Bus,0,7.3,7.8,8.2,6.8,6.0,Première visite,Très insatisfait
+T0751,41.0,Femme,Espagne,Casablanca,Master,20120.0,0,161.0,67.3,Hôtel,5 étoiles,5,DirectEnLigne,1449.0,5207.0,1549.0,3122.0,13567.0,28.0,479.0,Voiture de location,1,3.6,6.8,7.8,6.3,8.6,Première visite,
+T0052,26.0,Homme ,France,Tanger,Licence,,0,180.0,,Hôtel,5 étoiles,4,GoldenSands,1190.0,5169.0,1417.0,2430.0,10766.0,32.4,174.0,Voiture de location,1,8.0,6.0,6.3,8.0,7.0,Déjà venu 1-2 fois,Neutre
+T0949,43.0,Femme,Arabie Saoudite,Chefchaouen,Bac,,0,158.0,,Riad,,7,ZelligeTours,484.0,3711.0,1184.0,1494.0,5798.0,20.2,589.0,Bus,0,5.6,5.5,5.9,,8.1,Déjà venu 1-2 fois,Satisfait
+T0243,52.0,Homme,Espagne,Tanger,Master,8440.0,2,177.0,82.2,Hôtel ,3 étoiles,7,EuroMaroc,941.0,4007.0,1570.0,2152.0,11443.0,29.9,405.0,Voiture de location,0,6.0,5.3,7.1,10.0,5.6,Déjà venu 1-2 fois,Neutre
+T0076,37.0,Femme ,Royaume-Uni,Marrakech,doctorat,,3,166.0,,Riad,,4,MedinaTrip,1450.0,6023.0,1707.0,1577.0,10675.0,28.1,495.0,Voiture de location,1,9.1,5.5,7.6,6.7,7.4,Déjà venu 1-2 fois,Satisfait
+T0220,48.0,Homme,Allemagne,Tanger,Bac,7880.0,1,176.0,,Hôtel,2 étoiles,3,CapSouss,749.0,1546.0,544.0,629.0,3066.0,35.6,165.0,Train,0,6.6,8.2,9.2,7.5,4.6,Déjà venu 1-2 fois,Très satisfait
+T0223,28.0,M,Arabie Saoudite,Marrakesh,Master,,0,175.0,66.7,Riad,,1,NomadesDuSud,1389.0,1515.0,475.0,359.0,6875.0,35.0,180.0,Voiture de location,1,8.9,9.4,9.3,7.1,8.7,Première visite,Satisfait
+T0318,27.0,Femme,États-Unis,Marrakech,Doctorat,,0,166.0,61.8,Hôtel,5 étoiles,4,EuroMaroc,1251.0,5133.0,1518.0,2770.0,11103.0,17.7,418.0,Train,1,6.5,8.3,6.6,4.8,8.6,Première visite,Neutre
+T0576,42.0,Homme,USA,Casablanca,Bac,7150.0,2,175.0,78.6,Riad,,7,GoldenSands,576.0,4231.0,1227.0,1354.0,7007.0,30.3,,Bus,0,6.3,5.2,5.3,9.3,7.3,Habitué (3+ visites),Satisfait
+T0825,62.0,homme,Maroc (MRE),Agadir,Bac,5250.0,3,175.0,79.8,Famille/amis,,3,AgadirSun,474.0,109.0,564.0,,2396.0,22.5,724.0,Bus,0,5.5,9.4,8.6,7.9,5.9,Habitué (3+ visites),Satisfait
+T0360,55.0,Homme,France,Tanger,bac,9980.0,2,178.0,,Hôtel,3 étoiles,6,AtlantisMaroc,894.0,3755.0,1486.0,,7480.0,27.3,,Bus,1,5.0,6.4,4.4,8.8,8.8,Déjà venu 1-2 fois,Neutre
+T0320,39.0,Femme,FRANCE,Agadir,Bac,5130.0,1,167.0,67.1,Hôtel,3 étoiles,6,CapSouss,778.0,2406.0,1066.0,1025.0,8636.0,25.8,,Bus,0,7.0,9.9,7.5,6.5,6.9,Première visite,Satisfait
+T0807,46.0,Femme,Allemagne,Marrakech,Licence,,2,172.0,73.2,Hôtel,5 étoiles,4,MedinaTrip,1842.0,4958.0,1675.0,2799.0,13821.0,29.8,413.0,Train,1,8.8,7.1,7.5,9.9,6.0,Première visite,Satisfait
+T0370,38.0,Homme ,Maroc (MRE),Marrakech,,6290.0,0,180.0,,Famille/amis,,14,BerbereAventure,746.0,361.0,2554.0,2674.0,6696.0,22.1,,Bus,0,6.2,4.8,8.4,10.0,6.5,Déjà venu 1-2 fois,Insatisfait
+T0658,46.0,Homme,Espagne,Tanger,,25290.0,0,184.0,,Location Airbnb,,4,BerbereAventure,1674.0,4182.0,1461.0,3035.0,9015.0,28.5,482.0,Train,1,6.8,8.7,6.3,8.2,8.0,Habitué (3+ visites),Neutre
+T0171,28.0,Femme,Espagne,Tanger,Doctorat,,1,165.0,61.6,Hôtel,5 étoiles,5,Rif&Co,1800.0,7713.0,2070.0,2756.0,12399.0,14.9,187.0,Voiture de location,1,5.8,7.6,7.9,8.5,9.7,Première visite,Satisfait
+T0005,25.0,Homme,Italie,Fès,Bac,11920.0,0,171.0,66.0,Location Airbnb,,4,Rif&Co,873.0,2254.0,990.0,910.0,6106.0,29.0,399.0,Bus,1,5.6,7.0,9.1,7.9,7.8,Première visite,Insatisfait
+T0283,40.0,Homme,Maroc (MRE),Rabat,Bac,,0,173.0,,Famille/amis,,6,AtlasVoyages,634.0,86.0,675.0,721.0,829.0,17.0,336.0,Bus,0,5.3,6.6,4.5,6.3,4.6,Première visite,Neutre
+T0007,61.0,Femme,Allemagne,Fès,Licence,17050.0,1,160.0,,Hôtel,5 étoiles,6,KasbahTravel,1357.0,5792.0,1723.0,1820.0,9746.0,32.4,,Voiture de location,1,8.8,6.8,5.0,8.5,6.2,Déjà venu 1-2 fois,Satisfait
+T0747,61.0,Femme ,Italie,Essaouira,licence,25960.0,1,171.0,78.6,Hôtel,5 étoiles,6,ZelligeTours,1624.0,8163.0,2115.0,2120.0,15095.0,31.4,326.0,Voiture de location,1,8.1,8.1,7.2,6.9,9.5,Déjà venu 1-2 fois,Très satisfait
+T0129,49.0,F,France,Casablanca,Master,14480.0,2,154.0,64.6,Hôtel,2 étoiles,6,ParisMarrakech,1092.0,4918.0,1616.0,1848.0,11985.0,20.4,562.0,Voiture de location,0,4.7,5.0,7.7,6.2,4.4,Habitué (3+ visites),Neutre
+T0249,44.0,F,Pays-Bas,Casablanca,bac,12390.0,1,157.0,66.4,Hôtel,4 étoiles,8,NomadesDuSud,753.0,5874.0,1785.0,1555.0,10198.0,25.1,648.0,Bus,0,8.4,6.1,6.2,6.2,8.5,Première visite,Satisfait
+T0306,48.0,femme,France,Chefchaouen,Master,6360.0,2,162.0,,Hôtel,2 étoiles,5,EuroMaroc,732.0,2560.0,1036.0,856.0,4915.0,23.6,740.0,Train,0,8.2,9.2,3.6,7.0,5.0,Déjà venu 1-2 fois,Très satisfait
+T0449,36.0,Homme,Royaume-Uni,Casablanca,,8920.0,2,,71.4,Famille/amis,,4,ParisMarrakech,885.0,46.0,933.0,1103.0,4596.0,21.2,607.0,Bus,0,4.2,6.0,9.3,4.6,9.5,Déjà venu 1-2 fois,Très insatisfait
+T0016,39.0,H,Espagne,Marrakech,Bac,9710.0,0,167.0,64.8,Hôtel,3 étoiles,6,DirectEnLigne,1007.0,3741.0,1322.0,1471.0,12497.0,25.1,731.0,Voiture de location,0,9.1,6.7,9.1,5.6,7.4,Première visite,Satisfait
+T0514,32.0,Femme,Chine,Tanger,Master,5730.0,0,172.0,68.2,Location Airbnb,,7,AgadirSun,569.0,2150.0,1378.0,1357.0,2416.0,24.1,702.0,Bus,0,6.0,8.3,9.8,8.0,6.0,Première visite,Satisfait
+T0293,52.0,Homme,Maroc (MRE),Tanger,Bac,12080.0,1,167.0,58.9,Riad,,11,KasbahTravel,1001.0,9525.0,2611.0,2517.0,14733.0,30.2,339.0,Voiture de location,1,8.1,8.2,7.3,7.2,4.5,Première visite,Satisfait
+T0670,26.0,Femme,États-Unis,Agadir,Doctorat,15010.0,0,163.0,61.0,Hôtel,5 étoiles,8,Rif&Co,1176.0,6893.0,2121.0,1854.0,12196.0,35.5,103.0,Train,1,10.0,7.9,9.2,8.9,6.2,Première visite,Très satisfait
+T0496,64.0,F,Espagne,Casablanca,Licence,8050.0,0,166.0,76.8,Location Airbnb,,8,AtlantisMaroc,1152.0,3372.0,1627.0,2259.0,9624.0,22.2,647.0,Train,0,6.1,6.3,6.1,6.3,2.6,Première visite,Très insatisfait
+T0687,29.0,Homme,Italie,Chefchaouen,Licence,8660.0,0,164.0,,Hôtel,2 étoiles,7,BerbereAventure,837.0,3975.0,1549.0,1002.0,8272.0,18.9,498.0,Voiture de location,0,9.3,10.0,7.1,6.7,4.9,Déjà venu 1-2 fois,Satisfait
+T0094,41.0,homme,France,Tanger,Bac,16920.0,2,183.0,77.7,Location Airbnb,,7,ParisMarrakech,1021.0,5407.0,2095.0,3618.0,15335.0,27.2,671.0,Voiture de location,1,7.0,5.1,5.9,6.9,8.0,Première visite,Neutre
+T0319,32.0,Homme,USA,Essaouira,Licence,,0,183.0,71.2,Hôtel,5 étoiles,5,NomadesDuSud,1307.0,5655.0,1685.0,3028.0,15265.0,29.2,426.0,Train,1,6.9,9.6,4.6,7.0,9.8,Première visite,Satisfait
+T0304,32.0,Homme,Maroc (MRE),Casablanca,Doctorat,6040.0,2,181.0,78.8,Famille/amis,,3,ParisMarrakech,491.0,77.0,531.0,648.0,2298.0,27.4,573.0,Bus,0,8.5,5.4,7.9,7.6,4.0,Déjà venu 1-2 fois,Neutre
+T0499,39.0,Homme,France,Rabat,Licence,6380.0,1,173.0,75.8,Riad,,3,IberiaMaghreb,642.0,1742.0,459.0,746.0,3079.0,8.0,137.0,Bus,0,7.8,7.7,9.0,10.0,5.5,Première visite,Satisfait
+T0934,29.0,Femme,France,Marrakech,,7820.0,1,154.0,59.2,Hôtel,2 étoiles,7,DirectEnLigne,864.0,3862.0,1311.0,1323.0,8806.0,25.1,709.0,Bus,0,6.7,6.4,7.1,7.5,8.1,Première visite,Satisfait
+T0621,43.0,F,Espagne,Ouarzazate,Master,15620.0,1,180.0,77.5,Location Airbnb,,6,NomadesDuSud,1350.0,4166.0,1618.0,2711.0,11963.0,40.8,,Voiture de location,1,6.9,7.8,6.0,7.5,8.0,Première visite,Satisfait
+T0057,39.0,H,États-Unis,Agadir,Master,10880.0,3,168.0,65.8,Camping,,5,SaharaTours,915.0,678.0,1014.0,1168.0,5137.0,26.7,642.0,Voiture de location,1,9.2,8.4,7.4,8.5,8.6,Déjà venu 1-2 fois,Neutre
+T0384,40.0,F,États-Unis,Rabat,Licence,4650.0,1,153.0,,Riad,,8,SaharaTours,520.0,3714.0,1279.0,1130.0,6480.0,23.3,633.0,Voiture de location,0,8.0,4.8,8.8,7.6,8.7,Déjà venu 1-2 fois,Très insatisfait
+T0558,39.0,Femme,Espagne,Fès,Bac,9880.0,2,164.0,69.0,Hôtel,4 étoiles,8,AtlasVoyages,807.0,5073.0,1859.0,2841.0,9731.0,22.2,680.0,Voiture de location,1,9.5,7.9,6.2,5.8,8.2,Habitué (3+ visites),Très satisfait
+T0358,46.0,H,Italie,Tétouan,Licence,,1,163.0,66.5,Hôtel,5 étoiles,5,AtlasVoyages,1121.0,4593.0,1229.0,1858.0,9497.0,27.6,602.0,Voiture de location,1,8.1,6.4,6.7,8.3,6.2,Première visite,Satisfait
+T0623,42.0,Homme,Royaume-Uni,fès,Bac,9630.0,0,182.0,80.1,Hôtel,3 étoiles,7,KasbahTravel,829.0,4215.0,1425.0,2255.0,8557.0,17.4,387.0,Bus,0,9.3,7.5,4.8,3.8,9.0,Habitué (3+ visites),Très satisfait
+T0979,20.0,Homme,États-Unis,Fès,Licence,8690.0,0,166.0,54.0,Hôtel,2 étoiles,7,NomadesDuSud,811.0,4006.0,1521.0,2021.0,8183.0,13.5,200.0,Bus,0,7.9,4.5,6.0,7.2,8.6,Première visite,Satisfait
+T0035,51.0,femme,Allemagne,Casablanca,Licence,10690.0,1,169.0,,Riad,,5,GoldenSands,821.0,3941.0,1059.0,1380.0,9324.0,20.7,633.0,Bus,0,2.6,7.1,7.3,7.9,5.0,Première visite,Insatisfait
+T0560,49.0,H,France,marrakech,Bac,5960.0,0,176.0,72.4,Riad,,7,Rif&Co,734.0,3705.0,1227.0,875.0,7573.0,23.7,716.0,Bus,0,9.3,7.9,6.9,6.1,5.5,Première visite,Très satisfait
+T0171,28.0,Femme,Espagne,Tanger,Doctorat,,1,165.0,61.6,Hôtel,5 étoiles,5,Rif&Co,1800.0,7713.0,2070.0,2756.0,12399.0,14.9,187.0,Voiture de location,1,5.8,7.6,7.9,8.5,9.7,Première visite,Satisfait
+T1000,46.0,Homme,Pays-Bas,Marrakech,Bac,10070.0,1,177.0,,Famille/amis,,4,DirectEnLigne,525.0,113.0,945.0,684.0,-942.0,28.1,505.0,Bus,0,7.3,9.6,6.3,6.8,8.1,Première visite,Très satisfait
+T0886,38.0,Homme,Espagne,Ouarzazate,,8720.0,2,176.0,,Camping,,5,ParisMarrakech,878.0,509.0,848.0,,1461.0,29.1,,Bus,1,5.7,5.6,5.6,4.7,6.6,Déjà venu 1-2 fois,Insatisfait
+T0187,37.0,Femme,Canada,Tanger,MASTER,13480.0,0,166.0,64.4,Hôtel,2 étoiles,6,ZelligeTours,779.0,4921.0,1559.0,2642.0,9037.0,24.4,803.0,Train,0,6.1,7.6,9.1,9.7,5.8,Première visite,Satisfait
+T0011,26.0,F,Allemagne,Casablanca,Master,11510.0,1,160.0,56.4,Location Airbnb,,6,AtlasVoyages,751.0,3061.0,1511.0,1373.0,8882.0,32.4,190.0,Voiture de location,0,6.5,8.6,9.7,9.7,6.4,Déjà venu 1-2 fois,Neutre
+T0636,48.0,F,FRANCE,Marrakesh,Bac,9270.0,0,166.0,,Hôtel,2 étoiles,3,GoldenSands,683.0,1486.0,698.0,927.0,2794.0,27.8,580.0,Voiture de location,0,6.8,5.9,7.5,5.1,8.1,Première visite,Satisfait
+T0794,18.0,Femme,Maroc (MRE),Agadir,Master,8130.0,0,157.0,48.9,Famille/amis,,9,BerbereAventure,643.0,134.0,2047.0,2522.0,2876.0,28.5,450.0,Bus,0,6.3,4.0,5.5,5.5,6.1,Première visite,Très insatisfait
+T0989,41.0,Homme,Espagne,Casablanca,Bac,5760.0,2,185.0,80.9,Hôtel,3 étoiles,3,SaharaTours,594.0,1341.0,627.0,493.0,-155.0,28.7,,Bus,0,6.7,3.5,8.6,7.2,8.3,Première visite,Satisfait
+T0190,59.0,Homme,Arabie Saoudite,Tanger,Licence,13430.0,2,162.0,,Riad,,7,NomadesDuSud,912.0,6592.0,1807.0,1768.0,13150.0,24.3,688.0,Voiture de location,1,5.7,7.2,5.3,7.9,7.2,Première visite,Neutre
+T0117,31.0,Femme,Royaume-Uni,Marrakech,Bac,4620.0,1,154.0,56.4,Hôtel,2 étoiles,9,ZelligeTours,729.0,3470.0,1581.0,1820.0,7183.0,26.1,661.0,Bus,0,5.3,6.1,5.3,8.3,8.7,Première visite,Neutre
+T0708,67.0,Homme,France,Tétouan,Master,10480.0,5,172.0,71.6,Hôtel,4 étoiles,6,IberiaMaghreb,968.0,3950.0,1206.0,2040.0,10446.0,21.6,,Train,0,7.2,5.5,7.1,9.3,10.0,Habitué (3+ visites),Satisfait
+T0534,33.0,Femme,Espagne,Tetouan,Licence,11370.0,0,165.0,66.1,Location Airbnb,,8,RiadConnect,921.0,4460.0,1917.0,2034.0,10560.0,23.3,719.0,Train,1,4.1,7.6,5.3,8.1,6.5,Première visite,Insatisfait
+T0922,47.0,M,Italie,Chefchaouen,Master,,1,168.0,72.0,Hôtel,4 étoiles,4,MedinaTrip,1079.0,4022.0,1309.0,1364.0,7697.0,25.9,646.0,Voiture de location,1,8.1,7.1,7.4,7.5,8.1,Première visite,Satisfait
+T0049,57.0,Homme,Maroc (MRE),Marrakech,bac,7230.0,3,172.0,,Famille/amis,,17,BerbereAventure,767.0,642.0,3086.0,4557.0,10724.0,26.4,602.0,Voiture de location,0,8.2,7.2,8.5,6.0,3.6,Habitué (3+ visites),Satisfait
+T0905,37.0,Homme,Canada,marrakech,LICENCE,28910.0,1,158.0,58.8,Hôtel,5 étoiles,4,AgadirSun,1704.0,5818.0,1784.0,2677.0,13921.0,29.9,432.0,Voiture de location,1,8.5,5.5,8.4,,8.4,Habitué (3+ visites),Satisfait
+T0126,23.0,Homme,Allemagne,Marrakech,Doctorat,9450.0,0,170.0,58.9,Location Airbnb,,4,BerbereAventure,822.0,1859.0,936.0,664.0,2931.0,33.7,196.0,Train,0,10.0,6.1,7.2,9.4,5.7,Première visite,Satisfait
+T0047,39.0,homme,Pays-Bas,Casablanca,Licence,6580.0,4,168.0,70.0,Hôtel,2 étoiles,6,SaharaTours,785.0,2851.0,992.0,1113.0,7167.0,16.7,315.0,Train,1,5.6,5.7,8.8,7.7,6.7,Habitué (3+ visites),Neutre
+T0257,48.0,Femme,Espagne,Casablanca,Licence,15330.0,3,159.0,62.1,Riad,,4,NomadesDuSud,1090.0,4156.0,1049.0,1818.0,8374.0,23.7,,Voiture de location,0,6.1,3.3,5.4,6.8,6.3,Déjà venu 1-2 fois,Neutre
+T0595,38.0,Femme ,Allemagne,Rabat,Licence,,0,173.0,67.4,Riad,,8,NomadesDuSud,998.0,6842.0,1978.0,3207.0,12172.0,21.0,610.0,Voiture de location,1,10.0,8.9,7.8,8.1,6.7,Première visite,Satisfait
+T0740,19.0,Homme,france,Marrakech,Bac,6230.0,0,,57.7,Hôtel,2 étoiles,5,ZelligeTours,539.0,2596.0,1074.0,,2055.0,22.1,683.0,Bus,0,3.6,6.7,6.1,5.5,5.7,Première visite,Neutre
+T0688,68.0,Homme,Belgique,Agadir,Bac,11930.0,2,173.0,,Camping,,3,MedinaTrip,1077.0,467.0,787.0,1186.0,3644.0,29.4,453.0,Train,1,9.7,8.9,8.7,,7.0,Habitué (3+ visites),Satisfait
+T0017,30.0,H,Espagne,Agadir,bac,5700.0,1,173.0,63.0,Hôtel,2 étoiles,4,DirectEnLigne,329.0,1652.0,776.0,528.0,4334.0,28.1,487.0,Bus,0,10.0,5.5,6.6,5.9,7.0,Habitué (3+ visites),Très insatisfait
+T0546,36.0,Homme ,Allemagne,Ouarzazate,Bac,6780.0,1,177.0,,Riad,,13,EuroMaroc,621.0,7595.0,2378.0,3060.0,10413.0,25.9,644.0,Bus,0,8.0,4.3,5.1,7.6,9.6,Première visite,Très insatisfait
+T0406,48.0,Homme,Canada,Rabat,Master,24300.0,1,184.0,68.6,Hôtel,5 étoiles,7,ZelligeTours,1702.0,9015.0,2612.0,4115.0,17587.0,32.4,275.0,Train,1,8.5,7.5,9.8,9.5,5.7,Déjà venu 1-2 fois,Très satisfait
+T0615,45.0,Homme,France,Chefchaouen,Master,15800.0,1,165.0,71.7,Hôtel,4 étoiles,5,Rif&Co,755.0,4460.0,1510.0,2167.0,9801.0,14.2,161.0,Train,1,8.7,8.9,5.0,9.3,4.7,Habitué (3+ visites),Très satisfait
+T0048,51.0,Femme,france,Agadir,Licence,6010.0,2,153.0,,Camping,,4,ParisMarrakech,488.0,385.0,853.0,647.0,4609.0,32.6,268.0,Voiture de location,0,7.9,8.6,8.1,8.7,8.0,Habitué (3+ visites),Très satisfait
+T0158,28.0,Femme,Chine,Rabat,Doctorat,14420.0,0,168.0,63.3,Location Airbnb,,3,DirectEnLigne,933.0,1839.0,736.0,802.0,3986.0,27.6,573.0,Bus,0,7.2,7.7,7.5,7.6,8.1,Première visite,Très satisfait
+T0682,50.0,Homme,Canada,Agadir,Bac,13210.0,3,173.0,,Hôtel ,5 étoiles,4,KasbahTravel,948.0,3238.0,1219.0,1674.0,9276.0,21.6,668.0,Train,0,7.5,8.6,8.9,6.5,4.8,Première visite,Neutre
+T0592,57.0,Femme,France,Casablanca,bac,10280.0,4,170.0,,Hôtel,3 étoiles,15,Rif&Co,1259.0,9731.0,3444.0,5360.0,19165.0,30.6,369.0,Voiture de location,1,6.7,8.5,8.1,,7.9,Habitué (3+ visites),Très satisfait
+T0704,18.0,Femme,Maroc (MRE),Marrakesh,,3020.0,0,162.0,65.6,Riad,,7,DirectEnLigne,627.0,2458.0,1019.0,1001.0,4739.0,29.1,453.0,Bus,0,8.5,7.4,7.0,5.8,5.6,Habitué (3+ visites),Satisfait
+T0542,48.0,femme,Royaume-Uni,Tanger,Master,21600.0,0,162.0,59.2,Riad,,9,AgadirSun,1461.0,12459.0,2917.0,5808.0,19276.0,21.3,678.0,Train,1,5.3,6.6,6.5,5.3,7.9,Première visite,Neutre
+T0383,66.0,Femme,Canada,Marrakech,bac,9480.0,4,165.0,71.3,Hôtel ,3 étoiles,4,AtlantisMaroc,601.0,2559.0,775.0,1188.0,6175.0,34.5,266.0,Voiture de location,1,7.3,6.8,5.4,4.6,7.1,Première visite,Neutre
+T0219,53.0,Femme,Belgique,Tanger,Master,7940.0,2,151.0,61.1,Hôtel ,3 étoiles,7,SaharaTours,652.0,3988.0,1458.0,1085.0,9040.0,21.4,687.0,Train,0,4.8,5.3,4.9,6.2,4.6,Habitué (3+ visites),Insatisfait
+T0852,46.0,F,Maroc (MRE),Rabat,bac,2500.0,1,165.0,,Famille/amis,,10,KasbahTravel,350.0,61.0,1370.0,1021.0,4262.0,28.4,531.0,Bus,0,7.0,7.2,7.3,7.0,6.4,Première visite,Très insatisfait
+T0797,40.0,Femme,Royaume-Uni,Marrakech,Master,10000.0,0,164.0,61.0,Hôtel,4 étoiles,6,DirectEnLigne,693.0,3802.0,1307.0,1306.0,8110.0,27.7,611.0,Voiture de location,0,7.3,6.0,5.2,7.8,8.9,Première visite,Satisfait
+T0091,32.0,M,Chine,Casablanca,,8890.0,1,169.0,66.5,Camping,,6,RiadConnect,1112.0,750.0,1146.0,1051.0,1965.0,30.6,311.0,Train,1,5.0,5.7,6.9,5.9,9.8,Première visite,Satisfait
+T0591,54.0,Femme,France,Fès,Licence,8870.0,2,155.0,,Camping,,9,AtlasVoyages,1064.0,809.0,1950.0,2805.0,5198.0,24.0,676.0,Voiture de location,0,4.7,6.2,6.2,8.1,7.4,Habitué (3+ visites),Satisfait
+T0819,0.0,H,Royaume-Uni,Tanger,Doctorat,15460.0,1,176.0,69.8,Riad,,8,AtlasVoyages,1263.0,8719.0,2175.0,2943.0,14107.0,28.6,482.0,Voiture de location,1,5.1,4.7,7.6,10.0,6.6,Première visite,Neutre
+T0055,53.0,Homme,Allemagne,Essaouira,Master,,1,176.0,,Hôtel,5 étoiles,9,SaharaTours,1044.0,6543.0,2188.0,1837.0,15164.0,22.0,619.0,Train,1,3.1,6.5,6.5,8.4,5.1,Déjà venu 1-2 fois,Insatisfait
+T0681,24.0,M,Belgique,Fès,bac,5710.0,0,175.0,68.8,Hôtel,2 étoiles,6,BerbereAventure,481.0,2725.0,970.0,938.0,5136.0,22.9,737.0,Bus,0,8.6,5.3,7.2,7.1,7.6,Déjà venu 1-2 fois,Satisfait
+T0458,40.0,M,Italie,Agadir,Bac,5650.0,1,166.0,58.7,Location Airbnb,,8,BerbereAventure,761.0,2568.0,1457.0,1624.0,3865.0,28.1,,Bus,0,5.5,8.3,6.7,6.9,7.7,Première visite,Neutre
+T0904,55.0,Femme,France,Casablanca,Licence,15310.0,5,165.0,73.8,Location Airbnb,,4,AgadirSun,1097.0,2747.0,1065.0,955.0,6178.0,19.4,505.0,Voiture de location,1,5.7,5.6,3.9,6.4,5.3,Première visite,Très insatisfait
+T0128,52.0,Femme,Italie,Chefchaouen,,10800.0,1,173.0,,Riad,,6,EuroMaroc,752.0,4667.0,1296.0,2209.0,8373.0,34.8,162.0,Train,0,8.8,7.6,6.9,6.1,9.0,Première visite,Satisfait
+T0110,51.0,Femme,États-Unis,Fès,Bac,5270.0,2,176.0,78.0,Riad,,6,DirectEnLigne,569.0,2871.0,1150.0,,8684.0,14.8,220.0,Train,0,9.9,6.9,9.6,8.6,6.6,Habitué (3+ visites),Satisfait
+T0485,18.0,H,Belgique,Fès,Bac,6350.0,0,173.0,64.3,Hôtel,2 étoiles,7,GoldenSands,855.0,3207.0,1336.0,1259.0,4487.0,24.3,731.0,Bus,0,7.0,10.0,7.2,7.3,9.7,Première visite,Satisfait
+T0044,42.0,Homme,États-Unis,Ouarzazate,Master,,0,171.0,63.7,Hôtel,5 étoiles,1,NomadesDuSud,1167.0,1342.0,341.0,640.0,4029.0,32.9,262.0,Voiture de location,1,8.8,6.5,8.7,6.7,8.7,Première visite,Neutre
+T0423,50.0,F,France,Essaouira,Master,18010.0,2,163.0,66.8,Riad,,4,NomadesDuSud,1273.0,4876.0,1109.0,1274.0,9908.0,26.4,610.0,Voiture de location,1,9.6,6.7,8.1,8.5,6.7,Habitué (3+ visites),Très satisfait
+T0659,29.0,Homme,Canada,Dakhla,Licence,8620.0,0,176.0,60.4,Camping,,6,AtlasVoyages,611.0,600.0,1363.0,1861.0,2131.0,19.8,470.0,Bus,0,6.5,8.3,4.9,5.3,5.7,Déjà venu 1-2 fois,Satisfait
+T0892,42.0,M,Allemagne,Agadir,BAC,8270.0,0,172.0,62.9,Location Airbnb,,8,AtlantisMaroc,882.0,3513.0,1593.0,2290.0,8211.0,19.0,493.0,Bus,0,9.4,7.9,7.3,6.2,8.9,Première visite,Neutre
+T0948,43.0,F,Maroc (MRE),Rabat,Bac,4880.0,1,184.0,77.4,Famille/amis,,13,OasisEvasion,792.0,163.0,2251.0,2669.0,6319.0,25.9,603.0,Train,0,7.7,10.0,9.1,8.1,8.4,Première visite,Neutre
+T0665,48.0,F,France,fès,Doctorat,27160.0,4,169.0,,Hôtel,5 étoiles,6,AtlantisMaroc,1670.0,8272.0,2462.0,3434.0,16459.0,25.4,,Voiture de location,1,7.3,5.3,7.3,9.1,6.6,Première visite,Insatisfait
+T0729,55.0,Femme,FRANCE,Fès,Bac,12450.0,3,164.0,70.4,Hôtel,3 étoiles,5,KasbahTravel,974.0,3844.0,1122.0,1004.0,10802.0,28.7,458.0,Train,1,8.8,8.2,7.8,9.6,7.1,Première visite,Très satisfait
+T0857,29.0,Homme,Etats-Unis,Marrakech,Licence,7910.0,0,185.0,79.0,Hôtel,5 étoiles,2,Rif&Co,549.0,1018.0,488.0,514.0,2229.0,20.6,549.0,Bus,0,7.6,5.7,6.3,4.5,7.6,Habitué (3+ visites),Neutre
+T0146,36.0,Femme,Belgique,Meknès,Master,,0,158.0,55.2,Riad,,7,EuroMaroc,997.0,3968.0,1497.0,1408.0,12049.0,26.8,,Bus,0,7.5,4.8,8.6,10.0,7.1,Habitué (3+ visites),Satisfait
+T0940,32.0,F,Espagne,Marrakesh,Bac,8660.0,0,167.0,67.6,Hôtel,2 étoiles,5,KasbahTravel,985.0,2908.0,954.0,1244.0,8299.0,28.4,410.0,Bus,0,7.6,6.6,4.8,7.1,9.5,Première visite,Satisfait
+T0969,61.0,Homme,Pays-Bas,Fès,Master,14400.0,1,173.0,72.9,Hôtel,5 étoiles,3,IberiaMaghreb,1050.0,2414.0,833.0,1427.0,6687.0,23.7,721.0,Bus,1,8.1,6.9,6.0,5.0,9.6,Première visite,Satisfait
+T0817,32.0,F,France,Meknès,Master,7000.0,1,169.0,72.5,Hôtel,4 étoiles,5,KasbahTravel,600.0,2561.0,1068.0,889.0,5504.0,22.3,656.0,Train,0,9.0,8.8,6.7,7.1,6.5,Première visite,Neutre
+T0899,28.0,Homme,France,Casablanca,Licence,9220.0,2,186.0,72.2,Hôtel,4 étoiles,6,AgadirSun,831.0,3741.0,1391.0,1859.0,9051.0,23.1,755.0,Voiture de location,0,6.5,7.3,6.3,7.3,6.7,Déjà venu 1-2 fois,Satisfait
+T0290,37.0,Homme,France,Tétouan,Licence,12750.0,0,181.0,71.9,Riad,,6,CapSouss,1037.0,5634.0,1443.0,1137.0,9288.0,19.8,542.0,Train,1,7.0,3.0,6.5,7.3,8.3,Première visite,Satisfait
+T0680,31.0,Homme,Espagne,Agadir,Master,7380.0,0,177.0,68.2,Famille/amis,,6,AtlantisMaroc,735.0,289.0,1190.0,1222.0,4157.0,18.7,413.0,Bus,0,8.1,4.3,8.7,5.8,5.4,Première visite,Insatisfait
+T0316,23.0,M,France,Marrakech,LICENCE,11580.0,1,170.0,,Hôtel,5 étoiles,2,NomadesDuSud,616.0,1459.0,567.0,684.0,4548.0,26.2,641.0,Bus,1,10.0,5.9,6.8,4.9,5.3,Première visite,Très satisfait
+T0589,29.0,Homme,États-Unis,Dakhla,Bac,13710.0,3,178.0,60.9,Location Airbnb,,6,BerbereAventure,812.0,3814.0,1415.0,2227.0,8651.0,27.4,532.0,Train,0,6.4,10.0,5.6,8.6,5.0,Première visite,Satisfait
+T0469,34.0,Homme,Maroc (MRE),Casablanca,licence,6420.0,0,186.0,76.1,Location Airbnb,,10,AtlantisMaroc,564.0,4071.0,1797.0,2463.0,10219.0,15.9,242.0,Bus,0,4.5,5.6,8.3,,5.1,Première visite,Neutre
+T0099,31.0,Femme,Espagne,Fès,Master,8770.0,0,163.0,56.3,Hôtel,3 étoiles,5,ParisMarrakech,631.0,3198.0,1092.0,1071.0,4516.0,28.1,557.0,Bus,0,7.2,6.6,7.3,6.7,6.9,Première visite,Satisfait
+T0227,53.0,Femme,Etats-Unis,Fès,Licence,24270.0,4,165.0,62.7,Hôtel,5 étoiles,2,RiadConnect,1521.0,2619.0,857.0,910.0,9148.0,16.1,,Voiture de location,1,8.7,6.2,9.3,7.3,6.3,Déjà venu 1-2 fois,Très satisfait
+T0451,43.0,Homme,Espagne,Casablanca,Licence,19230.0,2,183.0,,Hôtel,3 étoiles,2,OasisEvasion,1391.0,2060.0,613.0,1026.0,6104.0,26.2,599.0,Voiture de location,1,4.4,8.3,7.2,3.9,8.2,Première visite,Très insatisfait
+T0382,32.0,femme,Royaume-Uni,Agadir,Licence,8450.0,0,160.0,60.5,Famille/amis,,4,BerbereAventure,717.0,43.0,645.0,1254.0,3831.0,27.1,,Bus,0,8.5,7.5,6.8,9.4,10.0,Habitué (3+ visites),Très satisfait
+T0784,18.0,Homme,Maroc (MRE),Tétouan,Licence,,0,170.0,62.4,Location Airbnb,,15,ZelligeTours,833.0,5215.0,2682.0,2346.0,11981.0,25.9,655.0,Bus,0,6.4,6.4,8.2,5.9,6.3,Première visite,Neutre
+T0462,50.0,H,Royaume-Uni,Ouarzazate,Licence,,1,167.0,70.4,Location Airbnb,,4,NomadesDuSud,1541.0,4116.0,1480.0,1889.0,11786.0,23.4,739.0,Voiture de location,1,9.0,8.1,8.2,7.5,8.5,Habitué (3+ visites),Très satisfait
+T0916,33.0,F,Italie,Agadir,Doctorat,23260.0,0,164.0,59.8,Riad,,5,DirectEnLigne,1635.0,7113.0,1698.0,1801.0,14266.0,34.7,91.0,Train,1,10.0,7.5,5.5,6.9,5.7,Déjà venu 1-2 fois,Satisfait
+T0278,57.0,Homme,Royaume-Uni,Casablanca,Licence,22460.0,1,161.0,,Hôtel,5 étoiles,3,MedinaTrip,1374.0,3560.0,988.0,1101.0,9072.0,26.8,593.0,Voiture de location,1,8.8,9.2,6.3,6.0,6.7,Première visite,Très satisfait
+T0322,25.0,Femme,Espagne,Marrakech,Licence,8470.0,1,174.0,69.7,Riad,,2,Rif&Co,438.0,1420.0,539.0,483.0,4907.0,20.5,521.0,Bus,0,6.4,8.2,8.7,7.1,5.2,Déjà venu 1-2 fois,Insatisfait
+T0594,31.0,Homme,Espagne,Rabat,Licence,13480.0,1,177.0,72.2,Hôtel,4 étoiles,4,Rif&Co,1042.0,3179.0,1020.0,1406.0,7883.0,17.6,,Bus,0,8.7,8.1,9.3,7.0,9.8,Première visite,Satisfait
+T0731,51.0,H,Italie,Ouarzazate,Licence,6180.0,2,163.0,,Riad,,9,BerbereAventure,590.0,4716.0,1460.0,1910.0,7843.0,25.5,704.0,Train,0,4.5,9.5,7.0,6.7,7.6,Déjà venu 1-2 fois,Satisfait
+T0484,50.0,femme,France,Casablanca,Master,10660.0,1,156.0,63.8,Hôtel ,4 étoiles,6,MedinaTrip,927.0,4065.0,1512.0,1009.0,6509.0,24.2,710.0,Train,1,7.8,5.2,8.9,8.7,6.1,Première visite,
+T0443,52.0,Femme,Chine,Casablanca,licence,9330.0,0,169.0,68.7,Hôtel,4 étoiles,3,CapSouss,738.0,1740.0,814.0,506.0,4414.0,20.0,461.0,Train,1,7.1,6.6,7.5,3.0,7.0,Déjà venu 1-2 fois,Très insatisfait
+T0504,47.0,Homme,Espagne,Marrakech,Master,8260.0,1,177.0,80.8,Location Airbnb,,8,RiadConnect,853.0,3459.0,1554.0,1607.0,7918.0,10.2,,Bus,0,8.8,6.4,8.3,6.9,4.0,Première visite,Satisfait
+T0583,33.0,F,Chine,marrakech,Master,18640.0,0,,,Hôtel,5 étoiles,4,RiadConnect,1390.0,3935.0,1344.0,1797.0,8167.0,22.4,695.0,Train,1,10.0,4.7,8.0,6.0,7.6,Déjà venu 1-2 fois,Satisfait
+T0662,40.0,Homme,France,Marrakech,Licence,8670.0,1,175.0,68.8,Camping,,8,GoldenSands,804.0,907.0,1729.0,1635.0,4951.0,26.6,604.0,Bus,0,8.3,6.2,8.6,8.2,6.5,Première visite,Insatisfait
+T0786,45.0,Homme,Maroc (MRE),Dakhla,Bac,5580.0,0,160.0,57.9,Location Airbnb,,9,BerbereAventure,697.0,3078.0,1655.0,1055.0,7645.0,21.3,668.0,Bus,0,8.6,6.3,7.9,8.9,5.3,Habitué (3+ visites),Neutre
+T0577,50.0,Homme,Maroc (MRE),Chefchaouen,Licence,11650.0,0,171.0,,Famille/amis,,11,OasisEvasion,960.0,376.0,2672.0,4280.0,6348.0,13.6,,Train,1,5.8,9.4,3.1,5.4,8.3,Première visite,Insatisfait
+T0649,34.0,homme,FRANCE,Meknès,Licence,,1,164.0,,Hôtel,3 étoiles,11,EuroMaroc,802.0,7398.0,2785.0,3339.0,15410.0,25.2,644.0,Train,0,7.5,8.9,5.2,7.7,6.9,Habitué (3+ visites),Très satisfait
+T0920,36.0,Femme,Canada,Dakhla,Master,12160.0,1,172.0,,Hôtel,4 étoiles,5,EuroMaroc,787.0,3576.0,1167.0,,5767.0,18.9,477.0,Voiture de location,1,3.9,5.2,7.1,6.6,7.0,Première visite,Très insatisfait
+T0664,18.0,Femme,Maroc (MRE),Casablanca,,7020.0,0,172.0,63.1,Famille/amis,,7,IberiaMaghreb,699.0,39.0,1368.0,1031.0,5302.0,22.7,690.0,Bus,0,9.0,8.4,6.8,7.0,8.2,Première visite,Satisfait
+T0605,49.0,Homme,France,Fès,Licence,13860.0,0,175.0,,Hôtel,5 étoiles,7,Rif&Co,1285.0,5517.0,1710.0,3191.0,13244.0,29.1,406.0,Train,1,10.0,6.1,5.9,8.8,5.2,Première visite,Très insatisfait
+T0189,23.0,Homme,Espagne,Marrakech,Doctorat,5920.0,1,157.0,55.4,Location Airbnb,,6,ParisMarrakech,606.0,2243.0,1027.0,668.0,4334.0,19.1,484.0,Bus,0,6.8,7.0,8.1,8.0,6.9,Première visite,Très insatisfait
+T0808,31.0,homme,Espagne,Agadir,Bac,4900.0,1,181.0,71.8,Riad,,6,BerbereAventure,660.0,2780.0,1109.0,990.0,8338.0,11.1,72.0,Bus,0,6.4,7.5,7.2,9.1,6.2,Déjà venu 1-2 fois,Neutre
+T0491,40.0,H,Royaume-Uni,Agadir,Master,9750.0,2,166.0,62.2,Riad,,8,SaharaTours,832.0,5972.0,1760.0,2283.0,12326.0,18.6,412.0,Bus,0,7.7,7.1,4.9,8.0,7.9,Déjà venu 1-2 fois,Insatisfait
+T0910,41.0,Homme,Italie,Tétouan,Bac,11270.0,1,175.0,650.0,Hôtel,4 étoiles,5,KasbahTravel,914.0,3515.0,1242.0,1707.0,7545.0,24.2,,Voiture de location,1,10.0,6.5,4.3,5.4,6.5,Première visite,Neutre
+T0123,41.0,Homme,Italie,Marrakech,Bac,7870.0,1,167.0,61.2,Famille/amis,,6,DirectEnLigne,703.0,55.0,1293.0,1690.0,4220.0,26.8,558.0,Bus,0,6.5,4.7,7.8,5.2,7.7,Première visite,Très satisfait
+T0010,55.0,Femme,Espagne,Essaouira,Master,10250.0,1,160.0,,Hôtel,4 étoiles,13,ZelligeTours,1227.0,8443.0,3089.0,4660.0,18388.0,27.4,582.0,Bus,0,8.7,10.0,8.1,,8.1,Habitué (3+ visites),Très satisfait
+T0719,34.0,Homme,Arabie Saoudite,Fès,LICENCE,13400.0,1,180.0,77.4,Hôtel,4 étoiles,4,MedinaTrip,941.0,3187.0,1013.0,1490.0,5913.0,28.8,472.0,Train,0,9.0,4.0,7.5,8.4,4.8,Première visite,Neutre
+T0165,50.0,Femme,Allemagne,Agadir,licence,14350.0,0,154.0,53.2,Famille/amis,,4,AgadirSun,1052.0,117.0,951.0,1554.0,7814.0,20.5,548.0,Bus,1,6.0,8.6,9.0,6.0,8.0,Première visite,Satisfait
+T0102,37.0,Femme,Belgique,Rabat,Master,19820.0,1,168.0,74.9,Hôtel,5 étoiles,11,KasbahTravel,1729.0,11628.0,3538.0,3034.0,20061.0,25.3,626.0,Voiture de location,1,5.8,5.3,8.8,6.4,8.4,Habitué (3+ visites),Satisfait
+T0699,39.0,Homme,France,marrakech,Licence,,3,182.0,82.0,Riad,,4,Rif&Co,553.0,2452.0,609.0,640.0,5743.0,25.0,,Bus,0,8.4,7.2,8.0,5.9,7.4,Déjà venu 1-2 fois,Neutre
+T0352,57.0,Homme,Allemagne,Agadir,Master,23950.0,0,175.0,,Location Airbnb,,9,ZelligeTours,1704.0,9017.0,3383.0,5040.0,20786.0,20.5,,Voiture de location,1,6.1,9.6,6.1,8.2,4.4,Déjà venu 1-2 fois,
+T0374,40.0,Femme ,france,Casablanca,Master,,0,157.0,55.0,Hôtel,5 étoiles,6,DirectEnLigne,1126.0,5805.0,1961.0,2314.0,13170.0,30.8,296.0,Voiture de location,1,8.0,7.9,6.6,4.4,6.7,Habitué (3+ visites),Neutre
+T0572,,F,Allemagne,Rabat,Doctorat,,2,159.0,62.8,Hôtel,5 étoiles,5,GoldenSands,1199.0,4884.0,1406.0,1454.0,10134.0,20.2,561.0,Train,1,6.6,7.0,4.0,6.3,7.6,Première visite,Neutre
+T0561,46.0,Femme,Maroc (MRE),Dakhla,Bac,5290.0,0,157.0,61.7,Hôtel,2 étoiles,11,RiadConnect,604.0,4615.0,1615.0,1542.0,8041.0,38.9,70.0,Voiture de location,0,8.5,7.9,5.2,9.2,4.8,Déjà venu 1-2 fois,Satisfait
+T0935,31.0,Femme,Allemagne,marrakech,master,11980.0,0,163.0,62.4,Location Airbnb,,4,AtlantisMaroc,698.0,2253.0,1088.0,1021.0,6464.0,26.4,,Train,1,6.8,6.1,7.1,7.0,6.9,Première visite,Insatisfait
+T0385,45.0,Femme ,France,Marrakech,Licence,26550.0,1,169.0,78.6,Hôtel,5 étoiles,4,DirectEnLigne,1626.0,5479.0,1579.0,2876.0,9035.0,29.1,451.0,Voiture de location,1,10.0,8.6,6.9,7.1,6.5,Première visite,Neutre
+T0240,36.0,Femme,Allemagne,Agadir,Licence,17660.0,2,169.0,66.8,Riad,,5,EuroMaroc,773.0,6011.0,1376.0,1979.0,11326.0,16.2,204.0,Voiture de location,0,5.9,10.0,8.3,10.0,9.4,Déjà venu 1-2 fois,Satisfait
+T0943,48.0,Homme,Arabie Saoudite,marrakech,Master,,1,178.0,,Hôtel,5 étoiles,8,IberiaMaghreb,1112.0,7301.0,1947.0,1980.0,11351.0,28.0,549.0,Train,1,8.3,8.4,9.0,7.0,9.9,Première visite,Satisfait
+T0077,62.0,homme,Royaume-Uni,Marrakech,Licence,11160.0,3,170.0,,Famille/amis,,7,OasisEvasion,1018.0,278.0,1565.0,2389.0,6940.0,30.2,350.0,Train,1,7.3,5.5,7.0,4.6,7.7,Habitué (3+ visites),Insatisfait
+T0224,41.0,H,Etats-Unis,Tanger,Licence,25260.0,0,167.0,,Riad,,6,SaharaTours,1248.0,9401.0,2286.0,2361.0,17319.0,23.9,682.0,Voiture de location,1,7.5,10.0,8.9,5.6,7.3,Première visite,Très satisfait
+T0967,31.0,Femme,Allemagne,Marrakesh,Master,18050.0,0,158.0,59.3,Hôtel,5 étoiles,6,AtlasVoyages,1275.0,5865.0,1829.0,1564.0,13586.0,28.9,398.0,Train,1,8.6,8.1,9.8,6.9,6.9,Habitué (3+ visites),Insatisfait
+T0519,52.0,Femme,Maroc (MRE),Casablanca,Master,12040.0,1,164.0,73.0,Riad,,5,RiadConnect,829.0,4238.0,1279.0,1048.0,8756.0,19.2,,Bus,0,8.7,7.0,6.2,5.7,7.1,Première visite,Neutre
+T0652,,H,France,Casablanca,master,11450.0,0,171.0,66.9,Location Airbnb,,7,IberiaMaghreb,1139.0,3825.0,1636.0,2121.0,6919.0,21.8,557.0,Train,1,4.9,4.6,7.4,6.1,8.5,Déjà venu 1-2 fois,Neutre
+T0461,24.0,femme,Belgique,Tanger,Licence,5330.0,0,,51.6,Camping,,7,MedinaTrip,490.0,353.0,1108.0,1618.0,4388.0,22.0,627.0,Bus,0,5.7,5.9,6.5,6.2,9.5,Première visite,Satisfait
+T0312,42.0,femme,Belgique,Tanger,Licence,7980.0,3,161.0,66.5,Hôtel,3 étoiles,5,RiadConnect,794.0,2877.0,1005.0,1065.0,8103.0,27.8,549.0,Bus,0,7.6,6.7,6.6,8.3,6.5,Première visite,Neutre
+T0019,60.0,Homme,FRANCE,Marrakech,Licence,14450.0,2,173.0,74.6,Hôtel,5 étoiles,2,RiadConnect,1051.0,1653.0,640.0,885.0,6845.0,18.3,396.0,Voiture de location,1,7.9,5.0,7.6,7.1,2.0,Première visite,Neutre
+T0192,21.0,H,Espagne,Rabat,Licence,8440.0,0,173.0,69.4,Riad,,4,ParisMarrakech,599.0,2726.0,904.0,1269.0,7208.0,30.4,299.0,Train,0,7.2,5.0,7.1,9.9,6.9,Déjà venu 1-2 fois,Satisfait
+T0414,37.0,F,Royaume-Uni,Agadir,Bac,8920.0,0,174.0,66.9,Riad,,9,AtlasVoyages,981.0,6183.0,2007.0,1889.0,10937.0,32.1,229.0,Bus,0,7.3,6.9,5.6,7.3,5.7,Première visite,Neutre
+T0657,39.0,Homme ,France,Tanger,Bac,7760.0,1,169.0,66.5,Famille/amis,,7,RiadConnect,1050.0,219.0,1432.0,1414.0,6552.0,21.0,576.0,Train,0,5.5,6.6,6.6,7.4,8.5,Déjà venu 1-2 fois,Très satisfait
+T0775,34.0,femme,Maroc (MRE),Casablanca,licence,7200.0,1,161.0,62.4,Hôtel,2 étoiles,15,ParisMarrakech,1085.0,7443.0,2783.0,4059.0,15354.0,19.8,466.0,Bus,0,7.3,9.0,5.6,6.6,6.1,Déjà venu 1-2 fois,Neutre
+T0281,21.0,F,Belgique,Casablanca,Master,22280.0,0,160.0,61.6,Hôtel,5 étoiles,2,KasbahTravel,1331.0,2325.0,598.0,1297.0,7610.0,25.1,654.0,Voiture de location,1,7.2,8.4,7.7,8.4,4.1,Première visite,Satisfait
+T0500,58.0,Homme,Arabie Saoudite,Agadir,,18220.0,2,171.0,,Hôtel,4 étoiles,4,RiadConnect,1240.0,4025.0,1323.0,1655.0,7174.0,20.1,592.0,Voiture de location,1,5.0,6.4,9.6,4.9,6.7,Première visite,Insatisfait
+T0329,18.0,Homme,USA,Marrakech,Master,8270.0,0,165.0,53.3,Riad,,4,IberiaMaghreb,770.0,2693.0,613.0,1147.0,4170.0,24.2,676.0,Bus,0,7.0,3.7,9.8,6.6,6.2,Première visite,Très insatisfait
+T0001,75.0,femme,France,Marrakech,Licence,11330.0,3,157.0,71.8,Hôtel,5 étoiles,4,EuroMaroc,902.0,2560.0,1045.0,735.0,8529.0,26.2,603.0,Bus,1,7.7,7.0,7.1,4.8,8.8,Première visite,Très satisfait
+T0573,35.0,Homme,France,Casablanca,,5850.0,1,169.0,69.0,Hôtel,2 étoiles,6,AgadirSun,861.0,2808.0,946.0,862.0,6639.0,17.6,416.0,Voiture de location,0,5.1,6.8,10.0,10.0,5.1,Déjà venu 1-2 fois,Satisfait
+T0792,54.0,Femme,France,Marrakech,,38220.0,1,161.0,,Camping,,7,AgadirSun,2417.0,2690.0,3398.0,7647.0,14195.0,31.1,346.0,Train,1,7.0,9.1,9.4,6.7,6.0,Première visite,Neutre
+T0683,41.0,F,France,Agadir,Licence,16970.0,1,170.0,67.5,Hôtel,5 étoiles,6,AgadirSun,1171.0,5693.0,1790.0,1827.0,11279.0,17.2,337.0,Voiture de location,1,6.1,6.7,5.2,5.5,3.5,Première visite,Insatisfait
+T0340,48.0,H,États-Unis,Agadir,Bac,10630.0,1,178.0,,Hôtel,3 étoiles,5,AtlantisMaroc,1045.0,3233.0,1002.0,1531.0,6951.0,18.7,400.0,Bus,0,6.3,7.0,7.7,9.0,5.0,Première visite,Insatisfait
+T0183,55.0,F,Maroc (MRE),Agadir,Licence,4720.0,3,167.0,,Hôtel,2 étoiles,11,RiadConnect,625.0,4392.0,1712.0,1261.0,8506.0,32.2,222.0,Voiture de location,0,8.5,7.7,6.8,9.2,4.7,Déjà venu 1-2 fois,Satisfait
+T0494,57.0,homme,France,Tanger,Licence,10480.0,1,172.0,,Hôtel,2 étoiles,6,RiadConnect,913.0,3770.0,1429.0,1903.0,6822.0,21.6,609.0,Voiture de location,0,9.3,3.0,9.7,8.4,5.9,Habitué (3+ visites),Satisfait
+T0998,28.0,M,Maroc (MRE),Rabat,Licence,12130.0,0,174.0,68.9,Famille/amis,,13,OasisEvasion,1102.0,467.0,3072.0,3098.0,8646.0,26.4,679.0,Train,0,7.7,7.7,5.6,6.9,6.7,Première visite,Très satisfait
+T0097,44.0,Homme ,États-Unis,Tanger,Master,19080.0,0,176.0,75.4,Riad,,4,AtlasVoyages,1259.0,5082.0,1299.0,2143.0,9268.0,8.7,158.0,Voiture de location,1,5.4,6.3,7.8,6.2,4.8,Première visite,Neutre
+T0056,34.0,Homme ,Canada,Fes,LICENCE,,0,177.0,72.9,Riad,,5,KasbahTravel,1426.0,6138.0,1554.0,1669.0,10614.0,16.3,352.0,Train,1,8.6,5.8,8.8,8.4,7.0,Déjà venu 1-2 fois,Neutre
+T0351,58.0,Homme,Arabie Saoudite,Agadir,Master,15090.0,1,172.0,77.8,Famille/amis,,4,RiadConnect,1342.0,140.0,1140.0,1366.0,3549.0,17.7,362.0,Train,1,6.3,6.9,9.8,7.3,6.4,Déjà venu 1-2 fois,Insatisfait
+T0040,43.0,femme,Allemagne,Marrakech,Bac,12900.0,2,153.0,63.7,Hôtel,4 étoiles,5,DirectEnLigne,1306.0,3930.0,1233.0,1908.0,5167.0,16.2,367.0,Voiture de location,0,8.0,7.6,5.1,4.4,7.5,Première visite,Très satisfait
+T0523,22.0,Homme,France ,Chefchaouen,licence,8430.0,0,185.0,63.5,Hôtel,2 étoiles,5,IberiaMaghreb,794.0,2901.0,1054.0,1263.0,4581.0,30.2,351.0,Voiture de location,0,8.5,7.2,2.7,4.9,7.8,Première visite,Satisfait
+T0997,57.0,Femme,FRANCE,Tanger,Licence,14200.0,2,159.0,72.7,Hôtel,5 étoiles,5,AtlantisMaroc,1085.0,4130.0,1254.0,1713.0,10182.0,13.7,165.0,Voiture de location,1,6.1,4.8,8.8,9.9,6.3,Première visite,Neutre
+T0866,53.0,femme,Pays-Bas,Casablanca,Doctorat,9230.0,1,151.0,60.5,Hôtel,3 étoiles,9,CapSouss,973.0,5331.0,1837.0,2199.0,8287.0,20.3,541.0,Bus,1,6.2,6.1,9.0,8.1,6.7,Déjà venu 1-2 fois,Neutre
+T0305,33.0,Femme,États-Unis,Casablanca,Licence,6210.0,0,152.0,56.0,Famille/amis,,8,MedinaTrip,541.0,265.0,1376.0,,1416.0,13.8,186.0,Bus,0,4.7,7.3,8.7,5.3,6.0,Déjà venu 1-2 fois,Insatisfait
+T0216,46.0,M,France,Casablanca,Bac,4530.0,1,178.0,,Riad,,7,OasisEvasion,625.0,3263.0,803.0,1419.0,7117.0,29.2,503.0,Bus,0,5.2,6.0,6.6,7.1,7.7,Habitué (3+ visites),Très insatisfait
+T0299,29.0,Femme,États-Unis,Marrakech,Bac,10860.0,0,167.0,60.9,Location Airbnb,,6,CapSouss,991.0,3184.0,1132.0,2083.0,6358.0,12.2,189.0,Voiture de location,0,6.6,6.4,6.6,6.3,6.9,Déjà venu 1-2 fois,Insatisfait
+T0372,29.0,Femme ,Maroc (MRE),Marrakech,Bac,7560.0,3,164.0,59.6,Riad,,6,KasbahTravel,919.0,3741.0,1181.0,1649.0,8668.0,24.0,716.0,Voiture de location,0,7.0,7.6,6.3,9.4,7.6,Première visite,Satisfait
+T0539,43.0,H,Italie,Agadir,Doctorat,,2,,,Hôtel,5 étoiles,5,ParisMarrakech,1783.0,8465.0,2241.0,2639.0,14036.0,22.8,,Voiture de location,1,8.5,8.0,6.8,,5.0,Déjà venu 1-2 fois,Satisfait
+T0758,37.0,Homme,Maroc (MRE),Rabat,Licence,4960.0,3,174.0,68.0,Location Airbnb,,8,MedinaTrip,851.0,2737.0,1554.0,1659.0,6687.0,12.4,180.0,Bus,0,6.3,6.5,6.3,7.3,6.9,Première visite,Neutre
+T0238,40.0,homme,France,Marrakech,Licence,,1,185.0,74.7,Hôtel,5 étoiles,4,AtlantisMaroc,1404.0,4523.0,1167.0,2045.0,8299.0,30.8,339.0,Train,1,7.8,6.1,10.0,8.3,7.3,Première visite,Très satisfait
+T0377,22.0,Homme,France,Agadir,licence,,0,182.0,72.8,Hôtel,3 étoiles,6,KasbahTravel,1497.0,5511.0,1730.0,2924.0,12509.0,28.6,523.0,Bus,1,8.5,9.2,6.5,3.7,7.5,Déjà venu 1-2 fois,Satisfait
+T0089,34.0,H,France ,marrakech,Master,,2,178.0,71.7,Hôtel,4 étoiles,5,AgadirSun,938.0,4072.0,1267.0,2064.0,9302.0,30.0,388.0,Voiture de location,1,9.9,7.1,7.0,6.8,7.5,Habitué (3+ visites),Très satisfait
+T0990,46.0,femme,Canada,Marrakech,Licence,18980.0,2,163.0,68.5,Hôtel ,5 étoiles,6,AgadirSun,1259.0,6378.0,2068.0,2998.0,12491.0,15.9,207.0,Voiture de location,1,10.0,9.1,6.6,7.7,5.3,Déjà venu 1-2 fois,Très satisfait
+T0530,41.0,Homme,Maroc (MRE),Casablanca,Bac,10140.0,0,172.0,66.1,Hôtel,4 étoiles,9,AtlantisMaroc,909.0,5896.0,2180.0,,11342.0,26.4,594.0,Voiture de location,1,4.6,7.3,8.2,4.8,4.9,Première visite,Très insatisfait
+T0972,,Femme,Maroc (MRE),Rabat,Bac,7060.0,1,175.0,,Riad,,8,IberiaMaghreb,830.0,4876.0,1549.0,1920.0,8801.0,17.9,368.0,Bus,1,7.8,8.8,7.6,7.3,7.4,Déjà venu 1-2 fois,Satisfait
+T0269,57.0,Homme,Italie,Agadir,Licence,3380.0,0,169.0,74.1,Famille/amis,,6,Rif&Co,595.0,192.0,883.0,978.0,1207.0,39.5,63.0,Voiture de location,0,8.0,7.7,8.1,9.6,8.7,Déjà venu 1-2 fois,Satisfait
+T0039,38.0,Homme,France,Fès,Bac,7390.0,1,168.0,58.1,Hôtel,2 étoiles,6,AgadirSun,707.0,3081.0,1132.0,1247.0,4827.0,16.4,307.0,Bus,0,7.3,5.7,7.5,3.6,8.2,Première visite,Insatisfait
+T0153,55.0,homme,Belgique,Agadir,Licence,8450.0,4,174.0,,Camping,,5,CapSouss,651.0,479.0,1155.0,1171.0,3534.0,23.5,696.0,Voiture de location,0,7.9,6.6,7.2,9.8,6.5,Habitué (3+ visites),Très satisfait
+T0080,37.0,Homme,Espagne,Essaouira,bac,3730.0,1,188.0,78.4,Hôtel,2 étoiles,7,OasisEvasion,516.0,2571.0,1263.0,708.0,5915.0,19.9,485.0,Bus,0,6.1,7.5,5.5,8.3,7.9,Déjà venu 1-2 fois,Satisfait
+T0430,43.0,H,France,Casablanca,Bac,9850.0,0,174.0,62.1,Hôtel,4 étoiles,8,RiadConnect,1082.0,5085.0,1790.0,2656.0,10204.0,25.0,741.0,Bus,0,5.9,9.4,6.9,,9.9,Première visite,Très satisfait
+T0242,38.0,M,Maroc (MRE),Casablanca,Bac,2500.0,1,165.0,61.8,Hôtel,2 étoiles,6,RiadConnect,734.0,1822.0,936.0,885.0,1403.0,10.5,,Bus,0,5.2,6.2,6.7,4.7,8.2,Première visite,Neutre
+T0925,40.0,M,Etats-Unis,Casablanca,Master,880000.0,2,187.0,73.6,Location Airbnb,,8,AgadirSun,1831.0,10251.0,3590.0,3580.0,19533.0,24.7,675.0,Voiture de location,1,6.4,6.7,5.9,,4.5,Première visite,Neutre
+T0346,53.0,homme,Canada,Tétouan,Bac,7200.0,2,174.0,83.8,Hôtel ,2 étoiles,6,ZelligeTours,836.0,3094.0,1368.0,1143.0,7365.0,16.5,260.0,Train,0,8.4,6.4,7.8,,7.0,Déjà venu 1-2 fois,Satisfait
+T0175,37.0,femme,Maroc (MRE),Agadir,Master,6720.0,2,164.0,61.1,Riad,,13,DirectEnLigne,628.0,7613.0,2307.0,2511.0,12831.0,25.0,689.0,Train,0,5.3,6.8,10.0,6.7,6.9,Première visite,Très insatisfait
+T0858,35.0,Femme,Espagne,Ouarzazate,Licence,9970.0,2,168.0,66.9,Riad,,6,GoldenSands,615.0,4576.0,1357.0,986.0,5084.0,19.4,517.0,Bus,0,7.7,4.9,4.8,5.8,4.7,Première visite,Neutre
+T0507,45.0,Homme ,États-Unis,Essaouira,Doctorat,15560.0,1,,,Hôtel,5 étoiles,6,CapSouss,969.0,5302.0,1628.0,3072.0,11494.0,30.0,,Train,1,8.0,9.5,5.9,,6.9,Première visite,
+T0748,31.0,femme,Belgique,Fès,,27740.0,1,171.0,77.9,Location Airbnb,,11,ZelligeTours,1937.0,12543.0,4351.0,8906.0,27416.0,19.9,443.0,Voiture de location,1,8.3,6.4,5.5,7.8,7.3,Habitué (3+ visites),Satisfait
+T0025,47.0,Homme,Espagne,Fès,Bac,12760.0,0,178.0,79.2,Camping,,6,RiadConnect,1156.0,1038.0,1241.0,1219.0,4632.0,30.8,318.0,Bus,1,8.3,4.4,6.5,7.2,5.4,Déjà venu 1-2 fois,
+T0162,47.0,Homme,Allemagne,marrakech,Master,13710.0,0,168.0,78.8,Location Airbnb,,4,RiadConnect,817.0,2578.0,931.0,1011.0,5985.0,26.7,583.0,Voiture de location,1,6.3,7.5,6.2,6.0,4.7,Première visite,Neutre
+T0738,53.0,Homme,France,Casablanca,Bac,7790.0,0,182.0,,Hôtel,2 étoiles,4,CapSouss,470.0,2141.0,872.0,607.0,2957.0,27.1,548.0,Bus,0,7.6,6.5,7.9,8.0,8.4,Première visite,Très satisfait
+T0810,29.0,Femme,Espagne,Casablanca,Master,12170.0,0,165.0,,Location Airbnb,,4,IberiaMaghreb,1002.0,2420.0,1036.0,1507.0,5906.0,12.2,,Voiture de location,0,8.2,10.0,6.0,5.4,5.8,Déjà venu 1-2 fois,Satisfait
+T0120,24.0,Femme ,Espagne,Casablanca,Bac,5110.0,1,168.0,63.9,Hôtel,3 étoiles,6,CapSouss,603.0,2354.0,994.0,605.0,7127.0,34.3,159.0,Bus,0,4.4,4.8,8.0,4.6,8.5,Première visite,Insatisfait
+T0059,31.0,Femme,France,Fès,master,8340.0,0,168.0,66.1,Riad,,4,SaharaTours,738.0,2732.0,771.0,1037.0,7500.0,22.6,,Train,0,6.6,7.7,6.6,7.0,10.0,Première visite,Satisfait
+T0263,44.0,Femme,Espagne,Ouarzazate,Licence,41500.0,0,159.0,,Hôtel,5 étoiles,3,GoldenSands,2310.0,6167.0,1711.0,,15785.0,27.9,502.0,Train,1,5.3,7.1,7.0,7.9,9.2,Première visite,Satisfait
+T0571,33.0,femme,Canada,Meknès,Licence,7830.0,0,168.0,68.4,Riad,,5,OasisEvasion,638.0,3250.0,1023.0,1507.0,7453.0,36.4,127.0,Bus,0,7.6,6.6,6.5,8.1,10.0,Habitué (3+ visites),Satisfait
+T0169,48.0,H,Maroc (MRE),Tanger,Bac,12310.0,1,178.0,63.1,Hôtel,4 étoiles,14,DirectEnLigne,1008.0,10216.0,3386.0,3445.0,19308.0,17.9,316.0,Train,0,6.7,8.2,7.5,8.3,4.6,Déjà venu 1-2 fois,Très satisfait
+T0082,50.0,Femme,Royaume-Uni,Ouarzazate,Master,11980.0,0,174.0,,Riad,,3,EuroMaroc,1090.0,2708.0,564.0,944.0,7966.0,23.2,710.0,Train,1,8.6,7.3,4.6,5.8,8.8,Habitué (3+ visites),Très satisfait
+T0693,28.0,Femme,Maroc (MRE),Fès,Master,4930.0,1,162.0,67.3,Camping,,8,BerbereAventure,726.0,575.0,1371.0,,1329.0,18.4,443.0,Bus,0,8.9,3.0,8.1,6.9,7.7,Première visite,Satisfait
+T0799,37.0,femme,Maroc (MRE),Agadir,Master,8420.0,1,164.0,59.9,Hôtel,2 étoiles,8,OasisEvasion,596.0,4417.0,1510.0,1349.0,9189.0,16.5,256.0,Train,0,6.2,6.3,7.4,7.5,6.2,Première visite,Neutre
+T0222,45.0,Homme,Chine,Casablanca,licence,12340.0,3,163.0,67.1,Riad,,5,AtlasVoyages,961.0,4678.0,1120.0,1475.0,9791.0,24.2,688.0,Voiture de location,1,6.8,9.1,8.4,7.6,9.5,Première visite,Neutre
+T0950,37.0,H,Espagne,Marrakech,Licence,19900.0,0,166.0,60.1,Riad,,5,NomadesDuSud,1139.0,6606.0,1680.0,2413.0,12933.0,30.8,275.0,Voiture de location,1,5.9,6.5,7.5,6.2,8.3,Habitué (3+ visites),Neutre
+T0907,55.0,Homme,Arabie Saoudite,Ouarzazate,Bac,8860.0,1,173.0,77.0,Famille/amis,,5,AtlantisMaroc,933.0,0.0,991.0,805.0,6724.0,22.4,614.0,Bus,0,5.6,7.0,8.0,7.5,9.2,Déjà venu 1-2 fois,Satisfait
+T0962,18.0,F,Canada,Casablanca,Master,11010.0,0,160.0,65.4,Location Airbnb,,7,IberiaMaghreb,793.0,3768.0,1714.0,1382.0,6841.0,19.6,544.0,Bus,0,5.5,3.5,6.7,8.5,7.5,Première visite,Très insatisfait
+T0767,39.0,H,Allemagne,Agadir,Licence,6410.0,0,178.0,,Hôtel,2 étoiles,5,Rif&Co,580.0,2488.0,888.0,1238.0,3972.0,16.8,357.0,Bus,0,5.1,6.5,10.0,7.0,6.7,Déjà venu 1-2 fois,Très insatisfait
+T0783,41.0,Homme,Espagne,Tanger,Licence,10110.0,0,169.0,65.8,Riad,,4,RiadConnect,931.0,2960.0,930.0,936.0,7179.0,19.3,423.0,Train,1,6.0,7.4,5.2,8.2,9.4,Première visite,Neutre
+T0084,25.0,F,Maroc (MRE),Ouarzazate,Licence,6200.0,0,166.0,63.7,Famille/amis,,11,BerbereAventure,821.0,203.0,2066.0,2524.0,4276.0,23.3,786.0,Bus,0,7.5,8.4,7.6,5.2,10.0,Déjà venu 1-2 fois,Satisfait
+T0093,36.0,Femme,France,Marrakech,Master,14240.0,0,170.0,64.2,Riad,,7,CapSouss,1095.0,7094.0,1963.0,,14639.0,12.7,128.0,Voiture de location,0,6.0,6.2,7.9,9.3,8.1,Première visite,Satisfait
+T0302,41.0,F,France,Casablanca,Bac,,0,167.0,,Hôtel ,4 étoiles,6,OasisEvasion,1126.0,5109.0,1533.0,1279.0,11657.0,26.4,628.0,Train,1,5.7,3.9,6.5,,6.7,Déjà venu 1-2 fois,Très insatisfait
+T0020,42.0,Femme,France,Marrakech,Bac,10570.0,1,163.0,69.5,Hôtel,3 étoiles,7,KasbahTravel,1050.0,4448.0,1612.0,1291.0,9467.0,30.5,367.0,Bus,0,3.6,7.6,6.2,7.9,4.4,Première visite,Insatisfait
+T0559,25.0,femme,Italie,Dakhla,Licence,8690.0,1,165.0,61.3,Famille/amis,,4,OasisEvasion,995.0,203.0,815.0,662.0,6147.0,23.9,681.0,Bus,0,5.8,7.4,5.8,10.0,7.8,Première visite,Très satisfait
+T0186,,Femme,France,Marrakesh,Licence,10060.0,2,164.0,,Hôtel,2 étoiles,6,EuroMaroc,769.0,3873.0,1456.0,1145.0,7041.0,24.4,797.0,Bus,1,8.5,8.5,4.8,6.4,4.9,Première visite,Neutre
+T0228,19.0,Homme,france,Casablanca,Doctorat,11800.0,0,166.0,49.5,Location Airbnb,,9,SaharaTours,978.0,5207.0,2194.0,3396.0,11834.0,20.0,532.0,Bus,0,5.6,8.6,7.1,9.5,5.6,Première visite,Insatisfait
+T0210,42.0,Homme ,Italie,marrakech,Licence,8610.0,0,175.0,69.0,Riad,,6,EuroMaroc,881.0,4178.0,1181.0,1805.0,7724.0,18.9,390.0,Bus,1,8.2,6.5,8.3,5.9,6.9,Habitué (3+ visites),Neutre
+T0334,49.0,femme,Belgique,Tanger,Licence,7840.0,2,,,Famille/amis,,8,SaharaTours,638.0,206.0,1715.0,,5175.0,21.9,696.0,Voiture de location,0,7.4,6.8,9.7,,9.2,Première visite,Satisfait
+T0608,62.0,Homme,Italie,Agadir,,13480.0,1,176.0,77.2,Riad,,4,CapSouss,782.0,3812.0,913.0,1770.0,6738.0,21.8,623.0,Train,1,7.6,8.6,5.7,7.2,7.7,Déjà venu 1-2 fois,Satisfait
+T0528,19.0,femme,Espagne,Casablanca,Bac,6720.0,0,161.0,59.0,Hôtel,4 étoiles,7,IberiaMaghreb,707.0,3385.0,1384.0,1584.0,7294.0,23.7,591.0,Bus,0,10.0,6.6,8.8,4.5,6.3,Déjà venu 1-2 fois,Satisfait
+T0232,41.0,H,France,Casablanca,Licence,,1,178.0,72.5,Hôtel,4 étoiles,8,OasisEvasion,1095.0,4507.0,1689.0,2632.0,9096.0,27.1,566.0,Bus,1,5.2,7.1,4.7,6.5,5.1,Déjà venu 1-2 fois,Insatisfait
+T0509,47.0,femme,Italie,Fes,Doctorat,19890.0,0,,68.9,Hôtel,5 étoiles,3,EuroMaroc,1404.0,3292.0,1067.0,1546.0,6187.0,22.0,710.0,Bus,1,6.7,4.3,6.2,5.7,7.5,Première visite,Insatisfait
+T0429,28.0,Homme,Allemagne,Casablanca,Master,6110.0,1,171.0,,Hôtel,2 étoiles,7,EuroMaroc,379.0,3228.0,1244.0,1010.0,5109.0,30.6,277.0,Bus,0,4.9,7.4,7.5,7.9,7.2,Première visite,Insatisfait
+T0315,29.0,Homme,Belgique,Ouarzazate,Master,7520.0,0,178.0,70.5,Hôtel,2 étoiles,7,RiadConnect,578.0,3489.0,1228.0,1743.0,4279.0,24.3,675.0,Bus,0,9.1,5.5,5.6,10.0,10.0,Première visite,Très satisfait
+T0994,49.0,homme,Italie,Meknès,Licence,25960.0,3,169.0,,Location Airbnb,,4,GoldenSands,1467.0,4219.0,1704.0,1433.0,11640.0,23.4,710.0,Voiture de location,1,6.8,8.3,6.4,8.4,8.5,Première visite,Neutre
+T0618,38.0,Homme,Allemagne,Rabat,LICENCE,11830.0,2,168.0,66.5,Hôtel,5 étoiles,7,KasbahTravel,1011.0,5156.0,1839.0,1257.0,8654.0,29.8,399.0,Train,0,8.0,9.4,7.4,7.5,6.6,Déjà venu 1-2 fois,Très satisfait
+T0552,46.0,Homme,Belgique,Rabat,Bac,13390.0,4,175.0,85.0,Hôtel,4 étoiles,4,MedinaTrip,870.0,2888.0,988.0,1722.0,7433.0,21.7,608.0,Voiture de location,0,8.8,6.4,8.0,5.7,5.0,Habitué (3+ visites),Neutre
+T0739,44.0,Homme,Canada,Marrakech,Master,17810.0,1,171.0,70.7,Hôtel,4 étoiles,7,Rif&Co,1423.0,6984.0,2279.0,2659.0,14157.0,22.2,,Voiture de location,1,6.3,6.0,4.5,6.2,10.0,Première visite,Très insatisfait
+T0239,18.0,Homme,France,Dakhla,,8270.0,1,188.0,82.5,Camping,,5,AtlasVoyages,636.0,574.0,1113.0,1162.0,4166.0,14.4,206.0,Bus,0,8.0,10.0,6.1,7.1,7.6,Première visite,Satisfait
+T0138,28.0,homme,Allemagne,Agadir,Licence,19060.0,1,178.0,79.2,Riad,,7,AtlantisMaroc,1439.0,8760.0,2079.0,,18230.0,25.8,649.0,Train,1,8.7,5.7,5.9,7.7,6.1,Première visite,Satisfait
+T0026,34.0,femme,Italie,fès,LICENCE,6100.0,1,172.0,64.3,Hôtel,2 étoiles,7,EuroMaroc,393.0,3196.0,1400.0,1710.0,6004.0,28.8,397.0,Bus,0,8.1,8.3,8.4,5.3,6.7,Déjà venu 1-2 fois,Insatisfait
+T0883,62.0,M,Italie,Marrakech,Licence,8570.0,1,187.0,,Camping,,2,AtlantisMaroc,671.0,37.0,267.0,473.0,3099.0,9.7,98.0,Bus,0,7.7,6.4,7.7,6.8,6.6,Habitué (3+ visites),Satisfait
+T0894,45.0,Femme ,Canada,Tanger,Licence,14680.0,0,171.0,74.8,Location Airbnb,,5,IberiaMaghreb,971.0,3467.0,1128.0,1129.0,6309.0,25.3,709.0,Bus,1,5.5,4.7,5.7,7.4,8.2,Première visite,Neutre
+T0341,34.0,M,États-Unis,Agadir,Master,,1,162.0,,Hôtel,5 étoiles,4,IberiaMaghreb,1452.0,5635.0,1647.0,1613.0,12543.0,19.8,529.0,Train,1,8.9,7.7,6.5,9.3,6.4,Première visite,Satisfait
+T0062,52.0,femme,Arabie Saoudite,Rabat,Licence,11870.0,2,166.0,68.8,Location Airbnb,,5,Rif&Co,916.0,2648.0,1208.0,1106.0,7381.0,24.5,758.0,Bus,1,8.2,4.5,5.6,7.0,4.1,Déjà venu 1-2 fois,Très insatisfait
+T0308,46.0,Homme,Royaume-Uni,Casablanca,bac,9960.0,1,175.0,,Hôtel,2 étoiles,7,ZelligeTours,848.0,4720.0,1651.0,2094.0,9507.0,34.2,159.0,Voiture de location,0,6.1,5.8,6.9,5.2,10.0,Déjà venu 1-2 fois,Satisfait
+T0159,53.0,Femme,Maroc (MRE),Casablanca,Bac,5900.0,3,163.0,,Famille/amis,,9,ZelligeTours,625.0,117.0,1763.0,,3899.0,13.6,169.0,Bus,0,7.0,6.8,8.4,5.2,9.1,Habitué (3+ visites),Satisfait
+T0524,55.0,Femme,Espagne,Casablanca,,8800.0,0,163.0,76.9,Location Airbnb,,4,EuroMaroc,809.0,1756.0,500.0,1131.0,3731.0,18.1,405.0,Bus,0,6.6,6.6,7.7,7.1,7.6,Déjà venu 1-2 fois,Satisfait
+T0472,37.0,Homme,Italie,Agadir,Bac,14250.0,0,171.0,64.2,Riad,,5,ParisMarrakech,1040.0,4967.0,1272.0,2378.0,11871.0,16.6,352.0,Bus,0,7.5,5.0,8.8,10.0,7.7,Première visite,Insatisfait
+T0018,52.0,H,France,Agadir,Licence,19860.0,1,169.0,66.5,Riad,,7,atlasvoyages,1117.0,8862.0,2457.0,2207.0,16306.0,12.5,156.0,Train,1,4.4,5.6,6.8,,9.8,Habitué (3+ visites),Neutre
+T0068,54.0,Homme,Royaume-Uni,Casablanca,Licence,24210.0,4,176.0,,Riad,,6,ZelligeTours,1428.0,8998.0,1984.0,2232.0,14992.0,35.2,197.0,Voiture de location,1,5.9,4.8,9.8,6.5,6.8,Première visite,Insatisfait
+T0824,23.0,F,Maroc (MRE),Agadir,Master,5110.0,0,160.0,67.3,Riad,,10,DirectEnLigne,821.0,4797.0,1751.0,1902.0,7957.0,14.4,168.0,Bus,0,6.3,8.9,8.3,7.5,7.6,Première visite,Satisfait
+T0917,51.0,Femme,France,Marrakech,Bac,18870.0,2,165.0,,Hôtel,5 étoiles,5,BerbereAventure,1235.0,5139.0,1455.0,,12576.0,21.6,620.0,Train,1,6.6,3.8,5.9,6.5,6.3,Première visite,Insatisfait
+T0722,45.0,M,Pays-Bas,Agadir,Doctorat,11490.0,0,168.0,,Hôtel,4 étoiles,11,BerbereAventure,1087.0,7477.0,2677.0,4395.0,12107.0,25.4,651.0,Train,0,5.1,6.1,8.0,,9.1,Habitué (3+ visites),Insatisfait
+T0113,41.0,femme,Royaume-Uni,Casablanca,Licence,14010.0,1,172.0,66.6,Hôtel,5 étoiles,5,OasisEvasion,994.0,4040.0,1364.0,1430.0,5944.0,23.4,625.0,Bus,0,5.2,7.5,6.9,8.9,8.9,Première visite,Neutre
+T0835,18.0,femme,Allemagne,Casablanca,Bac,9050.0,0,164.0,61.9,Camping,,4,AgadirSun,924.0,370.0,861.0,1070.0,3712.0,24.1,691.0,Bus,0,6.5,5.4,7.6,6.3,6.3,Première visite,Très insatisfait
+T0619,50.0,Homme,Maroc (MRE),Marrakech,Doctorat,,1,173.0,,Famille/amis,,9,AtlantisMaroc,1063.0,216.0,2307.0,1768.0,5634.0,18.0,332.0,Train,0,6.8,5.8,6.7,4.5,7.7,Première visite,Satisfait
+T0517,43.0,Homme,France,marrakech,Bac,8460.0,0,171.0,68.3,Hôtel ,2 étoiles,3,Rif&Co,823.0,1551.0,585.0,951.0,5160.0,31.4,253.0,Bus,1,7.3,7.3,8.2,6.2,6.3,Première visite,Satisfait
+T0931,50.0,H,Allemagne,Agadir,,12000.0,1,171.0,73.9,Hôtel,3 étoiles,7,Rif&Co,917.0,5198.0,1698.0,1895.0,11567.0,25.0,688.0,Bus,1,8.4,8.0,7.4,6.7,6.4,Habitué (3+ visites),Très satisfait
+T0103,18.0,Homme,Allemagne,Casablanca,DOCTORAT,5250.0,0,176.0,71.4,Location Airbnb,,4,IberiaMaghreb,879.0,1377.0,680.0,530.0,2912.0,25.6,731.0,Train,0,9.3,4.8,6.9,6.3,8.5,Première visite,Très satisfait
+T0416,30.0,Femme,France,Tanger,Licence,6520.0,0,162.0,56.1,Famille/amis,,4,IberiaMaghreb,718.0,183.0,637.0,687.0,1029.0,23.0,718.0,Bus,0,6.2,5.7,8.9,6.3,9.5,Déjà venu 1-2 fois,Neutre
+T0750,24.0,Femme,Espagne,Agadir,Licence,5400.0,0,161.0,58.9,Hôtel,2 étoiles,6,MedinaTrip,699.0,2518.0,892.0,614.0,5064.0,14.4,,Bus,0,4.7,8.8,7.6,8.6,7.0,Première visite,Neutre
+T0488,18.0,Femme,France,Essaouira,,13720.0,0,168.0,56.5,Hôtel,4 étoiles,3,IberiaMaghreb,1013.0,2319.0,823.0,672.0,4555.0,31.8,237.0,Bus,1,6.5,6.5,7.1,8.2,7.7,Première visite,Satisfait
+T0474,,Femme,Maroc (MRE),Agadir,Bac,3820.0,0,161.0,53.4,Famille/amis,,13,BerbereAventure,817.0,31.0,2009.0,2433.0,4320.0,21.4,634.0,Bus,0,7.4,9.6,5.6,7.2,8.0,Première visite,Très satisfait
+T0736,35.0,Homme,Espagne,Agadir,Licence,9020.0,0,175.0,75.5,Hôtel,2 étoiles,5,GoldenSands,616.0,2981.0,1043.0,1302.0,7283.0,16.8,279.0,Train,0,7.6,5.0,4.3,8.4,6.6,Première visite,Satisfait
+T0908,48.0,Femme,Canada,Casablanca,Bac,9920.0,1,168.0,68.2,Hôtel,4 étoiles,7,EuroMaroc,684.0,4407.0,1482.0,1787.0,8493.0,30.3,,Bus,0,5.8,6.8,5.3,7.8,8.9,Première visite,Neutre
+T0292,22.0,Homme,Maroc (MRE),Marrakesh,Master,7160.0,0,168.0,60.8,Hôtel,2 étoiles,12,ZelligeTours,953.0,5939.0,2405.0,1881.0,10039.0,23.1,720.0,Voiture de location,0,8.6,7.5,7.5,4.1,8.8,Première visite,Neutre
+T0264,30.0,H,France,Marrakech,Bac,5280.0,1,176.0,77.6,Hôtel,2 étoiles,10,MedinaTrip,707.0,4128.0,1626.0,1096.0,6269.0,19.2,447.0,Bus,0,7.4,9.1,8.7,6.8,5.6,Déjà venu 1-2 fois,Satisfait
+T0252,59.0,Femme,Chine,Casablanca,Licence,10150.0,2,172.0,70.2,Location Airbnb,,4,NomadesDuSud,1000.0,2014.0,854.0,850.0,7497.0,20.1,607.0,Bus,1,7.3,5.2,7.1,6.4,5.8,Habitué (3+ visites),Neutre
+T0606,40.0,Femme,Pays-Bas,Tanger,Master,14370.0,2,165.0,64.5,Hôtel,4 étoiles,4,KasbahTravel,1114.0,3154.0,1126.0,1086.0,6444.0,20.5,560.0,Voiture de location,1,6.8,8.7,7.3,7.6,10.0,Habitué (3+ visites),Très satisfait
+T0672,45.0,Homme,États-Unis,Agadir,master,11480.0,0,169.0,77.1,Location Airbnb,,11,MedinaTrip,934.0,6088.0,2724.0,3110.0,13454.0,24.5,701.0,Bus,1,7.7,7.9,6.9,5.7,8.2,Habitué (3+ visites),Satisfait
+T0801,20.0,Homme,Chine,Chefchaouen,,12950.0,0,165.0,58.6,Riad,,6,AtlantisMaroc,947.0,5307.0,1621.0,1399.0,11365.0,26.6,628.0,Bus,0,7.3,7.2,3.9,6.2,6.5,Première visite,Très insatisfait
+T0782,37.0,Femme,États-Unis,Casablanca,Bac,11610.0,1,164.0,70.9,Hôtel,5 étoiles,7,CapSouss,868.0,4837.0,1702.0,2834.0,11049.0,21.1,610.0,Train,0,6.2,6.2,7.7,5.1,8.2,Habitué (3+ visites),Neutre
+T0002,45.0,Homme,Canada,Tétouan,Bac,16780.0,2,186.0,81.1,Hôtel,3 étoiles,6,AgadirSun,1066.0,5623.0,1844.0,2330.0,10642.0,31.8,266.0,Voiture de location,1,7.1,6.9,5.9,7.2,7.5,Première visite,Satisfait
+T0550,47.0,Femme,Royaume-Uni,Casablanca,Master,,1,163.0,,Hôtel,5 étoiles,5,NomadesDuSud,1727.0,6527.0,1875.0,3422.0,14037.0,25.0,711.0,Voiture de location,1,8.7,6.5,6.4,8.4,7.3,Déjà venu 1-2 fois,
+T0376,43.0,H,Maroc (MRE),Agadir,Bac,8720.0,0,185.0,83.2,Hôtel,3 étoiles,9,ZelligeTours,947.0,5067.0,1895.0,1777.0,9465.0,26.0,623.0,Bus,0,8.9,9.1,6.9,6.3,9.1,Déjà venu 1-2 fois,Satisfait
+T0945,45.0,Homme,Canada,Casablanca,Licence,35010.0,1,172.0,70.5,Location Airbnb,,1,saharatours,2097.0,1170.0,542.0,718.0,5906.0,18.7,388.0,Voiture de location,1,6.4,4.6,7.0,7.2,5.6,Première visite,Neutre
+T0763,42.0,Homme,Chine,Rabat,Bac,10020.0,2,184.0,710.0,Riad,,8,RiadConnect,985.0,6178.0,1713.0,2634.0,12130.0,30.9,384.0,Bus,0,4.8,8.8,8.5,8.2,6.7,Première visite,Neutre
+T0368,56.0,F,Belgique,Marrakech,master,13450.0,0,169.0,,Riad,,5,ZelligeTours,866.0,4572.0,1344.0,1798.0,5602.0,16.5,,Train,0,7.8,9.3,7.7,8.6,9.8,Première visite,Satisfait
+T0403,49.0,Homme,Allemagne,Casablanca,Master,10270.0,1,163.0,,Hôtel,2 étoiles,6,Rif&Co,1018.0,4036.0,1584.0,1329.0,6819.0,24.1,,Voiture de location,0,4.4,5.3,5.5,5.9,5.8,Déjà venu 1-2 fois,Très insatisfait
+T0679,52.0,homme,Etats-Unis,Marrakech,Licence,44510.0,0,178.0,74.3,Hôtel,5 étoiles,6,DirectEnLigne,2426.0,13189.0,3451.0,4031.0,24838.0,28.3,418.0,Voiture de location,1,5.0,4.8,6.1,8.6,7.5,Déjà venu 1-2 fois,Neutre
+T0813,47.0,Femme,Maroc (MRE),Casablanca,Doctorat,10540.0,2,170.0,66.2,Famille/amis,,10,GoldenSands,847.0,341.0,2272.0,2054.0,3230.0,22.8,,Train,0,7.2,6.5,8.2,4.9,9.1,Première visite,Satisfait
+T0003,29.0,H,Espagne,Rabat,Licence,8820.0,0,178.0,62.8,Hôtel,3 étoiles,5,AtlantisMaroc,711.0,2838.0,1039.0,1253.0,5708.0,27.9,601.0,Bus,0,5.3,8.0,6.6,8.2,5.9,Première visite,Satisfait
+T0096,35.0,Femme,Canada,Marrakech,Bac,13720.0,1,168.0,66.1,Riad,,4,KasbahTravel,627.0,3831.0,1126.0,1162.0,7179.0,25.6,694.0,Train,1,5.0,7.4,8.6,6.9,8.6,Habitué (3+ visites),Neutre
+T0536,57.0,femme,Maroc (MRE),Agadir,MASTER,9220.0,3,165.0,,Famille/amis,,11,AgadirSun,989.0,353.0,2331.0,3654.0,6036.0,14.9,104.0,Bus,1,7.9,8.9,9.8,7.1,5.3,Habitué (3+ visites),Satisfait
+T0497,30.0,Homme,Allemagne,Fes,Licence,14770.0,1,176.0,77.6,Location Airbnb,,2,RiadConnect,1338.0,1238.0,496.0,,6918.0,19.9,526.0,Train,1,6.8,5.1,8.1,8.3,8.6,Déjà venu 1-2 fois,Satisfait
+T0829,49.0,Homme,Espagne,Fes,Licence,17640.0,0,171.0,,Riad,,3,SaharaTours,1059.0,3253.0,1040.0,1720.0,7523.0,24.8,677.0,Voiture de location,1,4.6,5.8,5.5,7.2,7.8,Première visite,Neutre
+T0896,50.0,F,Allemagne,Chefchaouen,MASTER,15880.0,0,155.0,61.1,Hôtel,3 étoiles,5,BerbereAventure,1111.0,4646.0,1338.0,2065.0,11318.0,22.1,686.0,Train,0,6.7,7.9,7.0,8.0,7.3,Déjà venu 1-2 fois,Satisfait
+T0285,26.0,Homme,Arabie Saoudite,Casablanca,Bac,7730.0,0,178.0,79.5,Hôtel ,5 étoiles,4,MedinaTrip,684.0,2166.0,872.0,736.0,4193.0,30.8,,Bus,1,6.0,7.5,6.3,8.2,6.3,Déjà venu 1-2 fois,Insatisfait
+T0212,36.0,H,Allemagne,Meknès,Bac,10010.0,0,188.0,79.4,Riad,,7,Rif&Co,814.0,4964.0,1529.0,1870.0,8989.0,23.5,705.0,Bus,1,7.6,5.2,7.1,6.3,8.5,Première visite,Neutre
+T0411,33.0,femme,Pays-Bas,Agadir,MASTER,8310.0,0,163.0,53.9,Hôtel,5 étoiles,8,CapSouss,741.0,4434.0,1538.0,2532.0,10386.0,19.4,442.0,Voiture de location,0,9.5,8.9,10.0,4.3,8.9,Déjà venu 1-2 fois,Neutre
+T0646,29.0,Homme,france,Ouarzazate,Bac,6150.0,3,160.0,,Hôtel,2 étoiles,3,SaharaTours,628.0,1429.0,655.0,483.0,4105.0,19.6,502.0,Voiture de location,0,5.8,3.2,3.9,7.4,6.4,Première visite,Neutre
+T0174,61.0,Homme,Belgique,Casablanca,Licence,10210.0,1,161.0,69.0,Famille/amis,,4,IberiaMaghreb,1002.0,2.0,765.0,896.0,3540.0,33.9,100.0,Train,1,8.6,6.0,4.8,7.0,4.8,Déjà venu 1-2 fois,Neutre
+T0288,47.0,Homme,Allemagne,Essaouira,Licence,,1,175.0,,Hôtel,5 étoiles,4,IberiaMaghreb,1939.0,7158.0,1946.0,2852.0,16269.0,26.0,630.0,Voiture de location,1,6.3,7.3,5.3,5.8,7.3,Première visite,Très insatisfait
+T0766,39.0,Homme,France,Agadir,Bac,8230.0,0,181.0,66.7,Location Airbnb,,7,IberiaMaghreb,742.0,2995.0,1462.0,1965.0,6751.0,21.6,622.0,Train,0,8.2,5.8,4.2,7.6,8.2,Déjà venu 1-2 fois,Très satisfait
+T0143,20.0,H,Royaume-Uni,Meknès,Master,,0,161.0,57.2,Hôtel,5 étoiles,4,MedinaTrip,1752.0,6856.0,1842.0,4140.0,14172.0,26.1,737.0,Voiture de location,1,8.6,5.4,3.4,7.9,6.8,Habitué (3+ visites),Satisfait
+T0413,21.0,H,Italie,Rabat,Bac,6160.0,0,183.0,67.3,Camping,,3,SaharaTours,850.0,303.0,397.0,722.0,4852.0,16.2,283.0,Bus,0,6.6,7.1,8.2,9.2,2.6,Première visite,Neutre
+T0193,46.0,F,Pays-Bas,Marrakech,Master,11560.0,2,165.0,76.5,Hôtel,5 étoiles,8,Rif&Co,818.0,5448.0,1862.0,3230.0,13241.0,26.0,607.0,Voiture de location,1,9.6,8.2,7.1,5.5,5.1,Habitué (3+ visites),Satisfait
+T0996,36.0,Femme,USA,marrakech,Licence,20160.0,0,151.0,53.9,Hôtel,5 étoiles,6,Rif&Co,1215.0,6421.0,1976.0,3494.0,11448.0,13.2,158.0,Train,1,8.2,6.9,6.4,6.9,8.4,Première visite,Satisfait
+T0402,27.0,femme,France,Casablanca,Master,8530.0,0,163.0,63.8,Location Airbnb,,5,Rif&Co,739.0,2072.0,1162.0,738.0,4592.0,31.2,387.0,Train,0,7.5,5.6,5.0,7.2,5.6,Première visite,Neutre
+T0230,20.0,Femme,France,Agadir,Master,10480.0,0,165.0,60.4,Riad,,6,ZelligeTours,809.0,4753.0,1528.0,1811.0,8979.0,31.5,269.0,Train,0,4.3,6.8,8.5,8.5,6.3,Première visite,Très insatisfait
+T0845,54.0,M,France,Marrakech,Licence,8620.0,1,185.0,,Hôtel,3 étoiles,5,MedinaTrip,853.0,2894.0,1094.0,1487.0,8089.0,19.2,543.0,Bus,1,7.1,7.7,7.0,6.1,6.8,Déjà venu 1-2 fois,Très satisfait
+T0759,31.0,M,FRANCE,Casablanca,Master,13700.0,2,175.0,,Location Airbnb,,8,ParisMarrakech,873.0,5276.0,1935.0,1764.0,10419.0,21.5,,Bus,1,5.4,7.6,8.5,7.3,5.4,Déjà venu 1-2 fois,Insatisfait
+T0218,24.0,Femme,Belgique,Agadir,Bac,10150.0,2,168.0,65.6,Hôtel,4 étoiles,5,OasisEvasion,750.0,3298.0,1121.0,1058.0,7278.0,18.7,,Bus,0,10.0,6.2,8.4,5.7,6.3,Première visite,Très satisfait
+T0598,51.0,Femme,Espagne,Ouarzazate,Licence,11410.0,1,162.0,,Hôtel,2 étoiles,4,IberiaMaghreb,917.0,2732.0,1077.0,812.0,3807.0,29.5,,Train,1,9.7,10.0,7.1,6.1,5.1,Première visite,Très satisfait
+T0762,36.0,Femme,Espagne,Marrakesh,Doctorat,7850.0,0,165.0,64.4,Famille/amis,,4,NomadesDuSud,685.0,117.0,695.0,1158.0,3942.0,21.4,,Bus,0,5.9,8.5,6.6,5.1,6.0,Déjà venu 1-2 fois,Neutre
+T0155,39.0,Homme,Espagne,Agadir,Licence,14700.0,0,179.0,74.8,Hôtel,4 étoiles,4,MedinaTrip,1119.0,3455.0,758.0,1700.0,8659.0,23.3,696.0,Bus,1,5.1,6.4,6.5,5.3,9.6,Première visite,Très insatisfait
+T0431,59.0,Homme,Maroc (MRE),Tanger,Licence,10920.0,0,174.0,78.7,Location Airbnb,,12,IberiaMaghreb,1118.0,6425.0,2708.0,2890.0,13945.0,28.6,513.0,Voiture de location,1,8.8,6.7,4.1,7.2,5.6,Déjà venu 1-2 fois,Satisfait
+T0404,38.0,Homme,Italie,Marrakech,Licence,4980.0,1,173.0,65.9,Famille/amis,,8,AtlasVoyages,1072.0,190.0,1266.0,868.0,4289.0,16.9,284.0,Bus,1,5.7,7.6,6.5,6.1,7.0,Déjà venu 1-2 fois,Très insatisfait
+T0182,47.0,Femme,Espagne,Agadir,,9360.0,1,165.0,,Riad,,2,IberiaMaghreb,522.0,1520.0,561.0,303.0,2538.0,24.6,742.0,Bus,0,7.7,5.2,5.6,9.2,4.6,Première visite,Satisfait
+T0336,46.0,F,France,Rabat,Licence,5050.0,0,162.0,69.2,Hôtel,2 étoiles,5,NomadesDuSud,437.0,2032.0,713.0,568.0,8117.0,24.9,627.0,Bus,0,5.6,7.4,8.6,8.3,6.6,Déjà venu 1-2 fois,Neutre
+T0830,29.0,Femme,Maroc (MRE),Fès,Licence,,1,173.0,55.1,Location Airbnb,,6,MedinaTrip,625.0,2404.0,1191.0,1256.0,6870.0,21.5,641.0,Bus,0,6.5,5.3,9.4,,8.2,Déjà venu 1-2 fois,Très satisfait
+T0075,32.0,Femme,Belgique,Fès,MASTER,14860.0,0,171.0,72.6,Hôtel,5 étoiles,7,OasisEvasion,858.0,6020.0,1827.0,3299.0,12112.0,23.7,756.0,Bus,0,7.9,7.0,6.4,6.3,7.6,Habitué (3+ visites),Satisfait
+T0415,28.0,femme,Italie,Agadir,Licence,,1,156.0,50.6,Hôtel,2 étoiles,6,OasisEvasion,974.0,2589.0,1186.0,947.0,5322.0,30.1,393.0,Bus,0,5.4,8.0,9.1,4.9,5.8,Déjà venu 1-2 fois,Insatisfait
+T0436,69.0,Femme,France,Agadir,Bac,13330.0,0,167.0,,Riad,,7,OasisEvasion,902.0,6545.0,1743.0,2394.0,12326.0,16.0,253.0,Train,0,4.8,7.4,6.1,8.4,3.3,Première visite,Très insatisfait
+T0248,64.0,Homme,France,Fès,Master,18320.0,3,175.0,82.7,Hôtel,5 étoiles,2,AtlasVoyages,961.0,1883.0,587.0,560.0,6210.0,33.1,226.0,Voiture de location,1,4.5,6.9,9.6,7.4,5.2,Habitué (3+ visites),Neutre
+T0626,48.0,Homme,Maroc (MRE),Marrakech,Master,8080.0,2,179.0,81.1,Hôtel,2 étoiles,12,CapSouss,902.0,6367.0,2436.0,2016.0,12640.0,28.1,536.0,Train,1,6.6,8.0,6.3,5.1,6.3,Déjà venu 1-2 fois,Insatisfait
+T0641,31.0,Femme ,Maroc (MRE),Agadir,Master,6500.0,1,161.0,,Famille/amis,,10,GoldenSands,752.0,41.0,1943.0,,5493.0,31.3,330.0,Bus,0,8.2,7.1,7.5,5.6,6.5,Première visite,Satisfait
+T0234,40.0,F,Chine,Ouarzazate,Licence,14270.0,1,174.0,66.2,Hôtel,4 étoiles,9,ParisMarrakech,850.0,7294.0,2479.0,3049.0,13397.0,21.3,634.0,Bus,0,5.4,5.3,7.8,6.5,8.3,Déjà venu 1-2 fois,Très insatisfait
+T0021,35.0,Homme,Canada,Chefchaouen,Licence,,1,171.0,75.7,Famille/amis,,4,AtlantisMaroc,895.0,111.0,965.0,728.0,3881.0,32.3,281.0,Train,1,7.9,7.2,3.8,7.8,6.6,Déjà venu 1-2 fois,Très satisfait
+T0862,49.0,M,FRANCE,Fès,Master,17620.0,2,173.0,,Hôtel,4 étoiles,7,EuroMaroc,1215.0,6830.0,2221.0,3629.0,15127.0,23.3,712.0,Train,0,6.3,7.3,9.7,5.2,5.3,Première visite,Insatisfait
+T0770,52.0,Homme ,Espagne,Rabat,,18420.0,3,175.0,79.8,Hôtel,5 étoiles,7,ZelligeTours,1372.0,7132.0,2140.0,2203.0,12844.0,27.7,631.0,Voiture de location,1,7.3,9.2,6.6,7.6,6.1,Première visite,Satisfait
+T0889,45.0,Homme,Pays-Bas,Casablanca,Master,5260.0,3,169.0,,Riad,,6,MedinaTrip,792.0,3081.0,1119.0,952.0,4409.0,27.9,570.0,Voiture de location,0,7.0,6.2,8.6,6.6,10.0,Première visite,Insatisfait
+T0610,22.0,Homme,Royaume-Uni,Tanger,Licence,13730.0,0,181.0,64.1,Riad,,5,NomadesDuSud,1129.0,4713.0,1241.0,1236.0,5878.0,21.3,546.0,Bus,1,4.9,6.9,9.8,9.6,7.5,Déjà venu 1-2 fois,Insatisfait
+T0590,39.0,Femme ,Etats-Unis,Essaouira,Master,12010.0,0,170.0,69.3,Location Airbnb,,7,BerbereAventure,1130.0,4107.0,1706.0,1650.0,10878.0,25.7,690.0,Voiture de location,1,9.3,9.7,7.0,6.9,8.6,Première visite,Très satisfait
+T0031,43.0,Homme,Maroc (MRE),Ouarzazate,Master,4510.0,1,178.0,65.9,Riad,,14,ZelligeTours,762.0,6457.0,2371.0,1794.0,10232.0,24.4,702.0,Voiture de location,0,6.2,8.5,8.4,7.8,6.7,Première visite,Insatisfait
+T0291,44.0,Femme,Espagne,Agadir,Master,14270.0,2,157.0,,Hôtel,4 étoiles,4,RiadConnect,955.0,3395.0,1110.0,1207.0,8476.0,36.3,162.0,Voiture de location,1,8.4,6.6,8.6,6.5,4.9,Première visite,Satisfait
+T0253,30.0,Femme,Pays-Bas,Essaouira,master,5890.0,0,163.0,63.6,Famille/amis,,3,AgadirSun,663.0,101.0,562.0,527.0,1100.0,18.7,,Bus,0,8.2,6.6,6.6,8.3,7.1,Première visite,Satisfait
+T0070,40.0,homme,France,Casablanca,Licence,12520.0,1,181.0,77.8,Famille/amis,,9,RiadConnect,1161.0,436.0,2196.0,3689.0,10122.0,19.8,534.0,Voiture de location,1,8.2,2.7,6.9,7.9,7.7,Déjà venu 1-2 fois,Neutre
+T0088,31.0,F,Allemagne,Marrakech,Bac,17240.0,1,163.0,58.3,Hôtel,5 étoiles,6,CapSouss,1014.0,5554.0,1777.0,2353.0,11590.0,29.7,441.0,Train,1,8.3,6.7,4.9,7.9,8.0,Première visite,Satisfait
+T0115,33.0,Homme,France,Meknès,Bac,14870.0,0,172.0,,Riad,,4,AgadirSun,1061.0,4259.0,1063.0,1668.0,6525.0,30.1,338.0,Voiture de location,0,6.3,9.0,4.8,8.8,5.3,Déjà venu 1-2 fois,Insatisfait
+T0549,48.0,Femme,États-Unis,Chefchaouen,Master,,0,162.0,,Hôtel,5 étoiles,5,NomadesDuSud,659.0,3080.0,984.0,996.0,6345.0,36.9,113.0,Bus,0,6.4,5.5,6.1,7.8,7.6,Première visite,Neutre
+T0092,34.0,M,Allemagne,Essaouira,,22940.0,0,174.0,73.6,Hôtel,5 étoiles,3,IberiaMaghreb,1641.0,3570.0,952.0,950.0,9680.0,23.3,711.0,Voiture de location,1,8.3,6.8,4.6,7.1,6.4,Première visite,Neutre
+T0466,32.0,Femme,Maroc (MRE),Tanger,Bac,6440.0,1,161.0,55.5,Famille/amis,,12,CapSouss,881.0,190.0,2262.0,2471.0,5170.0,13.7,215.0,Bus,0,9.1,7.4,7.8,8.5,7.4,Habitué (3+ visites),Très satisfait
+T0871,27.0,Femme,France ,Marrakech,Bac,15290.0,0,162.0,61.7,Riad,,4,IberiaMaghreb,992.0,4222.0,1173.0,1345.0,4760.0,19.2,418.0,Bus,0,7.5,9.2,7.3,6.2,6.0,Première visite,Neutre
+T0709,28.0,Femme,Pays-Bas,Tanger,Master,9420.0,0,159.0,,Hôtel,2 étoiles,3,Rif&Co,912.0,1837.0,809.0,983.0,5965.0,23.9,658.0,Bus,0,8.0,9.1,4.4,6.8,4.8,Première visite,Satisfait
+T0168,46.0,Homme ,Canada,Marrakech,,29200.0,5,171.0,77.2,Hôtel,5 étoiles,7,Rif&Co,1958.0,10304.0,2853.0,2772.0,18574.0,21.5,590.0,Voiture de location,1,6.4,7.8,4.8,6.6,6.2,Première visite,Très insatisfait
+T0408,39.0,F,Allemagne,Rabat,Licence,,1,166.0,65.0,Location Airbnb,,5,GoldenSands,1209.0,4612.0,1691.0,1930.0,8724.0,24.7,609.0,Voiture de location,1,4.9,10.0,7.5,8.3,5.2,Première visite,Satisfait
+T0617,37.0,homme,Royaume-Uni,Casablanca,Bac,10370.0,1,179.0,68.3,Location Airbnb,,6,KasbahTravel,705.0,3092.0,1412.0,1460.0,5496.0,25.7,,Bus,0,8.6,4.0,7.1,8.9,7.6,Première visite,Neutre
+T0321,24.0,Homme,Belgique,Marrakech,Licence,8810.0,3,168.0,65.2,Hôtel,3 étoiles,6,OasisEvasion,790.0,3786.0,1115.0,1472.0,7534.0,36.8,131.0,Bus,0,8.3,8.4,7.7,4.4,5.6,Déjà venu 1-2 fois,Très satisfait
+T0929,29.0,Femme,France ,Chefchaouen,Master,14970.0,0,165.0,63.0,Riad,,6,NomadesDuSud,1076.0,6230.0,1570.0,1936.0,12516.0,25.9,712.0,Bus,0,6.5,7.2,7.6,5.8,8.1,Déjà venu 1-2 fois,Satisfait
+T0586,55.0,F,Royaume-Uni,Chefchaouen,,11600.0,0,166.0,62.1,Location Airbnb,,4,CapSouss,753.0,2094.0,902.0,1487.0,4178.0,18.6,397.0,Train,1,9.0,6.2,5.9,7.7,10.0,Déjà venu 1-2 fois,Très satisfait
+T0078,44.0,F,Belgique,Essaouira,Bac,3540.0,1,166.0,71.9,Location Airbnb,,7,NomadesDuSud,916.0,1866.0,1256.0,617.0,5925.0,24.5,718.0,Bus,0,7.0,8.5,6.7,9.2,8.0,Première visite,Très satisfait
+T0705,34.0,H,France,Chefchaouen,Bac,14800.0,1,169.0,65.0,Hôtel,5 étoiles,7,DirectEnLigne,769.0,5786.0,1804.0,2496.0,9413.0,25.7,692.0,Voiture de location,0,6.1,8.7,8.4,6.2,7.6,Première visite,Insatisfait
+T0567,43.0,Femme,Maroc (MRE),Rabat,Bac,2810.0,2,158.0,65.2,Famille/amis,,5,BerbereAventure,462.0,0.0,863.0,792.0,2433.0,27.1,641.0,Bus,0,7.6,7.5,8.9,,9.4,Première visite,Satisfait
+T0532,45.0,Homme,Royaume-Uni,Marrakesh,Master,16760.0,0,174.0,66.1,Hôtel,5 étoiles,9,MedinaTrip,1479.0,8567.0,2703.0,,16265.0,21.3,621.0,Bus,1,5.6,7.3,8.8,7.9,7.0,Déjà venu 1-2 fois,Neutre
+T0599,69.0,Homme,Maroc (MRE),Meknès,Master,22520.0,2,181.0,83.8,Famille/amis,,9,Rif&Co,1390.0,508.0,3131.0,3397.0,6706.0,28.9,461.0,Voiture de location,1,9.6,2.8,5.3,7.1,6.9,Première visite,Neutre
+T0691,35.0,Femme,Canada,Marrakesh,Bac,10780.0,0,160.0,62.4,Location Airbnb,,2,RiadConnect,835.0,1106.0,398.0,646.0,3243.0,28.3,491.0,Voiture de location,0,8.5,6.8,6.0,,8.6,Première visite,Très satisfait
+T0258,57.0,Homme,Canada,Tanger,master,,2,163.0,72.9,Hôtel,5 étoiles,3,Rif&Co,1192.0,2611.0,615.0,,7414.0,20.0,532.0,Voiture de location,1,10.0,7.9,7.3,3.7,4.4,Habitué (3+ visites),Satisfait
+T0256,43.0,M,France,Tanger,Bac,8980.0,1,178.0,75.3,Riad,,6,KasbahTravel,937.0,4254.0,1311.0,959.0,8163.0,19.5,497.0,Bus,0,7.9,7.0,6.1,8.8,9.6,Première visite,Satisfait
+T0728,50.0,Femme,Allemagne,Tanger,Master,22870.0,1,161.0,66.3,Hôtel,5 étoiles,4,Rif&Co,1455.0,4958.0,1487.0,2441.0,10553.0,15.9,251.0,Train,1,5.7,7.3,9.5,4.7,6.3,Première visite,Neutre
+T0923,40.0,Femme,Arabie Saoudite,Rabat,Bac,6640.0,2,154.0,60.8,Hôtel,3 étoiles,6,NomadesDuSud,695.0,2919.0,1112.0,1527.0,5597.0,33.9,192.0,Bus,0,5.1,8.4,8.7,6.7,7.8,Déjà venu 1-2 fois,Insatisfait
+T0706,,H,Espagne,Ouarzazate,Bac,14910.0,0,173.0,,Hôtel ,5 étoiles,4,KasbahTravel,1165.0,3450.0,1025.0,880.0,6666.0,20.3,584.0,Voiture de location,1,7.7,5.7,9.5,7.3,10.0,Première visite,Satisfait
+T0498,38.0,Femme,Maroc (MRE),Casablanca,licence,6110.0,0,170.0,71.4,Famille/amis,,13,EuroMaroc,818.0,213.0,2315.0,2494.0,6901.0,17.1,277.0,Bus,0,6.3,5.3,7.5,6.1,8.0,Première visite,Insatisfait
+T0131,28.0,Homme ,Belgique,Meknès,Licence,7700.0,0,185.0,71.2,Famille/amis,,4,SaharaTours,572.0,0.0,666.0,982.0,1865.0,30.5,351.0,Bus,0,7.0,7.4,7.0,6.5,7.1,Première visite,Satisfait
+T0970,54.0,Femme,Espagne,Tanger,Licence,12520.0,2,168.0,73.5,Hôtel,5 étoiles,5,EuroMaroc,814.0,3712.0,1201.0,1647.0,10841.0,19.6,484.0,Voiture de location,0,5.5,7.4,7.2,9.8,9.6,Première visite,Satisfait
+T0101,38.0,F,États-Unis,Marrakech,bac,9700.0,0,162.0,61.8,Hôtel,3 étoiles,3,AtlasVoyages,797.0,1990.0,535.0,584.0,5580.0,30.1,,Bus,0,7.7,6.6,6.3,8.8,6.6,Déjà venu 1-2 fois,Insatisfait
+T0172,25.0,Homme ,France,Marrakech,Bac,5600.0,0,186.0,76.9,Famille/amis,,4,GoldenSands,583.0,74.0,565.0,433.0,2850.0,13.2,144.0,Bus,0,7.4,8.8,6.5,7.6,8.3,Première visite,Neutre
+T0947,38.0,Femme,Allemagne,Agadir,Licence,,0,166.0,67.4,Camping,,6,CapSouss,882.0,1186.0,1360.0,1981.0,4161.0,13.5,134.0,Bus,1,8.1,5.6,6.6,7.2,7.1,Première visite,Satisfait
+T0703,50.0,Femme ,Royaume-Uni,Meknès,Master,29440.0,2,173.0,,Hôtel,5 étoiles,10,SaharaTours,1779.0,15233.0,4154.0,8475.0,27596.0,15.3,185.0,Voiture de location,1,6.6,7.4,5.8,9.4,9.1,Première visite,Satisfait
+T0956,57.0,Femme,Allemagne,Fès,,7670.0,3,166.0,,Hôtel,3 étoiles,8,AtlasVoyages,803.0,4105.0,1808.0,1475.0,8047.0,25.0,726.0,Voiture de location,0,6.0,8.5,6.9,9.0,4.8,Déjà venu 1-2 fois,Satisfait
+T0454,20.0,F,Chine,Tanger,Licence,3840.0,1,159.0,55.5,Camping,,3,SaharaTours,368.0,63.0,377.0,274.0,15.0,20.7,553.0,Voiture de location,0,9.6,8.4,8.8,10.0,8.1,Déjà venu 1-2 fois,Satisfait
+T0968,18.0,Femme,Allemagne,Meknès,Licence,9750.0,0,150.0,52.5,Location Airbnb,,6,ParisMarrakech,590.0,3286.0,1216.0,1147.0,5732.0,23.9,668.0,Bus,0,6.7,6.8,5.4,8.8,6.7,Habitué (3+ visites),Satisfait
+T0656,18.0,Femme,Canada,Tanger,Licence,3800.0,0,171.0,60.7,Location Airbnb,,2,ParisMarrakech,498.0,553.0,440.0,227.0,3745.0,32.8,231.0,Bus,0,6.5,6.4,10.0,8.9,8.2,Habitué (3+ visites),Très satisfait
+T0876,59.0,Homme,Espagne,Tanger,Bac,,2,170.0,,Famille/amis,,5,DirectEnLigne,798.0,222.0,1405.0,1874.0,4760.0,29.5,444.0,Voiture de location,1,7.4,7.6,7.6,7.7,8.1,Première visite,Satisfait
+T0201,43.0,H,Espagne,Rabat,Licence,3790.0,1,173.0,76.6,Famille/amis,,6,MedinaTrip,505.0,0.0,1075.0,,3687.0,16.0,270.0,Bus,0,8.2,2.9,9.9,7.6,5.8,Habitué (3+ visites),Satisfait
+T0203,47.0,H,France,Rabat,,6830.0,2,165.0,74.4,Hôtel,3 étoiles,4,EuroMaroc,576.0,1853.0,663.0,647.0,6811.0,15.3,179.0,Bus,0,8.7,8.0,8.1,7.3,5.4,Première visite,Très satisfait
+T0713,51.0,homme,Canada,marrakech,Master,,1,166.0,,Famille/amis,,8,MedinaTrip,1025.0,235.0,2326.0,2252.0,7690.0,16.9,254.0,Voiture de location,1,7.7,7.0,8.1,6.9,7.7,Déjà venu 1-2 fois,Satisfait
+T0828,47.0,Femme,Maroc (MRE),Marrakech,,11230.0,1,168.0,63.9,Famille/amis,,9,BerbereAventure,766.0,435.0,2032.0,2053.0,2762.0,32.6,,Train,0,6.3,7.9,6.3,5.0,7.4,Première visite,Satisfait
+T0661,30.0,M,Etats-Unis,Fès,Bac,4990.0,0,175.0,68.8,Riad,,8,EuroMaroc,556.0,3772.0,1430.0,1371.0,4659.0,21.9,655.0,Bus,0,9.0,9.6,8.3,9.2,6.5,Première visite,Très satisfait
+T0781,33.0,Homme,Allemagne,Fès,Bac,6270.0,0,185.0,,Riad,,6,KasbahTravel,764.0,3233.0,1113.0,716.0,6009.0,20.6,523.0,Bus,0,6.6,7.7,8.7,7.8,6.6,Déjà venu 1-2 fois,Satisfait
+T0456,49.0,homme,USA,Meknès,Master,16610.0,0,179.0,72.8,Riad,,5,MedinaTrip,1241.0,5622.0,1395.0,2535.0,12495.0,22.8,665.0,Train,1,5.8,6.8,5.9,7.8,6.7,Première visite,Neutre
+T0634,62.0,Homme,Royaume-Uni,Agadir,Master,13260.0,3,185.0,,Camping,,3,DirectEnLigne,896.0,549.0,663.0,742.0,3487.0,18.5,441.0,Voiture de location,1,9.7,6.6,6.1,4.8,6.7,Première visite,Neutre
+T0137,26.0,F,France,Marrakech,,10710.0,0,161.0,65.3,Hôtel,5 étoiles,6,MedinaTrip,859.0,3768.0,1341.0,1959.0,8950.0,23.2,693.0,Bus,0,5.8,9.5,9.5,9.5,4.6,Déjà venu 1-2 fois,Neutre
+T0521,45.0,Femme ,États-Unis,Meknès,Master,21520.0,3,167.0,66.9,Hôtel,5 étoiles,7,SaharaTours,1681.0,8153.0,2289.0,3373.0,15949.0,22.2,667.0,Voiture de location,1,8.6,6.7,5.3,5.4,7.3,Première visite,Très insatisfait
+T0660,23.0,Femme,Belgique,Fès,licence,6150.0,0,169.0,61.6,Hôtel,2 étoiles,8,AgadirSun,874.0,3771.0,1346.0,2011.0,8973.0,26.8,644.0,Bus,1,8.2,7.8,8.2,7.8,6.6,Première visite,Insatisfait
+T0570,,Homme,Belgique,Agadir,,9280.0,2,175.0,,Hôtel,3 étoiles,6,KasbahTravel,734.0,3662.0,1316.0,1919.0,8910.0,29.6,406.0,Voiture de location,0,9.2,7.4,8.4,6.6,6.0,Habitué (3+ visites),Satisfait
+T0379,60.0,F,Espagne,Fès,Bac,8710.0,2,164.0,,Hôtel,3 étoiles,6,ParisMarrakech,696.0,3500.0,1205.0,1455.0,6965.0,30.0,369.0,Voiture de location,1,7.2,6.8,8.2,5.7,5.7,Première visite,Insatisfait
+T0707,32.0,Femme ,France,Agadir,Licence,6660.0,0,170.0,60.7,Hôtel,2 étoiles,4,IberiaMaghreb,648.0,1957.0,632.0,926.0,6654.0,27.7,517.0,Voiture de location,0,5.8,7.1,8.2,5.9,7.4,Déjà venu 1-2 fois,Satisfait
+T0271,30.0,homme,FRANCE,Marrakech,Licence,6790.0,2,176.0,64.4,Riad,,4,IberiaMaghreb,770.0,2344.0,645.0,851.0,6969.0,25.6,621.0,Bus,0,5.0,4.7,9.5,7.2,6.1,Première visite,Neutre
+T0607,35.0,Femme ,Belgique,Marrakech,Master,13500.0,2,161.0,61.1,Location Airbnb,,5,AgadirSun,1032.0,3042.0,1142.0,1643.0,6469.0,19.1,501.0,Bus,0,8.9,5.4,8.0,6.6,6.5,Déjà venu 1-2 fois,Neutre
+T0064,31.0,Homme,Espagne,Meknès,Licence,8060.0,0,175.0,68.5,Riad,,7,RiadConnect,742.0,4659.0,1375.0,1889.0,7941.0,27.4,,Train,0,6.3,7.9,6.6,6.8,5.9,Déjà venu 1-2 fois,Satisfait
+T0394,34.0,Femme,Allemagne,Marrakech,Licence,11420.0,0,179.0,66.3,Location Airbnb,,4,AgadirSun,770.0,2208.0,967.0,1390.0,6568.0,33.4,210.0,Bus,0,5.9,8.1,6.4,6.9,5.8,Première visite,Insatisfait
+T0071,34.0,Femme,france,Agadir,bac,3350.0,0,167.0,60.4,Hôtel,2 étoiles,8,OasisEvasion,786.0,2917.0,1205.0,772.0,6112.0,19.2,488.0,Bus,0,6.6,4.9,6.3,5.2,7.0,Déjà venu 1-2 fois,Insatisfait
+T0535,33.0,Femme,Allemagne,Marrakech,Bac,11680.0,1,158.0,58.3,Riad,,5,IberiaMaghreb,780.0,4019.0,1000.0,1521.0,8592.0,19.3,448.0,Bus,0,8.2,6.4,6.1,6.2,5.1,Déjà venu 1-2 fois,Neutre
+T0272,65.0,homme,États-Unis,Ouarzazate,Bac,11690.0,5,178.0,,Hôtel,4 étoiles,5,KasbahTravel,1198.0,3604.0,1138.0,1417.0,9919.0,29.6,,Voiture de location,1,8.3,4.3,10.0,7.0,6.2,Déjà venu 1-2 fois,Satisfait
+T0544,29.0,Homme,Allemagne,Rabat,Master,16290.0,0,169.0,73.9,Riad,,4,KasbahTravel,1325.0,4381.0,1183.0,1949.0,10217.0,24.1,722.0,Train,1,8.1,8.3,6.3,7.0,7.8,Déjà venu 1-2 fois,Neutre
+T0779,55.0,Homme,Allemagne,Essaouira,Bac,7210.0,2,177.0,,Hôtel,2 étoiles,3,NomadesDuSud,485.0,1329.0,537.0,653.0,1058.0,12.8,176.0,Bus,0,6.6,6.7,7.0,9.6,6.7,Première visite,Neutre
+T0161,40.0,Homme ,Arabie Saoudite,Marrakech,Master,7980.0,2,172.0,73.0,Hôtel,3 étoiles,3,BerbereAventure,630.0,1866.0,669.0,464.0,2733.0,21.2,636.0,Bus,1,6.2,5.2,8.9,4.7,5.6,Première visite,Neutre
+T0881,,Femme,Royaume-Uni,Casablanca,Master,,0,159.0,60.1,Hôtel,2 étoiles,6,MedinaTrip,1160.0,4440.0,1492.0,1973.0,10796.0,22.7,675.0,Bus,0,5.8,9.7,7.6,6.8,3.9,Première visite,Satisfait
+T0170,23.0,Femme,Royaume-Uni,Agadir,Master,12640.0,0,166.0,59.6,Famille/amis,,3,AtlantisMaroc,777.0,230.0,946.0,588.0,2473.0,27.2,494.0,Train,0,6.8,6.7,8.5,8.8,7.9,Première visite,Neutre
+T0037,35.0,F,Canada,Agadir,Master,9280.0,1,164.0,59.1,Riad,,6,AtlantisMaroc,765.0,4201.0,1292.0,1557.0,8108.0,24.6,693.0,Train,0,7.2,7.4,6.8,10.0,8.4,Première visite,Satisfait
+T0244,45.0,homme,États-Unis,Marrakech,Licence,,1,175.0,74.3,Hôtel,5 étoiles,3,AtlantisMaroc,1508.0,3638.0,923.0,1911.0,10902.0,17.0,296.0,Train,1,7.8,9.6,6.4,4.7,5.4,Habitué (3+ visites),Très satisfait
+T0083,40.0,homme,Royaume-Uni,Rabat,Master,9990.0,0,171.0,66.5,Riad,,8,KasbahTravel,734.0,6185.0,1752.0,2368.0,9827.0,33.2,190.0,Train,0,8.4,8.5,9.6,6.6,6.3,Première visite,Très satisfait
+T0261,57.0,M,Belgique,Tanger,MASTER,12700.0,2,186.0,,Famille/amis,,1,Rif&Co,728.0,3.0,369.0,344.0,3166.0,25.7,714.0,Bus,1,5.0,10.0,6.1,6.9,7.7,Habitué (3+ visites),Satisfait
+T0861,46.0,M,Belgique,Meknès,Bac,11640.0,0,180.0,79.8,Hôtel,5 étoiles,9,MedinaTrip,916.0,6318.0,2068.0,3688.0,13124.0,27.2,638.0,Bus,1,3.6,8.9,7.8,8.1,8.6,Déjà venu 1-2 fois,Très satisfait
+T0373,50.0,F,Chine,marrakech,Bac,12520.0,1,171.0,78.4,Riad,,3,EuroMaroc,884.0,2838.0,720.0,796.0,5228.0,24.3,675.0,Bus,0,9.6,7.8,8.3,7.5,5.2,Déjà venu 1-2 fois,Très satisfait
+T0971,43.0,Femme,Italie,Casablanca,Licence,8580.0,2,161.0,65.5,Location Airbnb,,6,IberiaMaghreb,812.0,2707.0,1161.0,1612.0,5832.0,26.8,580.0,Bus,0,7.8,6.4,8.2,5.1,7.2,Déjà venu 1-2 fois,Satisfait
+T0023,50.0,femme,Royaume-Uni,Agadir,Licence,9670.0,1,158.0,57.3,Riad,,2,ZelligeTours,778.0,1494.0,384.0,421.0,5441.0,21.4,616.0,Bus,0,9.2,6.6,6.0,8.3,6.2,Déjà venu 1-2 fois,Satisfait
+T0338,23.0,Homme,Canada,Marrakech,BAC,7120.0,0,175.0,67.5,Hôtel,4 étoiles,4,AtlantisMaroc,545.0,1984.0,734.0,928.0,6532.0,18.1,419.0,Bus,0,8.2,7.2,3.6,,6.3,Première visite,Satisfait
+T0309,52.0,Femme,Espagne,Chefchaouen,Master,,2,169.0,,Famille/amis,,7,OasisEvasion,1386.0,457.0,2268.0,3799.0,7750.0,26.7,609.0,Voiture de location,1,6.9,6.8,4.1,5.5,8.1,Première visite,Insatisfait
+T0983,38.0,F,Royaume-Uni,Meknès,Licence,6100.0,0,155.0,63.9,Riad,,5,ParisMarrakech,767.0,2824.0,840.0,1227.0,4662.0,13.7,,Bus,0,8.5,8.2,8.0,8.1,6.3,Habitué (3+ visites),Satisfait
+T0752,30.0,homme,France,Marrakech,Licence,10030.0,0,182.0,65.5,Location Airbnb,,6,KasbahTravel,788.0,3135.0,1269.0,1659.0,6723.0,30.6,272.0,Bus,0,6.8,7.2,6.9,5.7,7.5,Première visite,Très insatisfait
+T0508,-1.0,Homme,Arabie Saoudite,Meknès,Bac,6520.0,3,173.0,,Hôtel,3 étoiles,5,SaharaTours,654.0,2299.0,819.0,1101.0,3100.0,24.0,752.0,Bus,0,7.6,8.2,5.0,8.8,6.4,Déjà venu 1-2 fois,Très satisfait
+T0221,,H,Maroc (MRE),Agadir,Master,16850.0,5,165.0,70.2,Famille/amis,,6,DirectEnLigne,1248.0,0.0,1765.0,2995.0,7004.0,21.4,593.0,Voiture de location,1,7.7,8.4,6.8,7.1,7.4,Première visite,Insatisfait
+T0014,23.0,femme,États-Unis,Casablanca,Doctorat,9250.0,0,174.0,66.3,Famille/amis,,6,SaharaTours,590.0,95.0,1283.0,2014.0,3018.0,20.4,523.0,Voiture de location,0,6.0,6.8,7.0,7.8,5.2,Première visite,Insatisfait
+T0975,44.0,F,Maroc (MRE),Essaouira,Bac,6870.0,1,162.0,69.4,Famille/amis,,16,MedinaTrip,805.0,471.0,2986.0,2372.0,8299.0,26.3,635.0,Train,0,5.9,7.5,5.8,6.9,8.5,Habitué (3+ visites),Neutre
+T0673,47.0,Femme ,Espagne,Chefchaouen,licence,11970.0,3,160.0,62.1,Hôtel,4 étoiles,4,AgadirSun,843.0,2897.0,874.0,1540.0,4740.0,30.2,401.0,Voiture de location,0,8.4,6.3,4.7,7.9,8.5,Première visite,Neutre
+T0585,48.0,M,FRANCE,Tanger,Licence,9960.0,2,175.0,,Hôtel,4 étoiles,5,AgadirSun,908.0,3167.0,965.0,1106.0,6176.0,26.3,535.0,Voiture de location,1,6.2,8.9,7.0,8.0,6.1,Déjà venu 1-2 fois,
+T0512,34.0,femme,France,Agadir,Bac,8180.0,0,172.0,69.0,Hôtel,3 étoiles,4,ParisMarrakech,757.0,2136.0,932.0,628.0,4029.0,23.7,718.0,Bus,0,7.7,8.9,6.9,9.5,5.9,Première visite,Satisfait
+T0178,,Femme,Italie,Tanger,Master,,1,152.0,47.9,Hôtel,4 étoiles,5,DirectEnLigne,973.0,3829.0,1234.0,1167.0,6134.0,27.2,609.0,Bus,0,9.7,8.9,10.0,7.4,5.5,Déjà venu 1-2 fois,Satisfait
+T0277,45.0,homme,USA,Marrakech,Licence,12050.0,2,175.0,,Hôtel,4 étoiles,4,Rif&Co,1012.0,2799.0,1200.0,1111.0,6119.0,25.9,648.0,Voiture de location,1,8.0,6.9,7.3,6.7,7.0,Déjà venu 1-2 fois,Neutre
+T0880,23.0,M,Arabie Saoudite,Agadir,Doctorat,18090.0,0,176.0,67.6,Hôtel,4 étoiles,5,ZelligeTours,983.0,4981.0,1542.0,1352.0,9936.0,30.3,340.0,Voiture de location,0,8.5,6.1,9.9,5.9,5.0,Habitué (3+ visites),Neutre
+T0548,,Femme,France,Fès,Licence,20180.0,2,162.0,,Location Airbnb,,8,MedinaTrip,1515.0,7046.0,2537.0,2760.0,17105.0,23.5,693.0,Train,1,5.0,6.1,7.0,7.8,9.3,Habitué (3+ visites),Satisfait
+T0839,39.0,Homme,Royaume-Uni,Marrakech,licence,24620.0,0,188.0,86.0,Hôtel,5 étoiles,6,GoldenSands,1432.0,7436.0,2299.0,2015.0,16724.0,25.2,702.0,Voiture de location,1,9.0,5.0,6.5,8.0,7.8,Habitué (3+ visites),Très satisfait
+T0720,33.0,Homme,Maroc (MRE),Casablanca,Bac,5790.0,0,176.0,70.8,Famille/amis,,13,AgadirSun,929.0,347.0,2372.0,,5138.0,33.0,204.0,Bus,0,6.2,6.6,5.9,6.9,7.8,Déjà venu 1-2 fois,Satisfait
+T0477,41.0,femme,Royaume-Uni,Tetouan,Licence,15910.0,1,156.0,53.3,Hôtel,4 étoiles,13,BerbereAventure,1496.0,11691.0,3723.0,5918.0,22745.0,24.6,725.0,Bus,1,6.4,6.3,6.9,7.0,6.4,Première visite,Neutre
+T0226,39.0,M,Royaume-Uni,Tanger,Licence,8280.0,2,184.0,73.6,Camping,,2,KasbahTravel,780.0,121.0,234.0,283.0,-649.0,31.6,248.0,Bus,0,5.4,3.9,7.3,6.0,7.8,Déjà venu 1-2 fois,Très insatisfait
+T0633,35.0,Femme,États-Unis,Fès,Master,,0,162.0,55.5,Famille/amis,,5,NomadesDuSud,1282.0,343.0,1614.0,1697.0,3803.0,33.0,178.0,Voiture de location,1,6.3,5.8,7.4,5.4,6.1,Première visite,Insatisfait
+T0217,55.0,femme,Maroc (MRE),Tanger,Bac,7950.0,2,151.0,,Famille/amis,,10,IberiaMaghreb,874.0,76.0,2016.0,1946.0,3927.0,33.4,191.0,Bus,1,5.9,7.2,8.8,8.3,6.1,Déjà venu 1-2 fois,Neutre
+T0030,37.0,Femme,Maroc (MRE),Casablanca,Doctorat,9040.0,1,175.0,68.2,Famille/amis,,7,GoldenSands,429.0,35.0,1384.0,1836.0,1483.0,33.6,156.0,Bus,0,9.4,6.3,5.6,3.8,5.9,Habitué (3+ visites),Neutre
+T0860,41.0,Femme,États-Unis,Tétouan,MASTER,31700.0,2,169.0,68.8,Riad,,10,RiadConnect,1976.0,19229.0,4336.0,9243.0,35307.0,11.2,122.0,Voiture de location,1,6.3,7.8,6.8,4.4,10.0,Première visite,Satisfait
+T0701,31.0,Femme,Maroc (MRE),Agadir,Bac,5350.0,1,163.0,66.8,Famille/amis,,9,AtlantisMaroc,716.0,152.0,1443.0,1219.0,2952.0,22.8,710.0,Bus,0,7.6,7.2,6.9,8.8,4.1,Première visite,Neutre
+T0723,31.0,Homme ,Maroc (MRE),Casablanca,Doctorat,7150.0,0,165.0,54.7,Famille/amis,,12,KasbahTravel,1058.0,222.0,2410.0,2946.0,5820.0,22.0,692.0,Bus,1,4.7,6.2,8.8,6.8,6.3,Déjà venu 1-2 fois,Neutre
+T0838,45.0,Femme,Italie,Marrakech,Licence,7150.0,1,161.0,,Famille/amis,,3,KasbahTravel,709.0,0.0,590.0,379.0,196.0,32.2,221.0,Bus,1,7.5,9.1,5.7,9.0,3.5,Première visite,Insatisfait
+T0181,35.0,Homme,Espagne,Tanger,,18470.0,0,176.0,77.1,Riad,,3,CapSouss,1184.0,3662.0,1065.0,1717.0,8052.0,23.4,702.0,Bus,1,6.5,8.8,8.8,7.0,9.1,Première visite,Satisfait
+T0746,37.0,Femme,Royaume-Uni,Rabat,,9140.0,1,159.0,65.8,Location Airbnb,,6,OasisEvasion,542.0,2826.0,1198.0,1306.0,7795.0,24.2,681.0,Train,0,8.5,7.2,5.9,3.8,7.0,Première visite,Satisfait
+T0460,37.0,Homme,Italie,Agadir,Licence,14240.0,1,168.0,63.8,Riad,,8,ZelligeTours,1001.0,8047.0,1977.0,3597.0,13078.0,25.5,,Train,0,9.0,8.7,6.4,8.4,5.1,Déjà venu 1-2 fois,Très satisfait
+T0909,32.0,Femme,Allemagne,Tanger,Master,14740.0,1,162.0,56.2,Location Airbnb,,9,AtlasVoyages,1167.0,6281.0,2611.0,,12427.0,28.3,507.0,Voiture de location,1,4.3,5.2,8.9,7.6,8.0,Première visite,Très insatisfait
+T0678,59.0,femme,FRANCE,Tanger,Licence,12700.0,1,159.0,70.5,Hôtel,4 étoiles,4,NomadesDuSud,765.0,3080.0,921.0,1501.0,5545.0,32.6,225.0,Train,0,6.1,8.5,7.5,,7.4,Première visite,Neutre
+T0639,25.0,Homme,Canada,Rabat,Bac,16430.0,0,170.0,53.8,Hôtel,4 étoiles,5,EuroMaroc,1132.0,4567.0,1508.0,2338.0,10269.0,19.6,533.0,Voiture de location,1,4.8,5.7,10.0,7.7,7.1,Habitué (3+ visites),Insatisfait
+T0992,34.0,Homme,Pays-Bas,Rabat,licence,9070.0,1,176.0,75.1,Riad,,7,CapSouss,732.0,4769.0,1620.0,2284.0,9220.0,42.0,82.0,Train,0,7.3,7.2,9.0,7.4,6.4,Première visite,Insatisfait
+T0475,59.0,H,USA,Marrakech,Doctorat,17660.0,3,162.0,,Riad,,10,BerbereAventure,1253.0,11634.0,3016.0,5087.0,18427.0,26.2,633.0,Voiture de location,1,6.9,5.6,6.8,8.9,8.9,Première visite,Satisfait
+T0265,37.0,Femme,Royaume-Uni,Tanger,Master,19690.0,0,172.0,,Riad,,10,AtlasVoyages,1531.0,12675.0,3220.0,6272.0,22017.0,32.2,207.0,Bus,1,7.6,7.7,6.6,9.5,6.3,Déjà venu 1-2 fois,Satisfait
+T0065,32.0,Femme,France ,Chefchaouen,Bac,3490.0,0,163.0,,Hôtel,2 étoiles,7,AtlantisMaroc,584.0,2206.0,1007.0,933.0,7026.0,29.3,,Bus,0,8.8,5.5,4.8,6.3,5.7,Première visite,Neutre
+T0933,46.0,Homme,Espagne,Marrakech,,9280.0,0,170.0,,Riad,,6,DirectEnLigne,834.0,4340.0,1296.0,1931.0,7993.0,23.0,714.0,Bus,0,8.8,8.7,7.2,7.1,7.4,Habitué (3+ visites),Neutre
+T0215,51.0,M,Espagne,Fes,Licence,12520.0,2,168.0,70.5,Famille/amis,,8,ZelligeTours,956.0,243.0,1987.0,2235.0,3820.0,27.6,565.0,Bus,0,9.7,7.5,7.2,8.1,5.7,Première visite,Neutre
+T0954,43.0,F,Maroc (MRE),Agadir,Bac,4710.0,3,163.0,,Famille/amis,,11,ParisMarrakech,836.0,373.0,2028.0,2205.0,5178.0,26.6,653.0,Bus,0,5.2,6.7,9.0,,8.5,Déjà venu 1-2 fois,Neutre
+T0897,50.0,Femme,Chine,Tétouan,Bac,3400.0,2,166.0,,Location Airbnb,,3,SaharaTours,378.0,885.0,574.0,273.0,3370.0,16.3,285.0,Bus,0,10.0,8.4,6.3,4.8,5.6,Déjà venu 1-2 fois,Satisfait
+T0851,51.0,H,Canada,Ouarzazate,Master,13180.0,1,185.0,79.2,Camping,,3,SaharaTours,880.0,338.0,879.0,,1772.0,19.9,534.0,Voiture de location,0,7.4,8.3,6.0,6.8,8.2,Première visite,Neutre
+T0932,45.0,H,Espagne,Rabat,Licence,7900.0,3,181.0,88.5,Hôtel,4 étoiles,2,BerbereAventure,570.0,1032.0,535.0,356.0,3907.0,20.1,495.0,Voiture de location,0,7.1,6.9,10.0,8.8,5.8,Première visite,Neutre
+T0176,40.0,Femme ,Maroc (MRE),Casablanca,licence,5720.0,0,158.0,49.7,Famille/amis,,10,ZelligeTours,821.0,341.0,1828.0,2220.0,3639.0,23.3,717.0,Bus,0,8.2,8.0,6.3,8.7,6.5,Déjà venu 1-2 fois,Satisfait
+T0399,,Femme,Canada,Marrakech,bac,9050.0,0,169.0,72.3,Camping,,3,DirectEnLigne,1042.0,490.0,570.0,793.0,416.0,19.2,,Bus,0,6.8,7.3,7.4,7.1,7.9,Déjà venu 1-2 fois,Neutre
+T0902,44.0,Femme,Royaume-Uni,Tanger,Licence,15440.0,0,160.0,,Hôtel,2 étoiles,6,BerbereAventure,1353.0,5023.0,1550.0,1511.0,9793.0,27.8,545.0,Train,0,4.6,8.3,8.0,7.0,5.6,Habitué (3+ visites),Très insatisfait
+T0173,39.0,H,Pays-Bas,Fes,Licence,,0,176.0,75.6,Riad,,8,RiadConnect,503.0,4639.0,1478.0,1191.0,7925.0,22.9,616.0,Bus,0,7.4,7.5,10.0,6.6,6.4,Première visite,Insatisfait
+T0333,33.0,Femme,Pays-Bas,Casablanca,Bac,8410.0,0,172.0,70.2,Location Airbnb,,7,IberiaMaghreb,582.0,3154.0,1312.0,1151.0,6040.0,29.3,454.0,Voiture de location,0,7.3,8.2,7.8,4.5,4.9,Première visite,Satisfait
+T0033,19.0,Femme,États-Unis,Fès,Licence,3750.0,0,161.0,54.3,Location Airbnb,,3,GoldenSands,766.0,866.0,513.0,413.0,2767.0,30.2,295.0,Bus,0,8.8,4.0,8.8,6.9,8.7,Première visite,Neutre
+T0032,33.0,M,Canada,Rabat,Licence,12620.0,1,178.0,67.1,Camping,,3,IberiaMaghreb,515.0,522.0,708.0,805.0,2874.0,33.5,208.0,Bus,1,8.5,8.2,7.3,8.3,6.4,Première visite,Très satisfait
+T0745,,Homme,Canada,Agadir,Bac,15260.0,0,160.0,,Riad,,2,MedinaTrip,1235.0,2052.0,471.0,898.0,7874.0,24.8,,Voiture de location,0,6.6,3.1,6.0,8.4,10.0,Déjà venu 1-2 fois,Neutre
+T0236,53.0,Homme,France,Fès,Master,11150.0,2,180.0,,Hôtel,4 étoiles,5,ParisMarrakech,774.0,3241.0,1226.0,1047.0,2305.0,34.7,,Voiture de location,0,7.8,6.7,5.5,6.6,7.4,Première visite,Satisfait
+T0375,35.0,Homme,France,Tétouan,bac,,0,175.0,71.1,Hôtel,5 étoiles,6,NomadesDuSud,1285.0,5559.0,1774.0,2830.0,9826.0,20.4,,Bus,0,8.4,5.0,6.4,8.7,9.1,Déjà venu 1-2 fois,Très satisfait
+T0398,46.0,Femme,France,Fès,Master,3720.0,0,171.0,,Hôtel,2 étoiles,2,Rif&Co,353.0,638.0,478.0,174.0,62.0,10.6,98.0,Bus,0,8.4,5.7,5.5,6.9,6.7,Habitué (3+ visites),Satisfait
+T0409,32.0,Femme,Belgique,Marrakech,Master,8070.0,1,168.0,58.3,Hôtel,2 étoiles,9,RiadConnect,923.0,4784.0,1722.0,2710.0,8094.0,26.7,636.0,Bus,0,8.6,8.4,6.8,8.4,5.8,Habitué (3+ visites),Très satisfait
+T0700,52.0,Femme,Italie,Essaouira,Bac,,0,165.0,,Riad,,5,GoldenSands,749.0,3276.0,1092.0,874.0,7334.0,28.6,424.0,Bus,0,7.4,5.7,6.1,5.6,8.8,Habitué (3+ visites),Neutre
+T0686,38.0,Femme,Belgique,Agadir,BAC,7620.0,2,163.0,62.8,Hôtel,2 étoiles,5,ParisMarrakech,677.0,2596.0,1172.0,1400.0,5959.0,30.1,352.0,Bus,0,8.7,6.2,7.7,6.5,8.9,Première visite,Satisfait
+T0419,40.0,F,Allemagne,Agadir,Bac,17520.0,2,166.0,68.6,Riad,,11,NomadesDuSud,1260.0,12566.0,3203.0,4628.0,22846.0,32.2,265.0,Voiture de location,0,8.1,8.3,9.0,5.5,6.8,Déjà venu 1-2 fois,Très satisfait
+T0390,42.0,H,Allemagne,Tanger,Bac,14330.0,0,173.0,68.7,Hôtel,3 étoiles,7,BerbereAventure,1028.0,5852.0,1863.0,3268.0,11886.0,21.0,,Train,0,6.6,6.0,6.2,9.3,6.1,Première visite,Très satisfait
+T0973,51.0,Femme,Maroc (MRE),Meknès,Master,5790.0,2,164.0,,Famille/amis,,10,SaharaTours,680.0,316.0,1915.0,2243.0,4241.0,17.4,359.0,Train,0,7.5,7.1,9.2,7.7,7.6,Première visite,Satisfait
+T0816,37.0,Femme,France,Agadir,Master,10040.0,0,151.0,52.0,Riad,,8,SaharaTours,1208.0,6021.0,1960.0,1968.0,14799.0,28.5,486.0,Voiture de location,0,8.6,7.5,6.6,,5.7,Déjà venu 1-2 fois,Satisfait
+T0551,34.0,Femme,Espagne,Tétouan,Licence,7780.0,0,162.0,55.2,Camping,,11,Rif&Co,1040.0,1076.0,2111.0,3316.0,7008.0,27.8,485.0,Bus,0,6.7,6.1,8.4,5.4,7.5,Déjà venu 1-2 fois,Très insatisfait
+T0266,65.0,M,France,Tanger,Licence,,2,180.0,80.2,Riad,,6,RiadConnect,944.0,5106.0,1450.0,2072.0,7287.0,11.7,156.0,Train,1,6.6,10.0,7.1,7.9,6.2,Première visite,Insatisfait
+T0963,47.0,H,Maroc (MRE),Marrakech,Master,9970.0,1,166.0,,Riad,,8,AtlantisMaroc,1094.0,6203.0,1732.0,1318.0,11438.0,20.6,596.0,Train,1,8.1,7.1,8.5,,7.9,Habitué (3+ visites),Très satisfait
+T0015,26.0,F,FRANCE,Marrakech,Master,9970.0,0,154.0,53.1,Riad,,7,EuroMaroc,1160.0,5421.0,1590.0,2041.0,10567.0,20.7,525.0,Bus,0,7.4,5.4,6.3,6.8,8.7,Première visite,Neutre
+T0095,39.0,Femme,États-Unis,Chefchaouen,Licence,11560.0,2,158.0,72.7,Hôtel,2 étoiles,3,EuroMaroc,844.0,1966.0,505.0,531.0,5421.0,19.2,406.0,Bus,0,9.8,6.3,5.5,9.0,6.3,Déjà venu 1-2 fois,Satisfait
+T0529,37.0,H,Belgique,Essaouira,Licence,7260.0,1,176.0,71.6,Location Airbnb,,3,MedinaTrip,799.0,1303.0,700.0,733.0,4442.0,24.5,657.0,Voiture de location,0,7.7,9.9,7.9,7.2,6.7,Déjà venu 1-2 fois,Satisfait
+T0392,22.0,F,France,fès,Master,11020.0,1,173.0,64.1,Hôtel,4 étoiles,9,BerbereAventure,1266.0,5948.0,1866.0,2138.0,12735.0,15.8,258.0,Bus,0,5.5,5.7,6.2,6.6,6.7,Déjà venu 1-2 fois,Très insatisfait
+T0854,37.0,homme,Canada,Marrakech,Doctorat,13710.0,1,174.0,73.8,Hôtel,5 étoiles,9,AtlantisMaroc,1092.0,7325.0,2402.0,2684.0,15318.0,24.5,791.0,Train,0,9.7,7.3,6.6,10.0,7.7,Première visite,Satisfait
+T0730,25.0,F,Maroc (MRE),Essaouira,bac,4210.0,0,150.0,55.6,Hôtel,2 étoiles,8,ZelligeTours,825.0,3127.0,1357.0,1569.0,8238.0,26.1,685.0,Bus,0,7.9,6.3,7.1,6.9,9.1,Première visite,Insatisfait
+T0802,28.0,F,Allemagne,Fes,Licence,,0,155.0,,Hôtel,5 étoiles,7,IberiaMaghreb,1703.0,8283.0,2240.0,,18291.0,25.4,644.0,Voiture de location,1,7.4,8.4,10.0,8.3,7.1,Déjà venu 1-2 fois,Satisfait
+T0926,38.0,Femme,france,Ouarzazate,Master,14620.0,0,155.0,58.0,Hôtel ,4 étoiles,5,IberiaMaghreb,1280.0,4039.0,1339.0,1496.0,10620.0,18.3,354.0,Train,1,8.3,6.4,6.4,7.1,7.5,Déjà venu 1-2 fois,Insatisfait
+T0924,53.0,Homme,Canada,Marrakech,Master,,3,186.0,,Hôtel,4 étoiles,11,BerbereAventure,1109.0,8542.0,2946.0,3431.0,16625.0,28.1,482.0,Voiture de location,0,8.1,6.2,7.6,6.9,6.7,Première visite,Neutre
+T0079,28.0,Femme,Espagne,Fès,Licence,15330.0,1,164.0,59.7,Hôtel,5 étoiles,4,ZelligeTours,1078.0,3558.0,1122.0,1734.0,4115.0,28.7,535.0,Voiture de location,0,5.8,7.7,6.0,5.6,7.3,Première visite,Insatisfait
+T0604,41.0,M,Chine,fès,Master,9620.0,3,175.0,60.6,Hôtel,4 étoiles,4,AtlasVoyages,1001.0,2595.0,832.0,1223.0,7961.0,31.8,303.0,Bus,1,7.1,7.1,7.8,9.5,6.5,Déjà venu 1-2 fois,Satisfait
+T0388,33.0,Homme,Allemagne,Rabat,Licence,13610.0,1,174.0,72.8,Riad,,11,AgadirSun,1242.0,10585.0,2832.0,,18436.0,19.2,,Voiture de location,1,8.4,7.0,6.6,7.1,8.6,Habitué (3+ visites),Très satisfait
+T0184,45.0,F,Royaume-Uni,Chefchaouen,Licence,34450.0,0,169.0,63.1,Riad,,6,DirectEnLigne,1925.0,12254.0,2653.0,4873.0,22816.0,17.9,,Voiture de location,1,8.5,6.3,4.6,7.5,8.0,Déjà venu 1-2 fois,Très satisfait
+T0450,40.0,Homme,Allemagne,Fès,Doctorat,,1,170.0,73.5,Hôtel,4 étoiles,6,RiadConnect,1307.0,3884.0,1446.0,2269.0,11012.0,24.4,658.0,Bus,0,8.7,5.6,7.9,8.9,8.2,Déjà venu 1-2 fois,Satisfait
+T0381,41.0,homme,Chine,Casablanca,Bac,7010.0,0,188.0,80.3,Hôtel,2 étoiles,5,AtlasVoyages,493.0,2500.0,893.0,708.0,4843.0,20.4,625.0,Train,0,5.7,7.5,7.7,7.2,8.2,Habitué (3+ visites),Neutre
+T0836,40.0,Femme ,Allemagne,Fès,Bac,6120.0,0,168.0,,Location Airbnb,,6,ParisMarrakech,680.0,2168.0,1092.0,1427.0,7011.0,19.5,434.0,Train,0,8.2,8.1,7.0,5.3,6.6,Déjà venu 1-2 fois,Neutre
+T0492,48.0,Homme,France,Marrakesh,Licence,11290.0,1,169.0,74.7,Camping,,5,IberiaMaghreb,996.0,903.0,1117.0,1214.0,2186.0,29.5,405.0,Voiture de location,0,7.8,7.0,6.1,,4.1,Première visite,Satisfait
+T0780,45.0,F,FRANCE,Agadir,Licence,12820.0,0,158.0,61.2,Riad,,7,Rif&Co,934.0,6345.0,1830.0,2789.0,9762.0,16.0,,Bus,1,6.7,6.8,6.0,7.0,8.4,Déjà venu 1-2 fois,Satisfait
+T0191,30.0,Homme,france,Marrakech,Bac,11360.0,0,187.0,77.9,Hôtel,2 étoiles,7,AtlasVoyages,1280.0,4868.0,1514.0,1768.0,8187.0,13.9,183.0,Train,1,6.7,7.3,9.7,7.7,8.8,Habitué (3+ visites),Satisfait
+T0699,39.0,Homme,France,marrakech,Licence,,3,182.0,82.0,Riad,,4,Rif&Co,553.0,2452.0,609.0,640.0,5743.0,25.0,,Bus,0,8.4,7.2,8.0,5.9,7.4,Déjà venu 1-2 fois,Neutre
+T0622,40.0,Femme,Espagne,Chefchaouen,Master,8450.0,3,162.0,,Hôtel,4 étoiles,6,ZelligeTours,757.0,3253.0,1385.0,1453.0,9291.0,23.5,719.0,Bus,0,7.6,4.5,7.3,7.4,8.4,Première visite,Très insatisfait
+T0365,33.0,Homme,FRANCE,Tetouan,Bac,14940.0,1,177.0,75.3,Hôtel,5 étoiles,3,RiadConnect,992.0,2785.0,816.0,649.0,4888.0,20.7,595.0,Voiture de location,0,4.5,5.9,8.4,6.4,7.8,Première visite,Très satisfait
+T0869,53.0,Femme,Maroc (MRE),Casablanca,Master,16160.0,2,167.0,,Famille/amis,,10,ParisMarrakech,1018.0,654.0,2683.0,3437.0,6992.0,14.3,,Voiture de location,1,7.7,6.6,7.5,4.9,9.6,Première visite,Satisfait
+T0136,27.0,femme,Maroc (MRE),Tanger,Licence,3070.0,2,158.0,58.2,Famille/amis,,6,IberiaMaghreb,482.0,146.0,1003.0,851.0,3846.0,26.1,699.0,Bus,0,5.8,5.6,9.3,4.9,9.8,Première visite,Neutre
+T0246,42.0,F,Canada,Agadir,Bac,19970.0,2,158.0,67.4,Riad,,7,NomadesDuSud,1429.0,9057.0,2321.0,2367.0,17607.0,22.6,635.0,Voiture de location,1,8.8,4.5,6.0,8.0,4.5,Première visite,Neutre
+T0882,44.0,Homme ,France,Casablanca,,11280.0,2,174.0,,Famille/amis,,9,DirectEnLigne,1139.0,362.0,2142.0,2498.0,5091.0,13.5,165.0,Train,1,4.4,7.1,8.2,7.8,8.6,Déjà venu 1-2 fois,Très satisfait
+T0275,36.0,H,Italie,Marrakesh,Licence,15280.0,0,186.0,77.5,Hôtel,3 étoiles,6,AtlasVoyages,1092.0,5167.0,1652.0,2973.0,12926.0,21.4,598.0,Bus,1,8.9,7.4,8.2,7.3,8.4,Déjà venu 1-2 fois,Satisfait
+T0148,48.0,femme,USA,Essaouira,,21540.0,3,159.0,,Famille/amis,,4,GoldenSands,1524.0,0.0,1316.0,2233.0,6465.0,26.9,606.0,Train,1,4.4,5.4,8.9,6.8,8.1,Première visite,Insatisfait
+T0106,24.0,Femme,Allemagne,Agadir,Licence,3400.0,1,170.0,,Hôtel,2 étoiles,4,atlasvoyages,346.0,1285.0,611.0,591.0,5585.0,21.3,557.0,Bus,0,5.2,7.4,7.5,5.9,6.6,Première visite,Neutre
+T0295,44.0,femme,Maroc (MRE),Meknès,Licence,2500.0,2,164.0,,Famille/amis,,13,IberiaMaghreb,574.0,454.0,1982.0,1242.0,5390.0,15.9,260.0,Bus,0,7.1,10.0,7.9,8.2,5.7,Déjà venu 1-2 fois,
+T0325,66.0,Homme,Maroc (MRE),Chefchaouen,Licence,13230.0,1,177.0,85.2,Location Airbnb,,6,SaharaTours,936.0,3877.0,1584.0,1841.0,8958.0,24.6,652.0,Train,0,5.3,5.5,4.9,7.0,8.5,Première visite,Très insatisfait
+T0771,40.0,Femme,Italie,Rabat,Master,9800.0,2,155.0,54.3,Location Airbnb,,5,MedinaTrip,813.0,2492.0,1053.0,,6224.0,18.0,338.0,Bus,0,7.3,7.4,8.3,4.1,6.9,Déjà venu 1-2 fois,Neutre
+T0800,56.0,Femme,France,Fès,Licence,,0,165.0,,Hôtel,4 étoiles,9,DirectEnLigne,1012.0,7594.0,2389.0,3562.0,14795.0,23.2,605.0,Train,0,7.7,4.3,8.0,8.1,7.0,Habitué (3+ visites),Satisfait
+T0540,45.0,Homme,Maroc (MRE),Marrakesh,LICENCE,9570.0,1,174.0,76.5,Hôtel,2 étoiles,12,OasisEvasion,1106.0,7477.0,2596.0,3440.0,13921.0,21.5,611.0,Bus,0,7.7,7.2,4.8,8.4,6.4,Première visite,Insatisfait
+T0692,33.0,Homme,Maroc (MRE),Rabat,Licence,6420.0,1,180.0,72.3,Famille/amis,,15,AgadirSun,847.0,41.0,2845.0,3201.0,4654.0,26.5,593.0,Bus,0,7.3,9.3,10.0,6.8,5.2,Habitué (3+ visites),Satisfait
+T0874,,H,France,Fes,Master,7800.0,2,181.0,72.0,Riad,,6,DirectEnLigne,872.0,3733.0,1085.0,1155.0,6851.0,31.7,259.0,Bus,0,7.6,7.1,6.9,10.0,5.3,Déjà venu 1-2 fois,Satisfait
+T0677,18.0,Homme,Maroc (MRE),Marrakech,Bac,2500.0,0,176.0,60.9,Famille/amis,,7,AgadirSun,617.0,321.0,1019.0,1006.0,4391.0,24.0,733.0,Voiture de location,0,6.6,5.3,7.9,4.3,9.3,Première visite,Très insatisfait
+T0111,63.0,Homme,France,Chefchaouen,,,0,182.0,,Hôtel,5 étoiles,5,DirectEnLigne,719.0,4117.0,1439.0,1891.0,9233.0,20.1,548.0,Voiture de location,0,7.1,8.0,5.7,9.8,8.0,Habitué (3+ visites),Satisfait
+T0901,36.0,Homme,Espagne,Rabat,Licence,5550.0,1,186.0,68.6,Riad,,5,Rif&Co,652.0,2620.0,770.0,687.0,4282.0,25.8,629.0,Bus,0,6.1,7.5,5.3,,8.0,Première visite,Neutre
+T0769,41.0,Femme,Maroc (MRE),Tétouan,Doctorat,10170.0,0,163.0,67.6,Riad,,11,KasbahTravel,863.0,8234.0,2427.0,3320.0,14503.0,17.0,320.0,Train,1,10.0,7.4,4.5,7.1,6.3,Première visite,Très satisfait
+T0827,23.0,Femme,Italie,Agadir,Master,18430.0,1,150.0,47.5,Riad,,7,ParisMarrakech,1254.0,8296.0,2056.0,2206.0,13417.0,32.5,229.0,Voiture de location,1,8.5,6.1,9.3,10.0,10.0,Première visite,Satisfait
+T0006,64.0,Homme,Pays-Bas,Casablanca,Bac,,4,167.0,,Hôtel,5 étoiles,6,KasbahTravel,1274.0,5614.0,1882.0,2068.0,12473.0,25.0,733.0,Voiture de location,1,6.5,6.9,7.6,6.4,5.0,Première visite,Insatisfait
+T0145,34.0,Homme,Maroc (MRE),Agadir,Master,6320.0,2,186.0,73.1,Famille/amis,,7,NomadesDuSud,971.0,164.0,1324.0,1146.0,4756.0,26.6,675.0,Voiture de location,0,5.9,9.6,7.4,5.3,5.8,Première visite,Neutre
+T0104,31.0,Femme ,Espagne,Fès,Master,10760.0,1,160.0,63.5,Hôtel,5 étoiles,4,ZelligeTours,591.0,2784.0,901.0,672.0,6261.0,20.5,,Bus,0,8.4,3.4,7.8,7.7,6.7,Habitué (3+ visites),Satisfait
+T0211,32.0,Homme,Italie,Meknès,Master,10800.0,0,180.0,70.6,Famille/amis,,7,MedinaTrip,1002.0,38.0,1622.0,1743.0,2075.0,29.4,495.0,Train,0,6.6,4.8,6.6,8.1,7.5,Première visite,Insatisfait
+T0898,29.0,femme,Maroc (MRE),Agadir,Bac,3000.0,1,153.0,53.1,Riad,,13,AgadirSun,793.0,4935.0,1826.0,1823.0,8456.0,12.8,129.0,Bus,0,8.6,7.9,4.8,7.2,5.3,Première visite,Très satisfait
+T0447,58.0,F,Espagne,Tanger,Licence,6710.0,4,169.0,74.2,Hôtel,4 étoiles,5,SaharaTours,736.0,2397.0,926.0,900.0,5913.0,21.3,572.0,Voiture de location,0,6.3,8.1,6.9,8.4,6.5,Première visite,Satisfait
+T0042,,Femme,Royaume-Uni,Tanger,bac,13710.0,0,163.0,63.8,Famille/amis,,4,CapSouss,1023.0,312.0,1022.0,809.0,1038.0,15.5,293.0,Train,1,6.2,6.3,7.5,8.6,7.0,Déjà venu 1-2 fois,Satisfait
+T0363,62.0,Homme ,France,Meknès,Licence,10220.0,2,171.0,,Hôtel,4 étoiles,4,Rif&Co,966.0,2450.0,790.0,1070.0,8165.0,21.4,691.0,Train,1,5.6,7.6,7.9,9.5,5.0,Déjà venu 1-2 fois,Neutre
+T0650,56.0,femme,Espagne,Marrakesh,Bac,13100.0,2,168.0,,Famille/amis,,7,MedinaTrip,1161.0,167.0,1803.0,1839.0,3922.0,31.4,324.0,Train,1,8.3,7.7,6.3,4.7,5.4,Déjà venu 1-2 fois,Satisfait
+T0378,28.0,homme,Allemagne,Rabat,Master,7970.0,0,170.0,72.2,Famille/amis,,3,RiadConnect,678.0,225.0,574.0,647.0,1693.0,27.4,575.0,Bus,0,7.2,5.9,8.2,8.6,7.3,Déjà venu 1-2 fois,Satisfait
+T0255,52.0,H,Maroc (MRE),Marrakech,BAC,,0,183.0,,Location Airbnb,,8,NomadesDuSud,472.0,2804.0,1459.0,1063.0,5159.0,18.9,430.0,Bus,0,8.0,8.0,7.7,6.0,9.2,Première visite,Très satisfait
+T0147,18.0,H,Royaume-Uni,Tanger,,11800.0,0,180.0,66.6,Riad,,4,KasbahTravel,1047.0,3377.0,1045.0,922.0,5247.0,26.5,593.0,Bus,0,8.8,4.3,6.9,6.0,5.7,Déjà venu 1-2 fois,Très insatisfait
+T0638,60.0,H,Italie,Casablanca,Licence,12260.0,3,180.0,,Hôtel,4 étoiles,6,IberiaMaghreb,948.0,4320.0,1445.0,1844.0,7601.0,28.9,517.0,Train,1,3.6,8.2,7.5,6.9,7.0,Première visite,Neutre
+T0087,37.0,Femme,Royaume-Uni,Marrakech,,11050.0,2,171.0,70.6,Famille/amis,,4,SaharaTours,984.0,289.0,933.0,871.0,2571.0,22.6,,Train,1,6.4,5.8,10.0,5.4,2.9,Déjà venu 1-2 fois,Neutre
+T0981,18.0,H,France,Tanger,Bac,4890.0,0,184.0,70.6,Hôtel,2 étoiles,6,EuroMaroc,583.0,2640.0,1097.0,1267.0,7241.0,29.5,405.0,Bus,0,10.0,8.9,9.5,6.5,7.0,Première visite,Insatisfait
+T0543,48.0,femme,France,Fes,Licence,9250.0,0,158.0,,Hôtel,4 étoiles,8,NomadesDuSud,788.0,4911.0,1675.0,1325.0,10663.0,20.8,625.0,Voiture de location,0,5.9,6.7,6.0,7.9,6.6,Habitué (3+ visites),Satisfait
+T0432,28.0,Homme,Allemagne,Agadir,Master,13670.0,0,176.0,60.2,Famille/amis,,3,ParisMarrakech,905.0,273.0,654.0,1088.0,3057.0,25.9,674.0,Bus,0,8.8,5.3,9.3,,5.6,Déjà venu 1-2 fois,Neutre
+T0066,52.0,Femme,Canada,Fès,Doctorat,14730.0,4,158.0,73.5,Riad,,5,Rif&Co,1040.0,5062.0,1511.0,2472.0,11577.0,33.2,211.0,Voiture de location,0,6.8,5.3,4.6,8.9,6.4,Déjà venu 1-2 fois,Neutre
+T0716,43.0,H,États-Unis,Casablanca,Licence,14360.0,1,177.0,,Riad,,6,BerbereAventure,989.0,5727.0,1625.0,2780.0,11865.0,22.0,641.0,Voiture de location,1,5.4,5.6,7.4,5.8,4.4,Déjà venu 1-2 fois,Neutre
+T0206,66.0,Femme,France,Agadir,LICENCE,10580.0,1,176.0,,Riad,,6,ParisMarrakech,913.0,4539.0,1277.0,1094.0,10409.0,17.0,315.0,Train,1,7.3,8.3,5.1,6.4,6.2,Première visite,Neutre
+T0045,23.0,Femme,Arabie Saoudite,Casablanca,Licence,9130.0,1,156.0,48.4,Hôtel,3 étoiles,4,DirectEnLigne,634.0,2391.0,911.0,611.0,3752.0,11.4,127.0,Train,0,6.3,7.3,7.0,10.0,9.0,Première visite,Satisfait
+T0028,51.0,F,France,Ouarzazate,Licence,9010.0,1,169.0,,Hôtel,4 étoiles,5,AtlasVoyages,455.0,2942.0,946.0,1587.0,6106.0,30.3,323.0,Train,0,7.5,7.1,8.9,7.9,6.4,Première visite,Neutre
+T0081,41.0,Femme,Maroc (MRE),Casablanca,Licence,,1,164.0,63.6,Hôtel,2 étoiles,6,OasisEvasion,444.0,3053.0,1063.0,1597.0,4785.0,22.9,698.0,Bus,0,6.1,6.7,7.4,5.7,5.4,Déjà venu 1-2 fois,Très insatisfait
+T0438,32.0,Femme,Canada,Casablanca,Licence,,0,162.0,,Location Airbnb,,3,ZelligeTours,1351.0,2204.0,873.0,1330.0,4995.0,18.6,,Train,0,4.9,6.4,8.1,9.4,7.3,Déjà venu 1-2 fois,Satisfait
+T0114,40.0,H,Canada,Marrakech,Licence,13530.0,0,179.0,,Famille/amis,,3,RiadConnect,966.0,156.0,815.0,1280.0,2442.0,31.4,410.0,Train,1,6.3,8.6,6.1,7.8,6.4,Première visite,
+T0912,49.0,F,Belgique,Fès,BAC,10090.0,5,159.0,,Famille/amis,,4,CapSouss,878.0,209.0,885.0,919.0,2870.0,18.9,504.0,Bus,1,6.4,6.8,8.3,6.9,8.1,Habitué (3+ visites),Satisfait
+T0205,28.0,Femme,Arabie Saoudite,Tanger,doctorat,28490.0,0,166.0,62.3,Hôtel,5 étoiles,9,BerbereAventure,1723.0,13159.0,3582.0,6460.0,24879.0,23.1,704.0,Voiture de location,1,6.7,7.4,5.5,6.1,6.5,Déjà venu 1-2 fois,
+T0520,31.0,Femme,Allemagne,Marrakech,Bac,14820.0,2,158.0,,Hôtel,4 étoiles,6,OasisEvasion,1235.0,5229.0,1703.0,2433.0,13421.0,13.0,184.0,Voiture de location,0,7.5,10.0,10.0,,5.6,Première visite,
+T0721,58.0,F,Chine,Casablanca,Licence,7800.0,3,,,Hôtel,2 étoiles,4,SaharaTours,688.0,2113.0,756.0,1118.0,2669.0,22.9,,Bus,0,7.9,7.2,7.3,8.1,6.5,Première visite,Très insatisfait
+T0671,,Homme,États-Unis,Marrakesh,Master,,0,166.0,68.6,Hôtel,5 étoiles,5,NomadesDuSud,1123.0,4915.0,1470.0,1839.0,11756.0,18.5,486.0,Bus,1,7.3,7.4,8.7,10.0,5.3,Habitué (3+ visites),Très satisfait
+T0625,38.0,Femme,Espagne,Fès,MASTER,,1,154.0,63.4,Camping,,3,KasbahTravel,803.0,447.0,944.0,799.0,3661.0,25.3,704.0,Voiture de location,0,10.0,4.6,6.4,7.3,6.3,Déjà venu 1-2 fois,Très satisfait
+T0412,29.0,Femme,Canada,Fès,,6220.0,0,155.0,57.7,Hôtel,2 étoiles,3,AtlasVoyages,646.0,1304.0,590.0,599.0,3267.0,23.1,,Bus,0,9.0,7.1,6.7,5.2,6.1,Première visite,Satisfait
+T0959,26.0,H,Allemagne,Fès,Bac,11900.0,1,174.0,63.8,Hôtel,5 étoiles,10,AtlantisMaroc,885.0,7077.0,2432.0,1980.0,17544.0,33.6,199.0,Voiture de location,0,6.7,5.3,7.1,6.4,5.2,Première visite,Insatisfait
+T0744,45.0,Homme,France,Chefchaouen,Master,8850.0,1,186.0,,Famille/amis,,4,ZelligeTours,703.0,99.0,698.0,706.0,1291.0,18.8,442.0,Train,0,7.3,8.2,6.6,9.4,7.8,Première visite,Satisfait
+T0741,50.0,Homme,États-Unis,Tetouan,Bac,5690.0,2,184.0,84.8,Hôtel,2 étoiles,8,EuroMaroc,678.0,3543.0,1337.0,1769.0,7081.0,34.0,189.0,Bus,0,5.5,6.2,7.0,7.7,6.3,Première visite,Très satisfait
+T0009,,F,Royaume-Uni,Marrakech,Licence,19820.0,0,158.0,55.9,Location Airbnb,,5,MedinaTrip,1150.0,4323.0,1524.0,,12251.0,15.0,175.0,Voiture de location,1,5.2,6.4,7.1,7.6,7.9,Première visite,Insatisfait
+T0074,40.0,F,Maroc (MRE),Marrakech,Licence,4610.0,0,172.0,68.1,Famille/amis,,20,NomadesDuSud,930.0,465.0,3621.0,4014.0,8491.0,24.8,717.0,Bus,0,7.8,9.3,10.0,7.2,5.1,Déjà venu 1-2 fois,Très satisfait
+T0401,49.0,Femme,Belgique,Dakhla,Master,7500.0,0,172.0,80.2,Famille/amis,,5,NomadesDuSud,482.0,238.0,957.0,1363.0,1994.0,30.7,,Bus,0,6.2,8.0,8.1,7.5,4.6,Première visite,Neutre
+T0119,57.0,Femme,Allemagne,Casablanca,Master,,0,160.0,,Riad,,6,MedinaTrip,1178.0,6794.0,1781.0,3186.0,13389.0,11.7,,Train,1,6.9,7.8,8.5,4.5,7.6,Déjà venu 1-2 fois,Neutre
+T0999,43.0,Homme,Royaume-Uni,Rabat,Licence,,1,181.0,80.0,Riad,,8,BerbereAventure,649.0,5018.0,1454.0,1832.0,9641.0,21.9,610.0,Bus,0,6.5,7.3,3.9,9.0,8.3,Première visite,Insatisfait
+T0702,63.0,Femme,Arabie Saoudite,Agadir,Bac,12410.0,5,158.0,,Hôtel,5 étoiles,7,GoldenSands,698.0,5027.0,1754.0,2531.0,11442.0,27.0,643.0,Voiture de location,0,5.5,5.0,6.1,8.8,8.2,Première visite,Satisfait
+T0997,57.0,Femme,FRANCE,Tanger,Licence,14200.0,2,159.0,72.7,Hôtel,5 étoiles,5,AtlantisMaroc,1085.0,4130.0,1254.0,1713.0,10182.0,13.7,165.0,Voiture de location,1,6.1,4.8,8.8,9.9,6.3,Première visite,Neutre
+T0207,36.0,femme,Royaume-Uni,Rabat,Master,9370.0,0,164.0,62.6,Hôtel ,5 étoiles,12,EuroMaroc,918.0,6963.0,2507.0,2699.0,14221.0,27.6,486.0,Bus,0,8.6,8.6,7.9,6.1,5.2,Déjà venu 1-2 fois,Très satisfait
+T0868,39.0,Homme,Pays-Bas,Casablanca,Licence,8100.0,1,166.0,71.9,Hôtel,2 étoiles,5,ParisMarrakech,767.0,2588.0,890.0,992.0,6029.0,22.8,727.0,Voiture de location,0,8.5,7.0,6.8,5.6,6.4,Première visite,Neutre

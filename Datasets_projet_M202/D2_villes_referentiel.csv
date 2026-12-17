@@ -1,0 +1,13 @@
+﻿ville,region,latitude,longitude,type_destination,population_milliers,capacite_chambres
+Marrakech,Marrakech-Safi,31.6295,-7.9811,Culturelle,930,38000
+Casablanca,Casablanca-Settat,33.5731,-7.5898,Affaires,3360,21000
+Agadir,Souss-Massa,30.4278,-9.5981,Balnéaire,420,33000
+Fès,Fès-Meknès,34.0331,-5.0003,Culturelle,1150,12000
+Tanger,Tanger-Tétouan-Al Hoceïma,35.7595,-5.834,Affaires,1100,14000
+Rabat,Rabat-Salé-Kénitra,34.0209,-6.8416,Affaires,580,9000
+Essaouira,Marrakech-Safi,31.5085,-9.7595,Balnéaire,80,4500
+Ouarzazate,Drâa-Tafilalet,30.9189,-6.8934,Désert,70,5000
+Chefchaouen,Tanger-Tétouan-Al Hoceïma,35.1688,-5.2636,Montagne,45,2500
+Meknès,Fès-Meknès,33.8935,-5.5473,Culturelle,630,4000
+Dakhla,Dakhla-Oued Ed-Dahab,23.6848,-15.958,Balnéaire,120,2200
+Tétouan,Tanger-Tétouan-Al Hoceïma,35.5785,-5.3684,Culturelle,380,3000
